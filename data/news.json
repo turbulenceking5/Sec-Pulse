@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:34:51Z",
+ "generated": "2026-11-28T23:42:38Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 10,
+   "count": 4,
    "error": null
   },
   {
@@ -82,7 +82,7 @@
   {
    "name": "Microsoft Security Blog",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": null
   },
   {
@@ -105,6 +105,25 @@
   }
  ],
  "items": [
+  {
+   "id": "259243c742ec",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-11-28T17:45:59Z",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "score": 7,
+   "tags": [
+    "Data breach",
+    "Identity"
+   ],
+   "why": [
+    "Data breach",
+    "Identity"
+   ]
+  },
   {
    "id": "561939b26391",
    "title": "Real estate stocks jump amid broader market optimism",
@@ -1539,6 +1558,19 @@
    ]
   },
   {
+   "id": "7968afa19ba3",
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-11-25T14:06:06Z",
+   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
    "id": "7c0a30093497",
    "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
@@ -2218,6 +2250,23 @@
     "Vulnerability"
    ],
    "epss": 0.0731
+  },
+  {
+   "id": "cd4d25c27a80",
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-11-24T23:30:19Z",
+   "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
   },
   {
    "id": "ac5a3294d776",
@@ -7233,54 +7282,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "e5f38235f326",
-   "title": "ConnectWise Warns ScreenConnect Attacks Continue as SCKit Targets Unpatched Systems",
-   "link": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-17T06:29:27Z",
-   "summary": "ConnectWise on Monday said it completed its investigation into unauthorized access targeting partner ScreenConnect environments, and recommended customers to ensure that the technician client is running version 26.6.5 or later. The company said additional activity targeting on-premises…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "9f89be23593d",
-   "title": "Act now! Aussie cyber agency warns of growing pace of vulnerability disclosures",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPejFlTjlmQVBpZE9rY2gwZ0x0cnMwRmR4MXJiZXctNDhSSUdaWmZ5dVUzd3FXNlZaSjlsQXpPbE5nLW9YVTJ2cWRSV3FwZGtRTHY5Si1lTGVva2ZydVo2YzgxRjhqaXRJX1U1SldPT0pGdlRvVWJVSVFtVmVnVDN6d1c4bjJhVVNQZ0EzR3lRMFpEZHlVVnJlYnJOSmx2T2lwZkR5UmxFTkcxeldiOXNYVXlTdDJrSThSZ3NZ?oc=5",
-   "source": "Cyber Daily",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-11-17T04:30:02Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Vulnerability",
-    "Australia"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "50204565d4ff",
-   "title": "Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware",
-   "link": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-17T02:12:17Z",
-   "summary": "A suspected supply chain attack targeting Optimizely has led to malicious JavaScript being loaded on numerous popular websites, including Zoom, CNN, Fox News, BBC, Salesforce, and GitLab, exposing visitors to scripts designed to steal cryptocurrency and payment information and exploit…",
-   "score": 3,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
-   ]
   }
  ]
 }
