@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T07:53:01Z",
+ "generated": "2026-11-28T17:34:51Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -15,9 +15,9 @@
   },
   {
    "name": "ACSC (via Google News)",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "ValueError: feed returned no entries"
   },
   {
    "name": "ASD / ACSC in the news",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 5,
+   "count": 10,
    "error": null
   },
   {
@@ -106,29 +106,95 @@
  ],
  "items": [
   {
-   "id": "6459e8241f21",
-   "title": "Hackers breach U.S. Air Force flagship Cloud One computing platform",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdXZsb00yNFF2UTdycjI3OFN2SGpJWGF4WkNtcVBzRlpYNVg4dXZ0ekFxNTJNRktPVlZteUlxUmIxY0dUWlh0WG5fTFRoVkgwSHYxbDhEcGxoMmR2S1lHWmVob2diaU5RMVU0T3NwQ0pLbjg0cFBYdjNDMWdVYXFQZVc0QlJDYzBBVXFTN3YtRWMxVlNOenVNR2VLaUpDZw?oc=5",
-   "source": "The Spokesman-Review",
+   "id": "561939b26391",
+   "title": "Real estate stocks jump amid broader market optimism",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3pUWFpBWUNpUmt1TkZmSHpWTnVOcXB4NGJON0RXQXhYcTBhZ0dfWHNsbS1pbU9KSk50dVNfcktJZHJzcDdUbVpCZElMaEdqWVlXSHVYc0RuS1dCVHBtUjBKOWNuM29uQWhUTlU0SHdIZDhXS1NTQThpR2lfbkRINkN0WHhHbE5VdFNaTWt6SmJMWHF0T04xNURVc3B3OHVVUlFfeVJyYTdxc0JzLURVQzdxMXctUQ?oc=5",
+   "source": "TradingView",
    "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-11-28T06:27:19Z",
+   "published": "2026-11-28T17:00:59Z",
    "summary": "",
-   "score": 7,
+   "score": 10,
    "tags": [
-    "Data breach"
+    "Real estate"
    ],
    "why": [
-    "Data breach"
+    "Real estate"
+   ]
+  },
+  {
+   "id": "2607e0272e79",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-11-28T15:32:49Z",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "8af704020689",
+   "title": "RansomwareRadar — Real-Time Ransomware Tracker & Threat Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YNFJ1aWhUNmVnUjRkM2pyZ3FmOHhQS1NiNzAwRENXaGgxRnlfNG84bGhrcUNqZWwxdGU2U2o5WDVVS1RlbVd3WlBmWnYtZURUUlFKV0kwZkJNakI2amttV1ZyRnY?oc=5",
+   "source": "SOCRadar",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-11-28T11:40:07Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "26d38026dccd",
+   "title": "ED probes senior bureaucrat's links with contractors, real estate developer in Punjab’s food grain scam",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY1BGbjM2Wk5ZUDZKN1JpR0dmS2ZEM0ZCS0xtN3BVeUVVaWZrVkZ0QjUwN2hoeWFic1ZWNWduT3hRcmlDSDBxdFJtZmpmMGdPLUMtTzNuYy1WU191T0kyOVJZb20tcy1TMmVvYlhkb2drdjQtNDg0MWlWRnRDcmx0eXUyRzdIa1pxbF8tZGxGWEhaV2w2dVNqdm05LWdXYkNXdGRaYVRCU0xGOVBlN1d0cEIxOS1yV19WMnc5azVoRVRSNy1Ba2dNZTZhbWZYVVZmUzd4MnR3NGJhV0lqZUVsdzNXMmlJd9IB8wFBVV95cUxQSEZBd1lCWTZ5MXd0Z1ZvdklfRlN6UjdhR3VxMEJHb2xZSm5iYjh0d2JVejNoVE9GR1hwbGNGNFNtLTFTZUpTanhrR2l2YVVRbTZSaDV4b3VrWDZHY2wxNlFvcjhNOWZwUy1LRVEwSkhKMl95bVdHdE1xNkJtdm9SUV84SFhBenF5dUVrcmJTLXljQVRoWWFmeXJvNGFVNXkwMDN6dzFDYWFtcWFvdmRpQXFMUUNiUkVNR1RFcVNFdFB3UnFjMGNkMkxZLW9ZODhmc241ZGFJVTdBdUthT2dJN0txZkZQSF9jV0M2em9xWG1BcDg?oc=5",
+   "source": "The New Indian Express",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-11-28T11:20:32Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ],
+   "also": [
+    {
+     "source": "The Tribune",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVG52bWNCUWtMVzF2SlRRWlh4UVY4VDJ6a05WVEozbjdaS1pCZW41SmZuRGdtUFVSc09GZ3dta0N0bTF2WWhINGlRbWpYcVY4UlI0eWx6NHY5Q2d1UWFsTTlIMG8wcnZaenhnY0lIMlB6dUpyNVc1amVQLVQ5Y3diVGhaczlfQTRsR2w4N1Utd0E3U2U3cjFfYjVDTndZbG1jbEN4SGo2cm5GOHk0RDN0RXZWenBVYmtKNXhmNS1pZXYxNWpxSi1PZk1FMUZCd0lwcnU00gHXAUFVX3lxTE84QVE4OW5pa1k1WU5UT1JmSFB0UmN6d29VNlRUWTlWRVZBZzh1dHVCY1JmVWxqNC02dmVMcU9tcjRWeGdzNklwX2dkWV9DUUtIc0hzUEZ0RDdzTmNqSS1HNW1BS1FxNFpORnUzRzdxcGkxX2ZiZEZkX2d0bzBVRkQ0eEZTNXczdkE1Wk16TF9EZjVVX2lWdDlSUDFfaXVGV3MxUFFqcWw3eWtpN0dmSzFadGhmd0F1UGYySmlkbHBsT3JHbXVvRm5zOTd4MFkxNHI5cWtBdU1z?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ed56aac972a3",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-11-28T08:08:11Z",
+   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in…",
+   "score": 3,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
    ],
    "also": [
     {
      "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
-    },
-    {
-     "source": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjAzZ2I3SHY2aFE5eU5YWlpBZ1VYay04NlZnYkplNGhaVERSMXZfdElXU2dYOWt6OE5iSWwtQ2FqNTJHSER0TXRUX1NSLXVMTXk2YlQwXzgxMEVENl85TGNHSE81OVJNaGxiZ0dzZUlxdjBUTC1KSDNmNXZ1MXpsUm5OUl8tOWkxSWVaNmlGVktQOW5reC1pQXdlWHNqWXhsdk10bnhxUQ?oc=5"
+     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
     }
    ]
   },
@@ -183,23 +249,6 @@
    ],
    "why": [
     "Real estate"
-   ]
-  },
-  {
-   "id": "c33ac200edb1",
-   "title": "pCloud confirms password manager hack after suspicious login alerts",
-   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-27T19:26:04Z",
-   "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
    ]
   },
   {
@@ -378,6 +427,33 @@
    "why": []
   },
   {
+   "id": "6459e8241f21",
+   "title": "Hackers breach U.S. Air Force flagship Cloud One computing platform",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdXZsb00yNFF2UTdycjI3OFN2SGpJWGF4WkNtcVBzRlpYNVg4dXZ0ekFxNTJNRktPVlZteUlxUmIxY0dUWlh0WG5fTFRoVkgwSHYxbDhEcGxoMmR2S1lHWmVob2diaU5RMVU0T3NwQ0pLbjg0cFBYdjNDMWdVYXFQZVc0QlJDYzBBVXFTN3YtRWMxVlNOenVNR2VLaUpDZw?oc=5",
+   "source": "The Spokesman-Review",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-11-27T11:01:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
+    },
+    {
+     "source": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjAzZ2I3SHY2aFE5eU5YWlpBZ1VYay04NlZnYkplNGhaVERSMXZfdElXU2dYOWt6OE5iSWwtQ2FqNTJHSER0TXRUX1NSLXVMTXk2YlQwXzgxMEVENl85TGNHSE81OVJNaGxiZ0dzZUlxdjBUTC1KSDNmNXZ1MXpsUm5OUl8tOWkxSWVaNmlGVktQOW5reC1pQXdlWHNqWXhsdk10bnhxUQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "db4a5f90bd41",
    "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
    "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
@@ -456,7 +532,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/"
     }
    ],
-   "epss": 0.0121
+   "epss": 0.0546
   },
   {
    "id": "34ba075e7282",
@@ -534,7 +610,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0076
+   "epss": 0.0108
   },
   {
    "id": "9accdc5f01d7",
@@ -675,7 +751,7 @@
     "Data breach",
     "Vulnerability"
    ],
-   "epss": 0.0121
+   "epss": 0.0546
   },
   {
    "id": "284a8dbee52e",
@@ -787,6 +863,14 @@
     {
      "source": "7NEWS",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPek1JVnZlMWViQi01elpNYVJqdTJYTVFKcjZRNVVWVGZyMzg3ZWxEOUFUSjZiVTlXUklxRUxmSlh1ZWg4NmgyMVRWZzhrZWVHNDk0QmpDNHVCMjRWQTFXd2VDb0Z0dHJZSHNpYTdsc3NNYTdpdC1BWG5aVTJTbW9MYVpnODdRYkJ4eFFMaFlfTmZacEx3RV9VSGlWbVNRelVPMVBRZWV3Y3J5RjJnU3FaS1VkUDljZHZyMHpQdmVzZGNBaUNoOXNHTVdKS2lzVVhpUE91OU9IUjUzWmw3alhIYtIB5gFBVV95cUxOdnNXLUdZYnBnVFpfTDdGSWk1bUc5RUx6cjN4WHM0dnFnY25OU1FXM2pnMkpkcTZXM2Y5LV9GNmlVSWRwR1FCNXZQM3hwazk2c0s3SHplN2dlMmRoTHc1X0FCY29DaFNEM2U1VkVCVHVEWnNNUlFObEx1UGtxaXVEallWSm9obHhZU19DeFhIdkUtdTRPaDBJajFrUmVXa1BGN0I4SDlMOVhLcUlrMFB3d3FHbThqZllZZ19yVWpWNEl5UU13M1RLSnMwR0txUndaM1JDQmo2MU1HRkJWZXM3ODB3RnhTQQ?oc=5"
+    },
+    {
+     "source": "The Courier | Ballarat, VIC",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0lLV0UtcWZVcTZVbHA5X2JpTkxQWUc5TkZKdjltY0drZEZvbVNQOTRydFEzcWFralFTYTB5OFk3NTJMczRhcTdOb1ZGenltSGJVbXhzYVlWdkRMbzN0SmZ2cjVjeGhQVXNMUGZ1MHYzeGxGQ0xaVk9JaDlUREhJRWRFNlZfWXFsWGtqWHhxNTY3TkR0MUliMHd3?oc=5"
+    },
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkotY1hIaThlZmJpREIzNnIzQkU1aHI1YTlrYlBkVnZ0bEc3ajRUamtteEZBdExXUXh4eGtTN1I1WWpkWkNseng5UDBBUWl4c2RER18xMmdOZEt2d3lrTzAzLXhoZUxZV1NoM25PUlkxQ0Rkck1jUFo3UmZjZGo4aUtRc3ZZdVVzQXZDWWdWdC1FS0plSWdQa0JTRy1Mb2NnazF5OWM5R1UxV3c?oc=5"
     }
    ]
   },
@@ -1149,29 +1233,6 @@
    "why": []
   },
   {
-   "id": "5b02c8f70678",
-   "title": "Passport data exposed in travel giant data breach",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0lLV0UtcWZVcTZVbHA5X2JpTkxQWUc5TkZKdjltY0drZEZvbVNQOTRydFEzcWFralFTYTB5OFk3NTJMczRhcTdOb1ZGenltSGJVbXhzYVlWdkRMbzN0SmZ2cjVjeGhQVXNMUGZ1MHYzeGxGQ0xaVk9JaDlUREhJRWRFNlZfWXFsWGtqWHhxNTY3TkR0MUliMHd3?oc=5",
-   "source": "The Courier | Ballarat, VIC",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-26T06:47:54Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "7NEWS",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPek1JVnZlMWViQi01elpNYVJqdTJYTVFKcjZRNVVWVGZyMzg3ZWxEOUFUSjZiVTlXUklxRUxmSlh1ZWg4NmgyMVRWZzhrZWVHNDk0QmpDNHVCMjRWQTFXd2VDb0Z0dHJZSHNpYTdsc3NNYTdpdC1BWG5aVTJTbW9MYVpnODdRYkJ4eFFMaFlfTmZacEx3RV9VSGlWbVNRelVPMVBRZWV3Y3J5RjJnU3FaS1VkUDljZHZyMHpQdmVzZGNBaUNoOXNHTVdKS2lzVVhpUE91OU9IUjUzWmw3alhIYtIB5gFBVV95cUxOdnNXLUdZYnBnVFpfTDdGSWk1bUc5RUx6cjN4WHM0dnFnY25OU1FXM2pnMkpkcTZXM2Y5LV9GNmlVSWRwR1FCNXZQM3hwazk2c0s3SHplN2dlMmRoTHc1X0FCY29DaFNEM2U1VkVCVHVEWnNNUlFObEx1UGtxaXVEallWSm9obHhZU19DeFhIdkUtdTRPaDBJajFrUmVXa1BGN0I4SDlMOVhLcUlrMFB3d3FHbThqZllZZ19yVWpWNEl5UU13M1RLSnMwR0txUndaM1JDQmo2MU1HRkJWZXM3ODB3RnhTQQ?oc=5"
-    }
-   ]
-  },
-  {
    "id": "1d57aa7ac03a",
    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
    "link": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
@@ -1186,23 +1247,6 @@
    ],
    "why": [
     "Actively exploited"
-   ]
-  },
-  {
-   "id": "8af704020689",
-   "title": "RansomwareRadar — Real-Time Ransomware Tracker & Threat Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YNFJ1aWhUNmVnUjRkM2pyZ3FmOHhQS1NiNzAwRENXaGgxRnlfNG84bGhrcUNqZWwxdGU2U2o5WDVVS1RlbVd3WlBmWnYtZURUUlFKV0kwZkJNakI2amttV1ZyRnY?oc=5",
-   "source": "SOCRadar",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-26T06:26:07Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
    ]
   },
   {
@@ -1638,7 +1682,7 @@
     "Actively exploited",
     "Vulnerability"
    ],
-   "epss": 0.0838
+   "epss": 0.1398
   },
   {
    "id": "bd8fc6246012",
@@ -2013,7 +2057,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.3177
+   "epss": 0.3332
   },
   {
    "id": "572924241b90",
@@ -2033,7 +2077,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0427
+   "epss": 0.0509
   },
   {
    "id": "9be7385a0d24",
@@ -2053,7 +2097,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0185
+   "epss": 0.0218
   },
   {
    "id": "55254ad04764",
@@ -2073,7 +2117,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0249
+   "epss": 0.0294
   },
   {
    "id": "2f79e0b49840",
@@ -2093,7 +2137,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0083
+   "epss": 0.0097
   },
   {
    "id": "b1a94c395587",
@@ -2113,7 +2157,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0077
+   "epss": 0.009
   },
   {
    "id": "eb7934885f30",
@@ -2133,7 +2177,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0098
+   "epss": 0.0113
   },
   {
    "id": "1c919f9755bd",
@@ -2153,7 +2197,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0133
+   "epss": 0.0155
   },
   {
    "id": "934910d42889",
@@ -2173,7 +2217,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0563
+   "epss": 0.0731
   },
   {
    "id": "ac5a3294d776",
@@ -2564,7 +2608,7 @@
     "Actively exploited",
     "Vulnerability"
    ],
-   "epss": 0.0245,
+   "epss": 0.0923,
    "also": [
     {
      "source": "SecurityWeek",
@@ -2834,7 +2878,7 @@
     "Actively exploited",
     "Vulnerability"
    ],
-   "epss": 0.0179
+   "epss": 0.0186
   },
   {
    "id": "573c3eb87449",
@@ -2971,7 +3015,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0838
+   "epss": 0.1398
   },
   {
    "id": "6a57f5edfd55",
@@ -3317,7 +3361,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0092,
+   "epss": 0.0132,
    "also": [
     {
      "source": "SecurityWeek",
@@ -3360,7 +3404,7 @@
     "Data breach",
     "Vulnerability"
    ],
-   "epss": 0.0179,
+   "epss": 0.0186,
    "also": [
     {
      "source": "SecurityWeek",
@@ -3699,7 +3743,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.2716
+   "epss": 0.6275
   },
   {
    "id": "ec74917988ec",
@@ -3719,7 +3763,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0179
+   "epss": 0.0186
   },
   {
    "id": "de8cd31c4430",
@@ -6547,7 +6591,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.1888
+   "epss": 0.3758
   },
   {
    "id": "ab9bbe7f3a56",
@@ -7236,36 +7280,6 @@
    ],
    "why": [
     "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "e65b54b96a12",
-   "title": "ISC Stormcast For Tuesday, November 17th, 2026 https://isc.sans.edu/podcastdetail/10182, (Tue, Nov 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33524",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-17T02:05:15Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "30a1887c7494",
-   "title": "Actress Im Ye-jin reveals real estate scam: Jeju land bought for 50 million won worth 800,000 won after 15 years, with 178 co-owners",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CQWdObnA2OV9VamoxOG1hQXc5YnZVeWE3OWVUb2RsaERabmhzZDExN25ReDE2UWZaeC1jb1FOMU9hOTN4WEkyY25CdzUwMThtemVGWGU2XzV3RTlPVzFZNGxR?oc=5",
-   "source": "재경일보",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-17T01:35:04Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
    ]
   }
  ]
