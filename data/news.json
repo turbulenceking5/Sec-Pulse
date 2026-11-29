@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:30:53Z",
+ "generated": "2026-11-29T16:38:26Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 3,
    "error": null
   },
   {
@@ -106,6 +106,98 @@
  ],
  "items": [
   {
+   "id": "00939d404eda",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-11-29T15:16:42Z",
+   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+   "score": 6,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "efd756497fad",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-11-29T14:20:29Z",
+   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+   "score": 3,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "dbfb9208ab26",
+   "title": "Wake-Up Call: Unreported Ransomware Is Surging",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3VjMWk5SzRLUW1uQXhGYm9yLWI0VDk1VmM1WDUxR1NYbG1peklobUdmNnNKelBLZUp3ZlNmS0gzRjhaTDhGb1hvYUpzVDFfRlZfNklBNnU3UGpJaEk4RUdTYTItNDFNd0hLb21VaC1xZUdzck1Hdy1mUk1UWDhWNDF4UW1pRjZvaTU2OW1ZalJYeEM1YmVsWTQtRGcwLW9ITEVj?oc=5",
+   "source": "GovTech",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-11-29T10:02:06Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "c7cbc2a21f73",
+   "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33544",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-11-29T09:24:12Z",
+   "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here .",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "420db5dbddf4",
+   "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33542",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-11-29T09:23:32Z",
+   "summary": "YARA-X&#x26;#39&#x26;#x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "f7561e1d6c4e",
+   "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33540",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-11-29T09:21:14Z",
+   "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
    "id": "259243c742ec",
    "title": "College Board confirms data breach after unauthorized password changes",
    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -153,6 +245,23 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "b087100af831",
+   "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHZLMzk1bm5IbWlZSFMybUpkdzJnZ0FQSlJOb3dyOU1vN21wd2RqamZzd3NjaXc5SF9qNjBkM1ZBQzgyVHR2b1E0Qjc0VHlET0VRN3ZFazdOY1NqYjNsTE9ZY3hiX2ZXYjY0X2NFeEtfRlN5b2dMN3RrNFJybU1rcEZJMWZYR2JMTThlREFvWVlYclNJdmhBUmp6OFVWazdxYWhsUzBEMTNHTmxicy00Wl9UTUVKVHMwWDdyMNIBwgFBVV95cUxNb3NvN0NSVGVHX0hTNVlBZGlkak5KR0lQSFlpMnVMc1gxVWFZLXFqWlFoRlBhclpEaWVPbWtLaW54eFJvWUU0YjhCaFlHSVpNUUdoc0Q1RndJSFZncUUzaEZORG5QR2JvTWFobnZlX3otR0ZWcmhQcy1UVm85cFNnSTByZjEtQ2E5Y1NlT1pRcjZHWlpjcVhJMGh6R1RjeUNqWXYyNVdra25ESzBsRlcwZjR0VGoxbUc2Q2QtZkZXMXNqQQ?oc=5",
+   "source": "Security Affairs",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-11-28T12:09:22Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
+   ]
   },
   {
    "id": "8af704020689",
@@ -308,6 +417,23 @@
      "source": "The Boston Globe",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNZ21WeDU0YzRKczlrT0JHaGp1TTExRlZfTlBaVWNmYnlxaHd4ankyMC0teHpJRGtpU3hjSm1YelNXbDhvTjhGM2xBOUNHNjdMQ0xIUUdlSl8xdkdSNXN3R0tBLVRIZk1BVkhJdEJLWEhSZnVFdEF0bQ?oc=5"
     }
+   ]
+  },
+  {
+   "id": "ef3319309547",
+   "title": "Fidelity Core Real Estate Fund Class I NAV Per Share $11.60 As Of Oct 31, 2026",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOVdmV3FRdXJOQTZFbGswNmxLZkw5RUExN2RwaHB0dF9LV1h2Sl9xRWJnTjROOXVoOW5NWUFIQjZsNzN4T051eThYWXlPMDFhdl9BalREdFliR1VrcFB4T3kxVDlxYXZ0MEk4UEU2NU4wMGMtbTc5TFhjYkNyZ0hpZUZwS1ZEaDZ0c3hOMVBKbXdqdVBqZ2trWGZ0Q0ZFU1VoVEJUSGw3elNsNDVSeWJValpBcTJBeXZ1NW0xdmtnZmRjZFNPNFpDQVV2dTd4djlNZVZCaUdLT2VaMlFPckp3?oc=5",
+   "source": "TradingView",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-11-27T17:35:17Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
    ]
   },
   {
@@ -469,6 +595,10 @@
     {
      "source": "Dosya Haber",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjAzZ2I3SHY2aFE5eU5YWlpBZ1VYay04NlZnYkplNGhaVERSMXZfdElXU2dYOWt6OE5iSWwtQ2FqNTJHSER0TXRUX1NSLXVMTXk2YlQwXzgxMEVENl85TGNHSE81OVJNaGxiZ0dzZUlxdjBUTC1KSDNmNXZ1MXpsUm5OUl8tOWkxSWVaNmlGVktQOW5reC1pQXdlWHNqWXhsdk10bnhxUQ?oc=5"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
     }
    ]
   },
@@ -629,7 +759,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0108
+   "epss": 0.0111
   },
   {
    "id": "9accdc5f01d7",
@@ -2249,7 +2379,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0731
+   "epss": 0.1242
   },
   {
    "id": "cd4d25c27a80",
@@ -4973,7 +5103,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0112,
+   "epss": 0.027,
    "also": [
     {
      "source": "SecurityWeek",
@@ -5209,7 +5339,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0112
+   "epss": 0.027
   },
   {
    "id": "8c4a7c3d1402",
@@ -7154,134 +7284,6 @@
    "why": [
     "Microsoft 365"
    ]
-  },
-  {
-   "id": "1dc4676c8263",
-   "title": "Microsoft testing Remote Lock for lost or stolen Windows devices",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-remote-lock-for-lost-or-stolen-windows-devices/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-17T11:19:51Z",
-   "summary": "Microsoft is testing a new feature that lets enterprise IT administrators remotely lock stolen or lost Windows devices without wiping them. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "cb74b2746cc6",
-   "title": "Apple Tightens macOS App Permissions to Limit Data Access Amid AI Agent Security Risks",
-   "link": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-17T11:07:31Z",
-   "summary": "Apple on Monday introduced new controls that allow Mac users to give more granular access to data they give to apps, including those that use artificial intelligence (AI) agents. The changes, currently previewed in macOS 27.3 beta 2, relate to increased transparency and more options for two of its…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "981ecaa72b95",
-   "title": "A phishing page interested in MX records, (Tue, Nov 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33526",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-17T10:56:38Z",
-   "summary": "I&#;x26;#;xe2;&#;x26;#;x80;&#;x26;#;x99;ve mentioned before in some of my diaries that it can be instructive to look at what appear to be &#;x26;#;xe2;&#;x26;#;x80;&#;x26;#;x9c;generic&#;x26;#;xe2;&#;x26;#;x80;&#;x26;#;x9d; phishing messages in detail from time to time, since some of them might…",
-   "score": 5,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
-   ]
-  },
-  {
-   "id": "d70ba4ae16f0",
-   "title": "Optimizely Vulnerability Exploited to Serve Malware on Major Websites",
-   "link": "https://www.securityweek.com/optimizely-vulnerability-exploited-to-serve-malware-on-major-websites/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-17T10:22:20Z",
-   "summary": "Affected organizations include BBC, CNN, Zoom, GitLab, Salesforce, Equifax, HSBC, and IKEA. The post Optimizely Vulnerability Exploited to Serve Malware on Major Websites appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "also": [
-    {
-     "source": "Krebs on Security",
-     "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
-    }
-   ]
-  },
-  {
-   "id": "10eb36112f40",
-   "title": "Court clears brothers of $25 million Ethereum crypto heist charges",
-   "link": "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-17T09:44:22Z",
-   "summary": "US District Judge Jessica Clarke has acquitted two brothers accused of stealing $25 million in cryptocurrency in about 12 seconds through a scheme that exploited a bug in the Ethereum blockchain. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "e700863690ce",
-   "title": "Data Breach Website Blog Form",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLUNCN2R6NkJfSWhRUW5IdEMwR1FWMUppLTRIc0hQRFYtVTBYR0hGOW9HbUw4ZllKd1BNSGdZbW5nakh3cDlFclF6YzF6SnFWSVNkNlhrWFA4SV9TMVczQVFHb1phWHZ3cnlqYnhLVGZNbFZiMUptUHRQcVN4dWZaSXBBTC1IWHZT?oc=5",
-   "source": "Strauss Borrelli PLLC",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-17T08:00:00Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "d51a92f2bc9a",
-   "title": "Ransomware affiliate suspect extradited to US, faces 27 years in prison",
-   "link": "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-17T07:25:44Z",
-   "summary": "A Kazakh national has been extradited from Italy to face charges alleging he targeted US schools, hospitals, and healthcare entities in ransomware attacks. [...]",
-   "score": 4,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "50868e3a64c2",
-   "title": "Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors",
-   "link": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-17T07:12:13Z",
-   "summary": "An attacker exploited a flaw in Optimizely Web Experimentation to plant malicious code in some of the scripts that customers' websites load from the service, Optimizely said early today. Visitors to sites run by at least 178 organizations, including CNN, the BBC and Zoom, received the code…",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
