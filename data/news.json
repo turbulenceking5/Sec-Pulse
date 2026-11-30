@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T00:20:43Z",
+ "generated": "2026-11-30T00:36:02Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 4,
+   "count": 2,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 9,
+   "count": 7,
    "error": null
   },
   {
@@ -113,6 +113,23 @@
    "feed": "Real estate cyber news",
    "region": "Global",
    "published": "2026-11-30T00:06:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "1f30d7efbee5",
+   "title": "Number of employees of Tan Binh Real Estate JSC – UPCOM:TBR",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3BzU1hFeWJhLTJ1ZEpRUFEyUWJWRTlHU3I2c1laZWZLYTQyY3lkMW1hX3VJNzVoUElwVU9icDN0QnFkOXJ1OXRhZ3NMVUNDSzJzU2dvN0pEdGVLbWJjaFg2aEtVaVNhYWpKYVJQTEM2SzNQUlFscGQ5akVLME82bjNMSnVxcV9PNC1SQkxXVXVKV29hY1hkcWh0dVFoSF84?oc=5",
+   "source": "TradingView",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-11-29T22:45:31Z",
    "summary": "",
    "score": 10,
    "tags": [
@@ -893,6 +910,23 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "ea93c363ce4d",
+   "title": "Denmark arrests teenager over data breach affecting 11,000 people",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmI0NEdPSWlNRWZmT3VMSG5fZzRQc3p6QmpDRHRWajVJRENMblZSMV9wN3VGUGYzUGFneE5yY2ZEclgzWkg5NmdIenNfTk4tWm9nTXpiaU9MdVZmdUhHTHktVWtqM2Z1Y0M0aG01N1UwNmJ5blFTcUE3U2hUWFRScklYYjBBZWlNZ0xYeDV0dDJpQTg3d0dGT2cybUNiSmhMSFE?oc=5",
+   "source": "Euronews.com",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-11-27T08:18:42Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "15e93fc59e91",
@@ -7249,40 +7283,6 @@
    "why": [
     "Phishing",
     "Microsoft 365"
-   ]
-  },
-  {
-   "id": "2a3576b7db96",
-   "title": "The risks of device code authentication for AI coding agents",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
-   "source": "Microsoft Security Blog",
-   "feed": "Microsoft Security Blog",
-   "region": "Global",
-   "published": "2026-11-17T15:00:00Z",
-   "summary": "Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example. The post The risks of device code authentication for AI coding agents appeared first on Microsoft Security Blog .",
-   "score": 4,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
-   ]
-  },
-  {
-   "id": "76496683beb3",
-   "title": "Market Research Giant Ipsos Investigating Breach of Internal System",
-   "link": "https://www.securityweek.com/market-research-giant-ipsos-investigating-breach-of-internal-system/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-17T14:55:30Z",
-   "summary": "The company made the incident public on Monday, November 16, five days after filing a complaint with authorities. The post Market Research Giant Ipsos Investigating Breach of Internal System appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   }
  ]
