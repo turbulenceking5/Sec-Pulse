@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T05:48:35Z",
+ "generated": "2026-12-01T08:37:38Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -34,7 +34,7 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
@@ -100,11 +100,84 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 41,
+   "count": 40,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "a9d6daf829dc",
+   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-01T07:38:25Z",
+   "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "f39a9aa894ea",
+   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-01T07:00:00Z",
+   "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+   "score": 3,
+   "tags": [
+    "Phishing"
+   ],
+   "why": [
+    "Phishing"
+   ]
+  },
+  {
+   "id": "788cf6f110d4",
+   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+   "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-01T06:56:20Z",
+   "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "2319b562f8e8",
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-01T06:26:48Z",
+   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New…",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "8efba2c14378",
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-01T05:27:31Z",
+   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
   {
    "id": "daf667d4ae51",
    "title": "FIFA confirm cyber attack resulting in data breach",
@@ -141,6 +214,23 @@
     "Vulnerability"
    ],
    "epss": 0.0227
+  },
+  {
+   "id": "8af704020689",
+   "title": "RansomwareRadar — Real-Time Ransomware Tracker & Threat Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YNFJ1aWhUNmVnUjRkM2pyZ3FmOHhQS1NiNzAwRENXaGgxRnlfNG84bGhrcUNqZWwxdGU2U2o5WDVVS1RlbVd3WlBmWnYtZURUUlFKV0kwZkJNakI2amttV1ZyRnY?oc=5",
+   "source": "SOCRadar",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-01T04:25:14Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
+   ]
   },
   {
    "id": "2f015bd83c61",
@@ -186,20 +276,37 @@
    ]
   },
   {
-   "id": "8af704020689",
-   "title": "RansomwareRadar — Real-Time Ransomware Tracker & Threat Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YNFJ1aWhUNmVnUjRkM2pyZ3FmOHhQS1NiNzAwRENXaGgxRnlfNG84bGhrcUNqZWwxdGU2U2o5WDVVS1RlbVd3WlBmWnYtZURUUlFKV0kwZkJNakI2amttV1ZyRnY?oc=5",
-   "source": "SOCRadar",
-   "feed": "AU breach news",
+   "id": "7b40ebdd8420",
+   "title": "Kendra Wilkinson Shares Why She's Happier After Leaving Reality TV for Real Estate",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUZ4YXF4aDRYQjlaT3JieUFHel9qeEdUYk0tWmlLeUh2TVZLTkg2NldkSW9CcEhnRFBUWmZyS0thZWtZMURJajcxQkhNSDZPbW9vbWRSby1zZ3RpdEw0TnVlV2RaNmhYX2VjaVFDTVZyU3RMUU1GS0xPNEdfOS1saWM3bW00QUFjTG4tOG9ER0FJRUJobFBvT2xrdEtCV0VON21TYmZfcnA4Z0pyYjJfUlhtMA?oc=5",
+   "source": "Yahoo",
+   "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-11-30T23:57:47Z",
+   "published": "2026-12-01T00:20:00Z",
    "summary": "",
-   "score": 6,
+   "score": 10,
    "tags": [
-    "Ransomware"
+    "Real estate"
    ],
    "why": [
-    "Ransomware"
+    "Real estate"
+   ]
+  },
+  {
+   "id": "37322781b198",
+   "title": "​Man Arrested in Chhattisgarh for Rs 45 Crore Forex and Real Estate Fraud",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFRvaXdZamhib19hSElGNkotTzRhejM2WGxCeVlDY0xONXpreHdwb2tGRkx3U0lnR2xTMG8yblVlWlJ3VUlOOGY3WmxJYUVwYlZsb1J5aWVnaG9IQVhOQmI4eDNIQU9VQlEwUXVOYUxYeWYyNVhIcTZ2OHBhQ1hkTE9rYTFUNUltdk5wZ083cUJKTUdla3c?oc=5",
+   "source": "The420",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-01T00:05:08Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
    ]
   },
   {
@@ -211,6 +318,19 @@
    "region": "Global",
    "published": "2026-11-30T23:16:29Z",
    "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "baac7fb13ae4",
+   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-11-30T23:02:20Z",
+   "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
    "score": 0,
    "tags": [],
    "why": []
@@ -536,7 +656,13 @@
     "Data breach",
     "Vulnerability"
    ],
-   "epss": 0.0131
+   "epss": 0.0131,
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    }
+   ]
   },
   {
    "id": "232f76f57677",
@@ -1597,8 +1723,7 @@
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/"
     }
-   ],
-   "epss": 0.0548
+   ]
   },
   {
    "id": "34ba075e7282",
@@ -7094,152 +7219,6 @@
    "region": "Global",
    "published": "2026-11-18T19:54:50Z",
    "summary": "About a month ago, we went to Infocon Yellow for the first time in a few years. We decided to address the php2shell vulnerability and alert our readers to its significant impact. Following php2shell, we had a number of vulnerabilities and events that may also have scored high enough to trigger an…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "1d6a0a86aa01",
-   "title": "Health authorities in better position after Lapu Lapu privacy breach: Commissioner",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmVWOVVRaVF2R25mNUFXMHJKdnJjOXFlS2JmSmQtT0U1ZW5nVUY0bGpfRTY1NDhZc0VTcGNjblU3NzA0Yi1CNm9kU3JTWUFJbll5OEpES0pBczlGMVY0VDU1WGI0TmNadjhYTVFLODB3bEVuQjR2OWRsSkwyUEYwZWlkSFltQ2diVGJRSWJNNGJUYXdWYllIbkE1bDZZWWE3SldZTklfNkRqRWFHeW1KOUtZaw?oc=5",
-   "source": "Parksville Qualicum News",
-   "feed": "OAIC / Privacy news",
-   "region": "Global",
-   "published": "2026-11-18T19:53:01Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "9f639cd35360",
-   "title": "Data breach impacts 40 Irish credit unions in reported IT provider hack",
-   "link": "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-18T19:39:33Z",
-   "summary": "A reported cyberattack on Wellington IT has exposed sensitive information belonging to members of 50 credit unions, the majority of which are located in Ireland. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "fb8b318a049e",
-   "title": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
-   "link": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-18T18:31:17Z",
-   "summary": "A flaw in NGINX's HTTP/2 support can allow an attacker to run code on servers with HTTP/2 enabled, without needing to log in. The decade-old flaw, CVE-2026-123007, dubbed \"nginx2root,\" has been present in NGINX's open-source code since version 1.9.5, released on September 22, 2015. Fixed versions…",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.4613
-  },
-  {
-   "id": "9c40ff9a7698",
-   "title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
-   "link": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-18T17:10:45Z",
-   "summary": "A critical security flaw in Apache Roller, an open-source, Java-based blogging platform, has come under active exploitation in the wild, according to the Apache Software Foundation (ASF) The vulnerability, tracked as CVE-2026-129448 (CVSS score: 9.8), is a case of unauthenticated deserialization…",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "epss": 0.2416,
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-apache-roller-axis-vulnerabilities-exploited-in-attacks/"
-    }
-   ]
-  },
-  {
-   "id": "4007647799e1",
-   "title": "Vero Security Raises $11 Million for AI Security Engineering Platform",
-   "link": "https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-18T15:30:42Z",
-   "summary": "AI Security Engineering is a new and essential security discipline now being brought into focus by VeroSecurity. The post Vero Security Raises $11 Million for AI Security Engineering Platform appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "8e8debc4b233",
-   "title": "From Deepfakes to Helpdesk Impersonation: Why Stronger Verification Matters",
-   "link": "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-18T15:00:10Z",
-   "summary": "Attackers are using deepfakes, helpdesk impersonation, and fake IT support requests to deceive employees and gain unauthorized access to corporate systems. Specops Software examines real-world attacks and explains how stronger identity verification can help organizations prevent social engineering…",
-   "score": 2,
-   "tags": [
-    "AI threats"
-   ],
-   "why": [
-    "AI threats"
-   ]
-  },
-  {
-   "id": "55016e2da81b",
-   "title": "New EggStreme Malware Variant Goes Silent to Evade Security Tools in Government Attacks",
-   "link": "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-18T14:11:28Z",
-   "summary": "The suspected Chinese advanced persistent threat (APT) group behind the sophisticated EggStreme malware has rebuilt its toolkit as it continues to target government organizations in the Philippines. \"When attackers are exposed, the cheap response is to rotate,\" Bitdefender said in a technical…",
-   "score": 3,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "8368f9805644",
-   "title": "Major Brazilian Signature Apps Enable RCE & Fraud",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/major-brazilian-signature-app-rce-fraud",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-18T14:00:00Z",
-   "summary": "Government-sanctioned authentication middleware is used for exceptionally important legal documents, yet it's often rife with RCE bugs.",
    "score": 2,
    "tags": [
     "Vulnerability"
