@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:13:22Z",
+ "generated": "2026-12-03T02:24:03Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 10,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 8,
+   "count": 6,
    "error": null
   },
   {
@@ -46,13 +46,13 @@
   {
    "name": "iTnews Security",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "name": "CISA KEV",
    "ok": true,
-   "count": 28,
+   "count": 24,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "Krebs on Security",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -82,7 +82,7 @@
   {
    "name": "Microsoft Security Blog",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": null
   },
   {
@@ -99,12 +99,384 @@
   },
   {
    "name": "FIRST EPSS",
-   "ok": true,
-   "count": 39,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 504: Gateway Timeout"
   }
  ],
  "items": [
+  {
+   "id": "476df3175fa0",
+   "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
+   "link": "https://isc.sans.edu/diary/rss/33572",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-03T02:00:03Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "5310f4f1c3f4",
+   "title": "Monash IVF in trading halt over 'material' data breach",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnFhMTdZc00yVWVNcTdyblpwOTgtNmN3dTFFV1JSSFhaemJZUU9mXzhBMjd5V1JrNG9jQmN6UnFvSXFpNWcyclNUdHhWcFI3LU5JaktUaExRZ3h1aWFyNDZXejJXdnBGbXV6YjU2VVBsUWtSTjgwRmRzdnhiempqWnROYw?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-03T01:51:53Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SMH.com.au",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEZ3cGVWNDBjd1o4U19YUVdNVVUzM3Z3OFA5dGMwb19Nemg1UUVSM0Z0bFdzU2VyZWpJcUlmR1Z1bUtGU3NvTW9vS0tGX3JWcC1TWU1tWlNSdlMzZzBMcnQ1THl6OTZSZFlRSE9kQzZKUndDeUpGVDBDQ1lLV1ZwOXVQMnNSdVFmRzNJMmI1dmd5b3JoWFB0VmRybjl4cDRoSS1lT0hMRGExSHM?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "a3a46c0d4ff6",
+   "title": "Why AI phishing is changing cyber insurance risk",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3ljNzhhbnRoLWtCTjN1bVVvbFhuQlZvX29nc0UwQmhuN0JxRHNsbFozV2lpLWFmTzRUaVUtQ0MxcUcydUtpbW1DYktrb1NQZEcyb2dtaHl6QmNibEtEWkNiblRTbktwYnlUU3hnQlR4Z29NUmVGVGxuMUlXckJvSEJPM2xrZC0waUNv?oc=5",
+   "source": "SecurityBrief Australia",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-03T01:27:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Phishing"
+   ],
+   "why": [
+    "Phishing"
+   ]
+  },
+  {
+   "id": "a9602ad18c4b",
+   "title": "Troubled fertility chain hit with data breach",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWJUcWZiak41N2RNRlpMbExFbXUzT2h4ZmRIRzhBSjZnUGFfZFVVNjRWTlpYeVVpU0lGTlB4VGtHVk4zZWRfN01zTGxXTWNPRTR6Q2pCLWdSYUpBeTAtZ3BKZDBnSTNyaWJ6YjNLRXlMczNpakQyOU1LYnBlZlV6b2x2YWNTbE9hZFVlYmdGcU0wbjB1XzR4R3c5dnBJakE?oc=5",
+   "source": "Great Lakes Advocate",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-03T00:58:44Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "d58264d2ddc0",
+   "title": "Guardz integrates Palo Alto security for browser control",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSUdmTUFSLVdyU1d6MmUtREdiQlJWNXFFTzBodE9mU0VjTGp1X0JBZ2ptYTVQZGZEM2lKSnFCSi1mRVJxaVZ2ZVI5VzBLamhMZ2VCSGlER0dCVjJtdWc5cDFYcEI5azN6TGlzRnYwT25adTZRTTUzRnZzWlk3U0c1TnpMX216S1ZRNU9ULWdHUWFscHFlOEFOdXNvTExIRUNmVjlmcTh3?oc=5",
+   "source": "ARNnet",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-02T22:37:14Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Edge devices"
+   ],
+   "why": [
+    "Edge devices"
+   ]
+  },
+  {
+   "id": "2ac7b8431027",
+   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-02T22:32:39Z",
+   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+    }
+   ]
+  },
+  {
+   "id": "7505260436ac",
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-02T21:06:22Z",
+   "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+   "score": 3,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "6ac03b793036",
+   "title": "New TZRat Android malware silently livestreams victims’ screens",
+   "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-02T20:57:23Z",
+   "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+   "score": 0,
+   "tags": [],
+   "why": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+    }
+   ]
+  },
+  {
+   "id": "2b66ce5fd055",
+   "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-02T20:53:15Z",
+   "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
+   "score": 3,
+   "tags": [
+    "Microsoft 365"
+   ],
+   "why": [
+    "Microsoft 365"
+   ]
+  },
+  {
+   "id": "cb83bb2e8091",
+   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+   "link": "https://isc.sans.edu/diary/rss/33570",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-02T20:15:39Z",
+   "summary": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than before.",
+   "score": 4,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "b620b5156cef",
+   "title": "Foxconn hit by data breach as hackers demand $15 million ransom, threaten to leak stolen files on December 19 | Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVXJ6Z1lra212VDdRMW1tYldHU2VaWlFZTFA0WWZxSm40dVVsMTVaaWZGeTN6VENXVk1qLWRvenI5LTB1NmFNaW5mUzhoSGczWmlhcGpzTVhldnJPT1BRWjVfdmpmeXpOZy1fWHhIQnRMRnYwelZuYlpiT3I1U0IwZWkwdzlrVUxiS1ppbEN4SlpUV3lBMFNBcGd6TnZ2U1FIejlBTFE2UDNUV2xoVDBkOFcyMzNZbnBYYXN2WjJQS1I1YXoxRFJ3RS1YcTFPVlpEUTVaVHUwSTRSQjk1Zjhyb2pDd2gzdXV4dUctZjdJaGtHUlFZRnpVQ1huQ2I3eDlMVXNJY1Z0UWtsYzNxckNN0gGPAkFVX3lxTE5VcnpnWWtrbXZUN1ExbW1iV0dTZVpaUVlMUDRZZnFKbjR1VWwxNVppZkZ5M3pUQ1dWTWotZG96cjktMHU2YU1pbmZTOGhIZzNaaWFwanNNWGV2ck9PUFFaNV92amZ5ek5nLV9YeEhCdExGdjB6Vm5iWmJPcjVTQjBlaTB3OWtVTGJLWmlsQ3hKWlRXeUEwU0FwZ3pOdnZTUUh6OUFMUTZQM1RXbGhUMGQ4VzIzM1lucFhhc3ZaMlBLUjVhejFEUndFLVhxMU9WWkRRNVpUdTBJNFJCOTVmOHJvakN3aDN1dXh1Ry1mN0loa0dSUVlGelVDWG5DYjd4OUxVc0ljVnRRa2xjM3FyQ00?oc=5",
+   "source": "Hindustan Times",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-02T20:07:34Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+    }
+   ]
+  },
+  {
+   "id": "d32fda713043",
+   "title": "Bayou Title Data Breach Lawsuit Investigation",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdTlRdm5nbmtQZnVHcUtGTEtXcDk1N2FMUENrS3lBdmw2ZkNmTmctRUI2ZmhScmtkYWRDNzZIWEdXVzNrY25zeUM0ZGxrZ2ZLU0NoTkFWX0FHVm45cTBVdTFEZEk0d1lxTWxaenRkcUl2dkxOcUhFS1RB?oc=5",
+   "source": "Claim Depot",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-02T19:45:15Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a496ac4bfbd0",
+   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-02T19:30:57Z",
+   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "3ae6987f192e",
+   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+   "link": "https://isc.sans.edu/diary/rss/33562",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-02T19:03:55Z",
+   "summary": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for vulnerabilities…",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "2c697d03d91a",
+   "title": "Miami Ex-Con Is Accused of Posing as Real Estate Broker in Gift Card Scam",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkduT1VwT0cwU3h0NnZuNmRMZ2RqZVJtVTZlN2J4bnZwQkNiTmFNMXZ6c2liTmVLTG5ibmRNRGRqZi11dW1pTVVtVmFSV1ZrUWhQbGpIanY3QTBfRVZLRzJpZFllWllNWEM1MEZEeWxWWjZJZmstZ0JHY3NpckR0bnNDaTJqQm9xRDRsNWVR?oc=5",
+   "source": "Realtor.com",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-02T17:49:34Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ],
+   "also": [
+    {
+     "source": "WPLG Local 10",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeDUwZVNWZk5aYnVkWEdfa2VqUXN1eWZxczY4TUNBR3ZsRkVFVThLZVZCLWVmalNmSlMyR3VWVUJiNWR3bDc3UktMdjYxLWZEQjN3YXJyWlVPV2ZSRVk1Z2kzUS1RMDNVeExzTHVhQkFVUDJEaUc2c3NuUWEwdWlGWnRULS1PeFRzVGZkYktYUkpiWDhoQm90bV9rWlN1M014NF9RZTVDWEdlbGxta09jdW9sTlp5bWJIMkdjZWFXZ1VTUmkxclhJ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "9527c27fd7ec",
+   "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-02T17:18:56Z",
+   "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "eec77e5451bc",
+   "title": "pCloud confirms hackers accessed encrypted password vaults",
+   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-02T16:06:23Z",
+   "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+   "score": 6,
+   "tags": [
+    "Data breach",
+    "Identity"
+   ],
+   "why": [
+    "Data breach",
+    "Identity"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+    }
+   ]
+  },
+  {
+   "id": "a3ec891cb2cd",
+   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-02T15:30:43Z",
+   "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "e304ac8342f5",
+   "title": "Supreme Court: A Lender Holding A Mortgage Over Landowners' Land Is Not A Trustee, And Cannot Be Prosecuted For Criminal Breach Of Trust",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPdnktRXJkV2RkWjRCeGRQVi1CQkVmZVI1ZmFIaXlBek81LVBGZTNLNVphVlFpaFc1QVAtTDJqZnctcUl6NUJuUExYVDM0MHZVMk5xRDBsUl9OMDBYZUg2SVJ5ZDhDeVlKdUY5Z0RHUUZDTjNLd1N1dXRibTgxQUJ2RUtNUzJzUWg0d0pqMzR2cXllcGlfS1ZZeUdsNXNZY3FzdTVuR2tCbjVPSUE3S2ZyLUpzM1ZQN05QVHdHRGU1MDlCN2N2VmEzRVZ2YzNzWHlfYmJRZmVRMUdwcHpOT1FPQnRXZ0FVWFVlb204aERadGpSSkh4alI1WDktNEpjWnRxV19JRHNqWHFUUlgzNzFWMmF2REc4TXFIekV2ZUotRklrVnAwTnE5bHUxMDhESmc?oc=5",
+   "source": "Legal 500",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-02T15:24:38Z",
+   "summary": "",
+   "score": 14,
+   "tags": [
+    "Real estate",
+    "Data breach"
+   ],
+   "why": [
+    "Real estate",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "90ac76e5f96e",
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "source": "Krebs on Security",
+   "feed": "Krebs on Security",
+   "region": "Global",
+   "published": "2026-12-02T15:17:48Z",
+   "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada.…",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "be3ee2adc242",
    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
@@ -115,6 +487,23 @@
    "published": "2026-12-02T14:57:04Z",
    "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are…",
    "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "be34730964e6",
+   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-02T14:46:10Z",
+   "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
+   "score": 1,
    "tags": [
     "Vulnerability"
    ],
@@ -136,9 +525,9 @@
    "why": []
   },
   {
-   "id": "52ec0fa52dda",
+   "id": "75e691120ae1",
    "title": "Mumbai Cyber Fraud: 70-Year-Old Charkop Real Estate Consultant Duped Of ₹9.65 Lakh By Fake ATS Officials",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbDF3cGJqbmtObDFFN0V5NDlVRUw5QkhMUU1yakNSTXNCNlNzakU2U1dLNGpyS1FqMEZGRnJ4U2t2NFgtYXFfalBxckhiZkxNN0pvWUdCY3E4UDNtYzllMndLVTM0S3FTN2tzZlRhZTNGX3l0V1VnNmktekhPRjA0QzB5MUc1aEdzSjNXcmhmcmdRVUYzeU5taVJGUnpGNjJGbm4xV2pjTmM0djQ0RTQtS1JlLTFLTHp0NW5qMFo3QmQ3aXc1RDZscTM1dXhGZ1hnQkJNWWRnb9IB3AFBVV95cUxNcG5OZDhiYTFFVGl0cVItd0t1RWEzRVBQeGFrbDluSGt3QVg5ZlhFYUtDaExpUm1IOVBmNUtLN2pPaTBYZVotN2NGZmJycFVYVVBIelQxeW1sZWpUYW5QLUVwWVdfdzdfcENDbVc5QkNacERCWF9aZ0UxMjdrTDBITHBNYkJQRm9ZV1F4YVNYdGtLczZrZDFISWx0NkkzdjRJaUpJb0hJMDEwejd4ZzR2Sk9RU1hnWFVLR1BlYnFieWNNLVdDazU4blRBUzRVcmgybEVyUC1ETDJ5ZHJu?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcG5OZDhiYTFFVGl0cVItd0t1RWEzRVBQeGFrbDluSGt3QVg5ZlhFYUtDaExpUm1IOVBmNUtLN2pPaTBYZVotN2NGZmJycFVYVVBIelQxeW1sZWpUYW5QLUVwWVdfdzdfcENDbVc5QkNacERCWF9aZ0UxMjdrTDBITHBNYkJQRm9ZV1F4YVNYdGtLczZrZDFISWx0NkkzdjRJaUpJb0hJMDEwejd4ZzR2Sk9RU1hnWFVLR1BlYnFieWNNLVdDazU4blRBUzRVcmgybEVyUC1ETDJ5ZHJu0gHcAUFVX3lxTE1wbk5kOGJhMUVUaXRxUi13S3VFYTNFUFB4YWtsOW5Ia3dBWDlmWEVhS0NoTGlSbUg5UGY1S0s3ak9pMFhlWi03Y0ZmYnJwVVhVUEh6VDF5bWxlalRhblAtRXBZV193N19wQ0NtVzlCQ1pwREJYX1pnRTEyN2tMMEhMcE1iQlBGb1lXUXhhU1h0a0tzNmtkMUhJbHQ2STN2NElpSklvSEkwMTB6N3hnNHZKT1FTWGdYVUtHUGVicWJ5Y00tV0NrNThuVEFTNFVyaDJsRXJQLURMMnlkcm4?oc=5",
    "source": "Free Press Journal",
    "feed": "Real estate cyber news",
    "region": "Global",
@@ -287,6 +676,21 @@
    ]
   },
   {
+   "id": "3180034d6b60",
+   "title": "AI and the future of cryptography",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RNE5LQW13TjJpbXQ0dl9SY0s4anRzVktlNnpTeUZRVi1CRE1qVzBKYjlkM3d5RWRIQnZoU0hGTlBsM3NEdHNROGVrc1dlbnJrQW1keU83VnA1UThabjZDc2pzQTM1djF5cTdkUzlmck0?oc=5",
+   "source": "cyber.gov",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-02T12:00:00Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
+   "why": []
+  },
+  {
    "id": "7aac28617850",
    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
    "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
@@ -334,6 +738,23 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "9ba95417199c",
+   "title": "LifeStance data leak exposes millions of patient records",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CZ0dQTXNULXJNMjJvSHJzc3pPWnBhNjJBanFnT1pRQjZZRzJKNjdEYVA5RzhkTWR6UmE2ZGlyNDhKQTlnUGJnWE9lSEFsazB2S01jWnZ0Wk0wMGdlNjBqNVFGMmhsal80R3gw?oc=5",
+   "source": "Cybernews",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-02T11:05:07Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "b396e33bbbeb",
@@ -404,19 +825,6 @@
    ]
   },
   {
-   "id": "dcf404bafbf0",
-   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-   "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-02T09:26:17Z",
-   "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E.…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
    "id": "5876b16a3c95",
    "title": "Google upgrades Android security and scam protection features",
    "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
@@ -428,23 +836,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "09d73153465d",
-   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-   "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-02T08:15:56Z",
-   "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
   },
   {
    "id": "53e617a37535",
@@ -878,6 +1269,12 @@
     "Phishing",
     "Identity",
     "SaaS / cloud"
+   ],
+   "also": [
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
+    }
    ]
   },
   {
@@ -971,19 +1368,6 @@
    "published": "2026-12-01T09:37:01Z",
    "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE…",
    "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "3ae6987f192e",
-   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-   "link": "https://isc.sans.edu/diary/rss/33562",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-01T08:46:04Z",
-   "summary": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for vulnerabilities…",
-   "score": 1,
    "tags": [],
    "why": []
   },
@@ -1345,33 +1729,6 @@
    "why": []
   },
   {
-   "id": "a4f4766283a1",
-   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-   "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-30T18:55:41Z",
-   "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
-    }
-   ]
-  },
-  {
    "id": "fe5e955290a4",
    "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
@@ -1445,23 +1802,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "445cf9ff86ba",
-   "title": "Miami-Dade man accused of posing as real estate broker in low-income housing scam",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeDUwZVNWZk5aYnVkWEdfa2VqUXN1eWZxczY4TUNBR3ZsRkVFVThLZVZCLWVmalNmSlMyR3VWVUJiNWR3bDc3UktMdjYxLWZEQjN3YXJyWlVPV2ZSRVk1Z2kzUS1RMDNVeExzTHVhQkFVUDJEaUc2c3NuUWEwdWlGWnRULS1PeFRzVGZkYktYUkpiWDhoQm90bV9rWlN1M014NF9RZTVDWEdlbGxta09jdW9sTlp5bWJIMkdjZWFXZ1VTUmkxclhJ?oc=5",
-   "source": "WPLG Local 10",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-30T17:07:18Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
    ]
   },
   {
@@ -6809,373 +7149,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/"
     }
    ]
-  },
-  {
-   "id": "2f74a529b9c0",
-   "title": "Visa and Mastercard cyberattack: were Australians affected? Leaked files list Australia, but no card numbers",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObkY2N3V1aFVhRmRlWXcxYjZ3M2pLSWx4YUNOMjZwXzJCRF85U1I3dXh1TVZXM0FMMTZ2eGg1WUZZbk1UcTF3WFFZdi1iU0hkZi05LXBDaklMUV96MVNNZUI3czdIcG5GZVViTnFwMEw4empmX0Z5YWRQdzhra1h3NDJmMFJoLVptNGYxOXpBZmFURVk1aHZkeHcyWGFEay1Db2E0SlQ2SlRDZzVp?oc=5",
-   "source": "Nacionale",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-11-20T11:32:14Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Adelaide Now",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTG41a19HTi1paUppVkdiOFk1TEdwSlJxMUpzem9TaFJBTHJxbVM4Y3JZVW1vbTFPb2N0cXlDQkhUcXprUExYTnNaVzQyNE9TNWQyb3NIM2RtbFZFdV9zSmZqd05kNHZ1UF9oTk1YYVNQZFdNRUtwcEZoWkctTExIZElsekZHVlZZb05LRDN1bG5ZVVJGbGhVTHV6ak5xdThqSENSTUdoeTZEOWJzMkdRRndSWTBnaXVpazhTZEJSUjV3WE1oRmFRRVFYZHJUYzNpbEhrcm81ck5ZZFdDNXdKb3ZPSlY?oc=5"
-    },
-    {
-     "source": "TechRadar",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWTlmR05oUGZmZ0ZRc2EzY2xLR0x1dEh4NmdMeEZ0Y3dScno1M3lkcU15VEN0eXYySDBfOTBZUmNrcGpLRzVWNnBheHVLNU5SbGlvQWpTSEZUdXo3eUlOUWRDSzR1LUNNWEQ5bHMwM0tkM29fMEdQbVhtbloxNkVVbEpoQ3NxRkQ2d25BcGpTczM5NVQyUF9XTVRKdDhQT0VaN2Q2cThHZjh6Z0RySllMN0pUVGhpd0thYUVkbmZXbHNhRXFJUTM3M1pia1hmNTN4bWZ2eUd3?oc=5"
-    },
-    {
-     "source": "TechSpot",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR2pxamJfUzVYMzF0N3BXdGFfcmV6Yl84UWNlRGkycmlkM2VYR3hnc1JJS0dMSFN2a2dVUUpGM1lsTFk5NnJ0QmcwMEY3LTJJT21PQ3VIY0NORkJ3RWRKak5SQ1pPX0djVDVueGdnUGkwWWhfNEctRldvVTAwWmpqMUxkcXZZTWY0SGFqMHVRTXZzeEpfbXF2TXVIT3A?oc=5"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/"
-    },
-    {
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS2R0aHc1VDVIQ3QxYjZFTmdYTktsYjBPdUFfUlY4UVZPekNOSTVwS1JWR1hoVkVlTXFIdFNwakdEMHlXWlpWNWhMdWlZNHZjSTczR2hFUm02M3BBOG1sRzhDVlE1cTlPa1ppNWRack1rMTNfelJpWlJleENsVGhwYlFwdWZUaGd2TjQ1OG9rMzh2TzlEVE1mZmhyQVI2RTFkN25BVnFLNjRlUHBma29Gc05WVHBrTjVhaGNlQzlSaXlDZm9sOGhNZw?oc=5"
-    },
-    {
-     "source": "iTnews",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1FhZko4YjNScFVfVmhmWHVBQkFmdnRtUzZWQUJEbHhFejd5MEswWmwxSmVjTUU0cnp3SFB2N2RXZ0dPRmJyTjg2dlZhd3FqVVFJWEh5NERnVXdIcjVlbU5XbFI5U0pEU2I2R3ppRVZfWUpIOEk4WU93ZlpNN2lxVnlRMEFHZF9IRGg4dW1UMURBTzltNEVSOV9ydWhEa1plR0lHRWs3clhPQXBIR2VF?oc=5"
-    },
-    {
-     "source": "OODA Loop",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlc4OHQ5TUJQMWgza2RFM2JvSXkzVUFvT1V0aTNLdThudm1qM2VMdGRHendLLWdFbjE5RzJDS040c3RlekpjTFFlQWY1cDMtQWZyZ0dwaDFWTnBwZlBZYTZQZ2JyOEZYZFgydXltUUpMaHhhOElxa3lwVzZ1Mzg0cC1BSmxyV2ZfcVFZTDRRbWdJd3hPbk1YNDRtVnVEUkVQTUo2MXRaQUFtQUxzRWd1a29TQnRSQTBENHgxag?oc=5"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks"
-    },
-    {
-     "source": "Gulf News",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGNmSUdtSGtJYmdUanllbVhpQ0J4VXBwYWlZczdsRUFiSXhlVGZDekNNckJRd3NYd3NKOGRGOFVIX3gwX0h4TVFNQUZNVndRMC1tTDBqYkpfb1RJdlZnaGRsM0tRZmZXUGNpbjBsVTUtdUVxUE5UeEg3ZG5jQWl5Y0JlUFByRGk5emNHalQzQ2ZwbVE1V09EREFOaGVYZEw1elh5RVlBVWlPSzNfQlkzc3VGZ2pYUdIByAFBVV95cUxNNG53M0VpcG15YXRoNEV1TkVOTUFLTWljaHZGQTVUbDA1alQ0Q3ZDQ3lwVHk3ZHhBaTIycE9wMHRXWDFlSkFJeTY2YVhMbllyNVZZbHczdnNBUXNHMWdlVlNTazFMTkxucFNZT0FXYmc0aE16bVpBVzZwWDhPblJKcGdEbThJbmRydGNfaG9IbTAzWGp6dUV0RXgzSmlJcTRIalQzVmdyNVlWN1RtUF9TZEVHcjFsMVRJYjJ6UUhObkxveXRpNGdEeQ?oc=5"
-    },
-    {
-     "source": "The Original PC Doctor",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSEVqcUFQM3l0MHR3RVBuTXpCNWxzMDg0UjNNQm95enFKRWoxRXNjYmNTVFB5VHZ3S3REb04xWnBpWjMtbm40cXJ0UmpqSGF2el8tUnROelZMbW5NRUJyV0JxMEx3dFR5Nk1hRWpJQTRxSDIwOXo5ODZ2QlQ1cDRGY1lTSS0?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "e5e1b7c9c1fc",
-   "title": "Toronto real estate brokerage registration suspended after buyers say deposits not returned",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaXAycG5JWG1kN2Y3MXllZnRvb2xKS214SUc4OXA1ZXYxc3BqaGdMTFJjbUc1Um5yaXAyOXA5RDhLaWFXb2lhZjBDX1BqYTJualdtSkJ0aE5jRzFZTmdNRGVJd1VHdXlRcUlGai01ZUYwUS13UmxIS1RXalZndTItbjdMUERTcmNiOU05LWZrNHJkWnFteXN1TGF1TTM4Z1B6NGlzTXBR?oc=5",
-   "source": "Global News",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-20T11:00:20Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "6a744f24eada",
-   "title": "F5 releases emergency patches for critical BIG-IP RCE flaws",
-   "link": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-20T10:57:43Z",
-   "summary": "US cybersecurity company F5 warned customers to patch five critical BIG-IP vulnerabilities that attackers can exploit to trigger denial-of-service (DoS) or gain remote code execution. [...]",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html"
-    }
-   ]
-  },
-  {
-   "id": "2be32b97a1a6",
-   "title": "European Commission Confirms AI-Assisted Cyberattack Disrupted Services",
-   "link": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-20T10:51:42Z",
-   "summary": "The Commission took certain services offline to contain the incident, but it has no evidence of a data breach. The post European Commission Confirms AI-Assisted Cyberattack Disrupted Services appeared first on SecurityWeek .",
-   "score": 3,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "b6dced9e8be0",
-   "title": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
-   "link": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-20T10:38:22Z",
-   "summary": "SonicWall has urged all customers still running Generation 6 firewalls to retire and replace them immediately and stop exposing the devices on the internet edge, citing security risks fueled by AI-assisted attacks. \"Attackers now use automation and AI to find and exploit unsupported edge devices…",
-   "score": 5,
-   "tags": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "f5b6ed0f978c",
-   "title": "Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE",
-   "link": "https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-20T10:34:10Z",
-   "summary": "Tracked as CVE-2026-132825, the bug is a heap-based buffer overflow that could lead to remote code execution (RCE). The post Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE appeared first on SecurityWeek .",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0197,
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html"
-    }
-   ]
-  },
-  {
-   "id": "c9ddefa65f50",
-   "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-20T10:32:50Z",
-   "summary": "Threat actors have been observed exploiting a recently disclosed critical security flaw in Cisco Expressway to breach a Russian organization shortly after the public release of a proof-of-concept (PoC) exploit. The activity involves the exploitation of CVE-2026-76466 (CVSS score: 9.8), a…",
-   "score": 8,
-   "tags": [
-    "Data breach",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Data breach",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "epss": 0.027,
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/hackers-exploit-cisco-expressway-vulnerability-soon-after-poc-release/"
-    }
-   ]
-  },
-  {
-   "id": "dc6901c8a6d8",
-   "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
-   "link": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-20T09:38:15Z",
-   "summary": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026. The vulnerability, tracked as CVE-2026-123890 (CVSS score: 9.8), is a case of…",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "epss": 0.0493
-  },
-  {
-   "id": "09d3f14eaae7",
-   "title": "Windows 11 KB5132057 update released with 28 changes and fixes",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132057-update-released-with-28-changes-and-fixes/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-20T09:25:35Z",
-   "summary": "Microsoft released the KB5132057 November Windows 11 preview update, which comes with 28 changes, including improvements to Windows Search, Windows Hello, and the Run dialog. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "1842d6db44a6",
-   "title": "N-able Blames Service Disruption on Cyberattack",
-   "link": "https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-20T09:08:35Z",
-   "summary": "The incident affected Mail Assure and SpamExperts Hosted Cloud and could have led to credential theft. The post N-able Blames Service Disruption on Cyberattack appeared first on SecurityWeek .",
-   "score": 2,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "8ab170603bb7",
-   "title": "More Than A Quarter Of Ransomware Victims Need Six Weeks To Recover",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGZRYWNrYWZITHIzeVJOWnJqb0JDc3pmWDFQaVdQUndGT19tVC1VdGlIVkVsSU15QUVZeGZEOVYza2tqeUlfMVJ6MTRIVEhBcXZqZGlhYTZueU9hQ3o4eDZnVzVoV2F3SkJNSFRJU1dsM2xfektFWHRqY2djbG1yc2F2OHBCMjFVNVB4UWZ2aHNXVEUxZ0Iw?oc=5",
-   "source": "SMBtech",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-20T07:41:46Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "ba74506a96ac",
-   "title": "ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs",
-   "link": "https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-20T07:11:39Z",
-   "summary": "Threat actors have been observed using the ROMULUS ClickFix malware delivery platform to deliver a previously undocumented remote access trojan (RAT) that shares similarities with CNCMachineRMS. \"ROMULUS likely operates as a delivery service, distributing CNCMachineRMS and Legion Loader through…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "c63b78669bf8",
-   "title": "UK MPs Warn of Cyber Risks as Coles Investigates Breach",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fNGtWblJtMk9MNzVyUWZWeGMyS1dLYlY5NEFBT1drVk9VQVdYQTRva2JudWZNcy13QTNPUHVqSTJDQUYweE9BdG5ZYW8ya21aRlNtWUlHMjY2WjI1SjRXbGJHTEVGY3BScjJZalJybjRkaEtRWXc?oc=5",
-   "source": "cwibc.co.id",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-20T06:43:54Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "fa700a4eb8ce",
-   "title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-   "link": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-20T05:30:01Z",
-   "summary": "A newly disclosed unpatched zero-day technique called FastUnlock lets someone with physical access to a locked Windows computer start programs without signing in. Whoever uses it gets only a limited account, not administrator control of the machine. The method was posted yesterday by a researcher…",
-   "score": 5,
-   "tags": [
-    "Actively exploited"
-   ],
-   "why": [
-    "Actively exploited"
-   ]
-  },
-  {
-   "id": "75ef3449bb34",
-   "title": "Exclusive: Hitachi Vantara informs employees, including Aussies, of data breach",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHRDV1k5QU1sYVgwLUhWZGd1SEg4ZlJuSUVuZnNLQ09uRWswdjFSaTc0WDN1eGdST0daYnFLUDgzdzUwU0hLeTF5RXo5b0VBamlXaG1icmtLRnBKZWx3Y1oxZFItSzdxT0E3ZTEtRVlMdzNBNjh1Z0txTUE0TEJKUkFGVTZtdVZqOFdnWDFseDZWanBCZjhPVFc4bmxJQ1FJUXZZUERQVUlPbWhhRmJiUWRtT1BUVWZN?oc=5",
-   "source": "Cyber Daily",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-20T05:23:24Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "47bc6fb0681f",
-   "title": "Ransomware Victims Face Weeks Of Downtime As Attackers Target Backups",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMk0yUGhTTWIxNXgyVGRnUEtaV2U4UHFWRHRNd0NUZGVNaENZQWg3UTNZcklmNnozUF9SdHpqM3pudy1JN2Y3LXRLMXB0YjlBY3o0LTVqUVFNcHRyczN5VXdQcHdLV3owc1dFSmlJQmtEOXExd19mMXNnMlhKT1BpV05fMGk1ZU5jV0t4bXB6UkFVdDZ2UlJxWlF3?oc=5",
-   "source": "SMBtech",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-20T03:04:51Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "09a6cf8a3f86",
-   "title": "Rocket Mortgage Fined $6.7M By NYDFS Over Cyber Lapses",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WcmwwbVFtbWhOOFQzRXBfX2dNNHVxZmdPeUZjVEFOaTB6dk4yeUVzMzNVSnZ6RlB4c2ZTQ1R4YmNHbDMwUmRhdHlsZW56NnR3WXo3QmJyaV9mbU5rOGVtUTB0ZHhhUUc0d3FjekZZNXJjd2PSAXNBVV95cUxOVnJsMG1RbW1oTjhUM0VwX19nTTR1cWZnT3lGY1RBTmkwenZOMnlFczMzVUp2ekZQeHNmU0NUeGJjR2wzMFJkYXR5bGVuejZ0d1l6N0JicmlfZm1OazhlbVEwdGR4YVFHNHdxY3pGWTVyY3dj?oc=5",
-   "source": "Law360",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-20T02:40:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "e60f53cef3c6",
-   "title": "ISC Stormcast For Friday, November 20th, 2026 https://isc.sans.edu/podcastdetail/10188, (Fri, Nov 20th)",
-   "link": "https://isc.sans.edu/diary/rss/33538",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-20T02:00:02Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
   }
  ]
 }
