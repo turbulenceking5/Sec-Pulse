@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:53:53Z",
+ "generated": "2026-12-04T22:31:25Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -21,26 +21,26 @@
   },
   {
    "name": "ASD / ACSC in the news",
-   "ok": true,
-   "count": 5,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 9,
+   "count": 11,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 3,
+   "count": 5,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -52,7 +52,7 @@
   {
    "name": "CISA KEV",
    "ok": true,
-   "count": 25,
+   "count": 28,
    "error": null
   },
   {
@@ -100,11 +100,210 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 36,
+   "count": 38,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "524e2ebfc037",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-04T21:56:42Z",
+   "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "7d247f4a25f9",
+   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-04T20:39:25Z",
+   "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "6cbd8b15beb1",
+   "title": "Real estate fraud complaints point to nearly $2M in potential losses",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFF0Rkt1TmVMbmdybzZtbWF2eXVnMmtRZnBkTVUyLUxNdTNMMjRDdGxaS0ZWWmlMOVBOLXdzN1YwSzZ3cTdlc0Z4RGFWV2M5UFRBSnNweGJ4M1duNXBSOFBnY0FGMVd2SEc1cURZd1VUNjNEOEZ1QUxGXzh2QjI5OVR5WVFFanhrZEg3Y1l2d3U3eUpZeDA1cE14bHYtd2h4bTNv?oc=5",
+   "source": "Moorpark Acorn",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-04T20:09:19Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "09c14f27d7f2",
+   "title": "Couple Spent Thanksgiving in Their Dream Home, Only To Learn They Fell for TikTok Rental Scam",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3BjWnU1Zk43UkpKUU5yYnB4ZzhXQlRfU1RpQ2hDWW5UUmhYd3dqRV9mTTZGZnhZSUVJS1NuYnlLQ3c0UWtLZFRTNHZrZk55NDBCWnU1aERuRkZCRXJvT0d0d0VSbjgteVNIeklUNFlvWGlxMWVqbFpia2xfNG9SZGw0dmtKZw?oc=5",
+   "source": "Realtor.com",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-04T18:09:51Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "7697a23da5fa",
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-04T18:09:49Z",
+   "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+   "score": 0,
+   "tags": [],
+   "why": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    }
+   ]
+  },
+  {
+   "id": "8d50f433820e",
+   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "link": "https://isc.sans.edu/diary/rss/33576",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-04T17:26:31Z",
+   "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use…",
+   "score": 4,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.7254
+  },
+  {
+   "id": "4b3aec135898",
+   "title": "November's Outages Are a Resilience Wake-up Call",
+   "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-04T16:25:19Z",
+   "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "7609e1ac9654",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-04T16:16:11Z",
+   "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "4edf83fff5e5",
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-04T15:13:53Z",
+   "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "23bfdd1f01f9",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-04T15:00:10Z",
+   "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "7c0dc986abc4",
+   "title": "Who's Responsible for the AI Agents Running in Your Network?",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-04T15:00:00Z",
+   "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "e17b6b3d8b12",
+   "title": "Woolworths Says 14 Million Australian Customers' Data Exposed in Cyber Breach",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0VrQzdiSW5RbF9ocnRCUVJwd0RKaFhWRkloejAzNmdVUi1qWjgwSWJaajdNajhmN0szaklkeDJqLU9aNnl2Y20zZTkyOGM2bGRoSDNneXJycHloVWVUSXdsN0F4WmlzSFZHb0daVHNzNnlGWmFLMHN2WDBoMWJJbTNkeWNIdml6RjZGNEVaTXR6UXotZ0VDeFUzQUFPRGxyOHpxWVFQUWZvWlJRdWc?oc=5",
+   "source": "NTD News",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T14:51:38Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5"
+    },
+    {
+     "source": "WTVB",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1ZUaDdrSU9LbFlBU1NLQlF3YU5zYUpBRkpyVV9RUmpER2lWN1lobV9iS2gwY1EzTWwtazd3dE05c1VuSUVqU1Rmd0FmSnZTc1VHc1R6QTVaVkZManR3cmtfeGREV3c3SUk4SGZ3akFoZHBpakRnWkJuMkotT3hDaW5tRXoyQU4ySkh0bnJvcGNYTFBnbHc1MXdnRGhtVHJUS3JxSWsxRkxuaWM?oc=5"
+    },
+    {
+     "source": "Insurance Journal",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WNzI4dTM0MmxCUWE2R0xFeUJKc3c2MUI5d25POXFUWUZhRTV5SWNMQTNmVFE4WlViYzVRdFVUUFdRc1ExZDcyYmp0UDN4WUpRVG1zb254MnlUV01MdGVtMUNJRWNocjVISmc4SFVHZ19CTFlVZzJWRnNvUUMtZw?oc=5"
+    }
+   ]
+  },
   {
    "id": "1d8e19e4666e",
    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
@@ -119,33 +318,17 @@
    "why": []
   },
   {
-   "id": "9120ccc187fe",
-   "title": "Woolworths Says 14 Million Australian Customers’ Data Exposed in Cyber Breach",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WNzI4dTM0MmxCUWE2R0xFeUJKc3c2MUI5d25POXFUWUZhRTV5SWNMQTNmVFE4WlViYzVRdFVUUFdRc1ExZDcyYmp0UDN4WUpRVG1zb254MnlUV01MdGVtMUNJRWNocjVISmc4SFVHZ19CTFlVZzJWRnNvUUMtZw?oc=5",
-   "source": "Insurance Journal",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-04T14:01:58Z",
-   "summary": "",
-   "score": 14,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "WTVB",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1ZUaDdrSU9LbFlBU1NLQlF3YU5zYUpBRkpyVV9RUmpER2lWN1lobV9iS2gwY1EzTWwtazd3dE05c1VuSUVqU1Rmd0FmSnZTc1VHc1R6QTVaVkZManR3cmtfeGREV3c3SUk4SGZ3akFoZHBpakRnWkJuMkotT3hDaW5tRXoyQU4ySkh0bnJvcGNYTFBnbHc1MXdnRGhtVHJUS3JxSWsxRkxuaWM?oc=5"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5"
-    }
-   ]
+   "id": "04161675e605",
+   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-04T14:14:58Z",
+   "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "score": 0,
+   "tags": [],
+   "why": []
   },
   {
    "id": "3d04164c61d0",
@@ -192,6 +375,29 @@
    ],
    "why": [
     "Identity"
+   ]
+  },
+  {
+   "id": "2081a943c023",
+   "title": "DoorDash Data Breach Exposes Users in AI-Driven Attack",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mTlp3T3RhVC0xaFdaZFFjY0UtblVjcWFuOVhUMEtCczhlanQ0eExjQzJzSk1iNFE3ak13Ums4OTU0NFNVNTVwVTVXeEJFdUI1NVVQbUltUU5SYW5reHZHUkF4LUJPdw?oc=5",
+   "source": "SQ Magazine",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-04T12:45:21Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHpCeGxSbkdMZHNGc3FIb3hEOFlnV2hINjM1RUg4dlJMMVFKLTRSd2FyS2VSRkdjU1oyYXVLYm9MMTNyNHNoZzRQbjQzZF9BTV8tbkgtMlJTNHpYc2FkOVV3cUhmMG5YQXRhTVRSLUZ0eW5rRnk1cDVCWkdFTDBHN0ItZw?oc=5"
+    }
    ]
   },
   {
@@ -300,6 +506,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
     }
    ]
   },
@@ -344,19 +554,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
     }
    ]
-  },
-  {
-   "id": "2ce1bfce29ed",
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-04T09:56:39Z",
-   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will…",
-   "score": 0,
-   "tags": [],
-   "why": []
   },
   {
    "id": "f1026d54089f",
@@ -420,6 +617,23 @@
    "why": [
     "Australia",
     "Data breach"
+   ]
+  },
+  {
+   "id": "be138bf98864",
+   "title": "DXC’s Xchanging Subsidiary Falls Prey to Ransomware Attack",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNS3RzQUhseGVlT2U3TEc4dnVOS3VaMXVqMVVjRUVlYUlMdUV0YUY0S3ZybHYtS0JEUG9KMVk0MS04c05DVkdfY0RqRmRwRnpVVllMZjhVTHRUWXdTU1g5MWl30gFiQVVfeXFMUE1LdHNBSGx4ZWVPZTdMRzh2dU5LdVoxdWoxVWNFRWVhSUx1RXRhRjRLdnJsdi1LQkRQb0oxWTQxLThzTkNWR19jRGpGZHBGelVWWUxmOFVMdFRZd1NTWDkxaXc?oc=5",
+   "source": "CISO Mag",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-04T08:10:30Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
    ]
   },
   {
@@ -539,25 +753,6 @@
    ]
   },
   {
-   "id": "8074cbb1973b",
-   "title": "Woolworths data breach has the potential to be largest in Australian history",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlEzbm1YM2RTaXZlX2ZPQWlCWE5UOVJlQnBZaUp5bXJjcktZaW9MUk1qVEE1SGRVclE3OGxEdEZfVko5ZGF0RW0zZWV6WlFoalJvdFF3WFBpSnBsMUV6STJ1NVRBbTlvTl9sYXA1TEVueDFGZERiU0xFS3dFWlZqS1B0bFlKQ0pIV1FrNlZYR3otcFFVR3c?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T05:49:57Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
    "id": "caa11bc6800c",
    "title": "Teetotalled: Dan Murphy’s confirms data breach impacting thousands of customers",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGFUbzQxaWFtWFNSdHB4WGpCUDdQcnAyemRNUU12Y3Y1dlRXa01UcXpISWVJRW9XRVRHcnRIeFN5S2ZUU2R6TWFPUVJicVRCVFF2Yks4S2ZyNU5sYllWM2F3bUJieXRfR2x4TjRmRUp1Szk2QlQyUWE1dEY5U1ctUUt0RE9HVUo3RXA5Wkk5cWJMZVQtV2N6WEJKaW0taHUyd054amNhaTNtZ3J3SGJISGZ0ZmhNenJLX2ZiWkhJVGE?oc=5",
@@ -630,6 +825,25 @@
    ]
   },
   {
+   "id": "8074cbb1973b",
+   "title": "Woolworths data breach has the potential to be largest in Australian history",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlEzbm1YM2RTaXZlX2ZPQWlCWE5UOVJlQnBZaUp5bXJjcktZaW9MUk1qVEE1SGRVclE3OGxEdEZfVko5ZGF0RW0zZWV6WlFoalJvdFF3WFBpSnBsMUV6STJ1NVRBbTlvTl9sYXA1TEVueDFGZERiU0xFS3dFWlZqS1B0bFlKQ0pIV1FrNlZYR3otcFFVR3c?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T04:20:18Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
    "id": "4f71df926cda",
    "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
    "link": "https://isc.sans.edu/diary/rss/33574",
@@ -641,23 +855,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "44d200be0730",
-   "title": "DoorDash reports AI-driven data breach, user details exposed",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHpCeGxSbkdMZHNGc3FIb3hEOFlnV2hINjM1RUg4dlJMMVFKLTRSd2FyS2VSRkdjU1oyYXVLYm9MMTNyNHNoZzRQbjQzZF9BTV8tbkgtMlJTNHpYc2FkOVV3cUhmMG5YQXRhTVRSLUZ0eW5rRnk1cDVCWkdFTDBHN0ItZw?oc=5",
-   "source": "Ticker News",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-04T02:20:32Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
   },
   {
    "id": "c7c62d4ce62d",
@@ -698,6 +895,10 @@
     {
      "source": "Insurance Business",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTm1LU1otX1IxMGtyXzl6S214bElXbjRxb3FPVjVrY01uTWczWExib1RzWG5QY0pld192LTNQWDNJUDQySnRfQUF0S1Y2d1k2dmY5UlU5Zml6eE9LV09ETlZsdl9MUGFINWtJdU1lUW95UmJhQUd2Skh2YlFfYzAzLUZtLUFWZjRzSF9ra1VwZ0JNZGpiamx1TDBWLWRRa2UxMEdyMktUVFpoSThaWklUU2lwaHNyZ0RhdWVkQXVZc3B1cU9BbFlEUVBwUl82VWVzeG9kMTBwYko?oc=5"
+    },
+    {
+     "source": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMEZNU0laTDJMUWhPRUNWN2dzdWwxZGZZYTBPbUxUS3hjUkR6SnBPSjhIYkVkc1JGdTFYYjlPaEh2NEtDXzJBaGIwdHN1a0hCeENhUW8tNkZXTG9HM0p0cVhLWEFUSnVCcWR6SHJ6Ujk4a0JIRW1ta3p1RWtsbERqTVRCT3FYQnc?oc=5"
     }
    ]
   },
@@ -717,6 +918,68 @@
    "why": [
     "Data breach"
    ]
+  },
+  {
+   "id": "61106af58b40",
+   "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-04T00:00:00Z",
+   "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations,… CISA remediation due 2026-12-07.",
+   "score": 7,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Vulnerability",
+    "SaaS / cloud"
+   ],
+   "epss": 0.015
+  },
+  {
+   "id": "f03f9196b465",
+   "title": "CVE-2026-80325: Ping Identity PingIDM — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-04T00:00:00Z",
+   "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain… CISA remediation due 2026-12-07.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.007
+  },
+  {
+   "id": "d82c2a3f3138",
+   "title": "CVE-2026-80326: Ping Identity PingIDM — Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-04T00:00:00Z",
+   "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain… CISA remediation due 2026-12-07.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.006
   },
   {
    "id": "7689f1d56a2e",
@@ -769,6 +1032,23 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "7f3c696583b1",
+   "title": "Japan's Crypto ISAC Teams with U.S. SEAL to Speed up Breach Detection and Response",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPek1iWHZPTGVYbUVWbVJDelpwUWMxYTB1eHdWZTZuOXctdmhtYy04TTUzNEQwOXNzYkhCQTdaR3NrOHFIMGh5TTdKdHExNmtXQ3dleGlKa3pKV2EzSEdiZjBGY2xEOTZsM0RQb0RJMHNndWJVWlNPUFpLZ0ZRaW9TaUNnZ1NLOWkyZzE5YXJkQndudw?oc=5",
+   "source": "Briefs Finance",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-03T22:10:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "fd6efd20b3ef",
@@ -906,6 +1186,37 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    }
+   ]
+  },
+  {
+   "id": "f830cc2a280c",
+   "title": "Monash IVF Halts Share Trading After 'Material' Data Breach",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOURfOGRhb0xCcGExNXd5UURpMkFqb25fNkctZm1ENGlNbHBIcGM0d3JxLTlRUC1jUjVIRG02TlFsSHBMOGpBZzlrbzhKRVBNOHNkOF85NTlHMXVxWC04ZDNLOGROb2JZVXZ5SnhUSm9Yc3lkUEtMSHpvOWpaNGltSEZVUVV1OWJYQmZLdklNOHp1Q2VSZnl4bmQ2Mlg0dFZRUlE?oc=5",
+   "source": "Dosya Haber",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-03T17:56:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "www.suaralandak.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdE9CR1dqREtXbTM2bkRmXzVOS0pJVG1DQm9QeGhHZ0VvT1J5Q2xrTGF4SnpSN0VJNzBBRXhESjZlVWNfTUtRY3BpODdMU3VaeDNtTGl6alZpbzl0dk84cFdBbC1NQQ?oc=5"
+    },
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnFhMTdZc00yVWVNcTdyblpwOTgtNmN3dTFFV1JSSFhaemJZUU9mXzhBMjd5V1JrNG9jQmN6UnFvSXFpNWcyclNUdHhWcFI3LU5JaktUaExRZ3h1aWFyNDZXejJXdnBGbXV6YjU2VVBsUWtSTjgwRmRzdnhiempqWnROYw?oc=5"
+    },
+    {
+     "source": "SMH.com.au",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEZ3cGVWNDBjd1o4U19YUVdNVVUzM3Z3OFA5dGMwb19Nemg1UUVSM0Z0bFdzU2VyZWpJcUlmR1Z1bUtGU3NvTW9vS0tGX3JWcC1TWU1tWlNSdlMzZzBMcnQ1THl6OTZSZFlRSE9kQzZKUndDeUpGVDBDQ1lLV1ZwOXVQMnNSdVFmRzNJMmI1dmd5b3JoWFB0VmRybjl4cDRoSS1lT0hMRGExSHM?oc=5"
     }
    ]
   },
@@ -1480,33 +1791,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "5738266f994c",
-   "title": "Monash IVF Halts ASX Trading After Major Data Breach",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdE9CR1dqREtXbTM2bkRmXzVOS0pJVG1DQm9QeGhHZ0VvT1J5Q2xrTGF4SnpSN0VJNzBBRXhESjZlVWNfTUtRY3BpODdMU3VaeDNtTGl6alZpbzl0dk84cFdBbC1NQQ?oc=5",
-   "source": "www.suaralandak.co.id",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-03T02:35:57Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnFhMTdZc00yVWVNcTdyblpwOTgtNmN3dTFFV1JSSFhaemJZUU9mXzhBMjd5V1JrNG9jQmN6UnFvSXFpNWcyclNUdHhWcFI3LU5JaktUaExRZ3h1aWFyNDZXejJXdnBGbXV6YjU2VVBsUWtSTjgwRmRzdnhiempqWnROYw?oc=5"
-    },
-    {
-     "source": "SMH.com.au",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEZ3cGVWNDBjd1o4U19YUVdNVVUzM3Z3OFA5dGMwb19Nemg1UUVSM0Z0bFdzU2VyZWpJcUlmR1Z1bUtGU3NvTW9vS0tGX3JWcC1TWU1tWlNSdlMzZzBMcnQ1THl6OTZSZFlRSE9kQzZKUndDeUpGVDBDQ1lLV1ZwOXVQMnNSdVFmRzNJMmI1dmd5b3JoWFB0VmRybjl4cDRoSS1lT0hMRGExSHM?oc=5"
-    }
    ]
   },
   {
@@ -6847,286 +7131,6 @@
    "region": "Global",
    "published": "2026-11-23T22:02:46Z",
    "summary": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "adc0fa1468e4",
-   "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
-   "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-23T21:21:42Z",
-   "summary": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/"
-    }
-   ]
-  },
-  {
-   "id": "c01f8c41d8fc",
-   "title": "US Cyber Director Pick Signals Shift Toward Expertise",
-   "link": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-23T20:13:48Z",
-   "summary": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "ad3d2932dda1",
-   "title": "OpenRouter drops AI providers over leaked prompts and secrets",
-   "link": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-23T20:00:20Z",
-   "summary": "OpenRouter removed three AI providers from its platform after discovering that they had violated their stated data-handling policies and exposed sensitive data. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"
-    }
-   ]
-  },
-  {
-   "id": "53716c4432ab",
-   "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-23T19:42:20Z",
-   "summary": "Microsoft is warning customers that a security vulnerability in Azure API Management (APIM) Classic tiers was exploited to steal stored API credentials, with Norwegian authorities linking the flaw to cyberattacks against energy companies. [...]",
-   "score": 7,
-   "tags": [
-    "Identity",
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Identity",
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/"
-    }
-   ]
-  },
-  {
-   "id": "f714b48247a9",
-   "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
-   "link": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-23T18:38:40Z",
-   "summary": "LaLiga, Spain's top men's football league, disclosed a data breach that exposed personal information belonging to users of its services and those of some affiliated clubs. [...]",
-   "score": 3,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "915f3346d793",
-   "title": "Acadia Health Data Breach: Ademi LLP Investigates Claims for Possible Damages Suffered by Customers",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPZE5oNWpxeW5WdzQyMHQxSjlLUEpFRmdNQWlVamdvdFdidU1ZOW5lYUR3TjJYSG15dno4enQ4WVhVQlhwSExqazJoT2J1RE1FU2c5TmZZMmRMbzU1R1lLSHNrOVFZZnp0eC1hcmdVcmlod08xc2hJNFZ5MzA0UDFTdVdhN1NtUXZVYUlYNUZqLU9UMVRaOFBYRV9QVEw5c05YUE1ZSWNRRmZ1YVFEUW5NZy00aVdSNUpweGhaRVMxa01zNVN2ZEF2UWtFYzBLZnNJNkdjdk1vZUZmSkVFelJBRVAwanBWdDVNdEtHSzNtSDZ4VUtvWG9zbnVEcE14VXlKa0ZkX1ZkSTdTSVdGd2ZUdndVRTFhcEF3SG03alJrTTBqdw?oc=5",
-   "source": "GlobeNewswire",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-23T17:55:49Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "5e9db5537b61",
-   "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-   "link": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-23T17:45:52Z",
-   "summary": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
-   "score": 4,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "a73df680ca27",
-   "title": "Nvidia confirms it is investigating possible third-party data breach, says it will 'continue to monitor the situation'",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc0R3ZHJxQWkzbFAxc3NFV3ZsR0lOYjRpaDdySTVfTFNZcGJpb2xBdEtzLUwzZ3paZnBkUUZJZzdxdUxuZkdGc3hDQ3VXNTBFY2pmZHU5cF83OXlVYlVvRXJvbDdUYk5DeGFZajg0WkhGUTJtTGdyNGo4YWVlS1pNLXhPXy1ENUVCbU5RdzYyLVpJd0lRTG1ZUjh3MXZaOHpvakg2TkRDUmlrUk5nRDAtNmNKaWx6dlc1Y2JMdFcyX0NsNEx2anIwbE5vdUwxZ3lBY0VBeWxyUGM5cGhyVFNFT2dZb1VFbkpCN2c?oc=5",
-   "source": "TechRadar",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-23T17:05:00Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "0af9a7510182",
-   "title": "GlobeTopper loses $2.5 million after hackers steal $70k in gift cards",
-   "link": "https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-23T16:50:01Z",
-   "summary": "A cyberattack disrupted operations at B2B top-up solutions provider GlobeTopper, causing an estimated $2.5 million in lost revenue, while the attacker redeemed digital gift cards worth $70,000. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "aa5656ac595b",
-   "title": "Keeper Security launches emergency breach response service",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaU9meURLSkd6R1NGT0xwZlIwTGdubHlucDY4MVhBWk9GYlVFdmpTdTk1Nk4tYndXYmliLUVVR19idS1HZE1FWkNGMGJTQlBhUWVfNEJ3UE43RGJvZmRYZENCQVl6N0hXd2tFREtJRnltamVWRUZPQ3FuMDZJUDQ4WVpKcFRObDdhc3lOX2lXM2ZERFc0LWc?oc=5",
-   "source": "ChannelLife Australia",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-23T16:30:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "f1ad34292135",
-   "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-23T16:17:21Z",
-   "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
-   "score": 4,
-   "tags": [
-    "Actively exploited"
-   ],
-   "why": [
-    "Actively exploited"
-   ]
-  },
-  {
-   "id": "be138bf98864",
-   "title": "DXC’s Xchanging Subsidiary Falls Prey to Ransomware Attack",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNS3RzQUhseGVlT2U3TEc4dnVOS3VaMXVqMVVjRUVlYUlMdUV0YUY0S3ZybHYtS0JEUG9KMVk0MS04c05DVkdfY0RqRmRwRnpVVllMZjhVTHRUWXdTU1g5MWl30gFiQVVfeXFMUE1LdHNBSGx4ZWVPZTdMRzh2dU5LdVoxdWoxVWNFRWVhSUx1RXRhRjRLdnJsdi1LQkRQb0oxWTQxLThzTkNWR19jRGpGZHBGelVWWUxmOFVMdFRZd1NTWDkxaXc?oc=5",
-   "source": "CISO Mag",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-23T15:52:27Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "ca0d1bdeb307",
-   "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-   "link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-23T15:10:48Z",
-   "summary": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door. Sometimes they just use one that's already open. This week's stories show how quickly a small opening…",
-   "score": 5,
-   "tags": [
-    "Actively exploited"
-   ],
-   "why": [
-    "Actively exploited"
-   ]
-  },
-  {
-   "id": "594a8d6fa697",
-   "title": "AI Agents Are Creating a Shared Responsibility Gap",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-23T15:00:10Z",
-   "summary": "AI agents operate across multiple platforms, creating security gaps when no single vendor can see or control their actions. Token Security examines the shared responsibility problem and explains how organizations can better manage agent identities, permissions, and accountability. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "f88275a520e7",
-   "title": "phpAfterShell Vulnerability Revives PHP2Shell’s Attack Path",
-   "link": "https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-23T13:58:07Z",
-   "summary": "If a session overwrite operation is interrupted, an attacker who controls the fresh data could trigger data deserialization and RCE. The post phpAfterShell Vulnerability Revives PHP2Shell’s Attack Path appeared first on SecurityWeek .",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "4be13f5936ea",
-   "title": "Microsoft testing fix for Windows 11 Bluetooth audio quality drops",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-23T13:28:45Z",
-   "summary": "Microsoft is working to fix a long-standing Windows issue that has been causing significant audio quality drops for Bluetooth headphone users. [...]",
    "score": 0,
    "tags": [],
    "why": []
