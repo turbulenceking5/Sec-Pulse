@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:25:08Z",
+ "generated": "2026-12-04T04:21:33Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -21,26 +21,26 @@
   },
   {
    "name": "ASD / ACSC in the news",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -100,11 +100,195 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 36,
+   "count": 35,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "4f71df926cda",
+   "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+   "link": "https://isc.sans.edu/diary/rss/33574",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-04T02:30:12Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "44d200be0730",
+   "title": "DoorDash reports AI-driven data breach, user details exposed",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHpCeGxSbkdMZHNGc3FIb3hEOFlnV2hINjM1RUg4dlJMMVFKLTRSd2FyS2VSRkdjU1oyYXVLYm9MMTNyNHNoZzRQbjQzZF9BTV8tbkgtMlJTNHpYc2FkOVV3cUhmMG5YQXRhTVRSLUZ0eW5rRnk1cDVCWkdFTDBHN0ItZw?oc=5",
+   "source": "Ticker News",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-04T02:20:32Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "c7c62d4ce62d",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-04T01:08:48Z",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "5da16df85d64",
+   "title": "Australia’s Monash IVF says cyberattack exposed sensitive patient information",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd2xfNjRubVhFX2JNaFdQUDNqY1FSOTBWaU9WSWhBTFIxSS1SeFpuY0RtbUFjaTg5eW5SYnFIcjhCejk0enlEb21tZTYxNnAzUnp2THdkcjdHejJucmQxT2lrYm9fYnlmUExZWDM5a0UxWlh5b0VyY2RaMXhPVk1vTnNjaVg3cnpjLUVGSUxCT3dwVm1lcmo5V3FTR2ZZYnpNN2szOWE1S21TZ1M4bjlVVGUycF9tckY3Tmk5TTBNaEpkS1hTLUVpZi1zNUgxcHJIUzNlTkkyOFpTMGM?oc=5",
+   "source": "The Straits Times",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T00:45:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Insurance Business",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTm1LU1otX1IxMGtyXzl6S214bElXbjRxb3FPVjVrY01uTWczWExib1RzWG5QY0pld192LTNQWDNJUDQySnRfQUF0S1Y2d1k2dmY5UlU5Zml6eE9LV09ETlZsdl9MUGFINWtJdU1lUW95UmJhQUd2Skh2YlFfYzAzLUZtLUFWZjRzSF9ra1VwZ0JNZGpiamx1TDBWLWRRa2UxMEdyMktUVFpoSThaWklUU2lwaHNyZ0RhdWVkQXVZc3B1cU9BbFlEUVBwUl82VWVzeG9kMTBwYko?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "50dd20bc44bd",
+   "title": "DoorDash hit by AI-assisted cybersecurity breach; customers' personal data stolen | Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZktBOHAySEQxRWRzellOZ2NKSVZjcEtuRXNuZTlNc2M2ZHNnYkhyUUZlRzlodUdMcGlPLXY1Zl9PMERBZEg3Wl9SZDlJVDJ5eFI1Z1NaRFlHVHBwOTJpcFcwMHhNRjRWOE9fZ00xNW1WcjhxcFJtZ0FEWk5SU3RZWFc3SnVmM3cwUWR1TENkb05LQUo5WUQyb1pzSjV2WW5zaTk3T3RqeXhDNnJDa0txX1ZHWVQyTVhlUVVSYlp6MHZwVW9UZXlpcFp1emNHMEdYd09CSl8yUzBfMWZpdWdJT3IzLUbSAeoBQVVfeXFMT2F0VHpMUTNKZWd0TzhJaE9feVVPREJ3UGlRT1F2SzhNRE9yaC0xM0ctZm01OFJERHNWWmlFb2xxY1JnRHVxM3I1TjM5eUpmN0JDOFlZUjREVWJLNXJKcTd2V2JzUVhYZ1djUl9TZVVDbjJzOVI4SG5BNTJIVUpmRm0tWGlVRXREMVJiZVNXUlNjZ1BNZkJQay1xQzFQdU9TTUMxeWlUOWJwNldEZW5vTEFHaFZZMzR3SUN0LUMyTFZRLVlac2NTa2xHQmRlZi1aTk9XM3JGSWtsTng0MHJwalBzU3d1amJhRnR3?oc=5",
+   "source": "Hindustan Times",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-04T00:28:12Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "7689f1d56a2e",
+   "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+   "link": "https://isc.sans.edu/diary/rss/33568",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-03T22:54:45Z",
+   "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "c304995626e0",
+   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+   "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-03T22:51:31Z",
+   "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "ef77bd9e0205",
+   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+   "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-03T22:27:31Z",
+   "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "8d874a183ff4",
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-03T22:14:03Z",
+   "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "53b81878a034",
+   "title": "11 gov’t offices flagged for data breach reports",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU25taktkN0VzRl85SXd5T3dYdklsNVA2dUxXbS12QXVrUTdVOF9IOTlud3VHRFFYOHJQTlFPYnYyWE1URUwzSW14U1hNUkx6aXlNZlZYQ1NqcWQzX2JyOE1aOEMwd2NnYjlPUzZ5NGJQUDRyVFAwZzRseThUQjNvOGNtV1RpU3Rva3EtMjFn0gGTAUFVX3lxTE8xdkNkOHpGRWFOYjRiZEFicWp4eThYWnZPSVZjT2kxenB4bXlPa2xCeF9BS0RNZXRXZDFjX19EVGlJSGNxOURVQ3NZaW1jQWxydmpGUXlsa2pJRUhsSjNUVVZjZDRHS1VuZk8yanlZWlZrVDQ2NXFBbXhNVnBXYV9sU1QwMHJoR0xlbGg5SFpBcGxpdw?oc=5",
+   "source": "Inquirer.net",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-03T21:42:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "7545287f0d70",
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-03T21:39:06Z",
+   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "6107bed1cb4b",
+   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-03T21:23:04Z",
+   "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
   {
    "id": "9f890f579048",
    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
@@ -120,6 +304,23 @@
    ],
    "why": [
     "Vulnerability"
+   ]
+  },
+  {
+   "id": "edbff4d52e90",
+   "title": "Globe and Mail says customer info exposed in cybersecurity breach",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHRnZVRjB5ak9KVzJGenhhUW85RUJ1Ymh1MklXcFpUZDl1NjhneDF6LXhsQTVhNXFjNV84?oc=5",
+   "source": "Howl.Link",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-03T20:56:16Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -140,22 +341,48 @@
    ]
   },
   {
-   "id": "13f39e10910a",
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
+   "id": "bfc8b50758ad",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
    "region": "Global",
-   "published": "2026-12-03T19:21:39Z",
-   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-   "score": 4,
+   "published": "2026-12-03T18:23:43Z",
+   "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or…",
+   "score": 6,
    "tags": [
+    "Identity",
     "Edge devices",
     "Vulnerability"
    ],
    "why": [
+    "Identity",
     "Edge devices",
     "Vulnerability"
+   ],
+   "epss": 0.0104,
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    }
+   ]
+  },
+  {
+   "id": "8ec3d30069e3",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-03T17:45:35Z",
+   "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding…",
+   "score": 2,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
    ]
   },
   {
@@ -234,19 +461,6 @@
    "why": [
     "Ransomware"
    ]
-  },
-  {
-   "id": "7689f1d56a2e",
-   "title": "?Yes!?: A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33568",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-03T16:26:17Z",
-   "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.",
-   "score": 1,
-   "tags": [],
-   "why": []
   },
   {
    "id": "9b96157153da",
@@ -445,6 +659,21 @@
    ]
   },
   {
+   "id": "d01b5d9dce5d",
+   "title": "Recent experiences of AI-enabled offensive security tools",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVVnVkZjTE5maHpBblJwNHR4LUhxS1dMd09uRHJVOU82UWZ1bjlWSzFya0R4S0dyNFlsczNxVjNYcWdiR0o1MDVCMUNTdWhJblJJNFNkeGJEU1NGWmx2NU5leTVhQkh5QmZfMUhVMmJCMW9TeHRTZjFtdUxBQjJGenhKMUxuRTdUUVlFUGgtdVptY2phdUE?oc=5",
+   "source": "cyber.gov",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-03T12:00:00Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
+   "why": []
+  },
+  {
    "id": "95c47fb88279",
    "title": "Commercial real estate leaders risk costly repercussions from underestimating cyber threats",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTG5ZR3hCcXoxdlczZ0o0al9TNnRGdVNMd1dlZHFTdHUwbWs1TXhzXy14czRpdy05eVEydmVhNzdOR04xS2dicVJ3SWVmcnkwX1FJUkJBWDlid0MwbTI3RXhEaHJxdVRheFMtUTRiVGZZMkJoY0x6TXlhNGxaMHhranBJQ3prNXg2bWw2blozRXE1cTVSM0YzVjVBd0NyRUJqblJzWWVucmhsYUh0UDFrU242OU9lOC1COWtxQ2tqNXkyYUtH?oc=5",
@@ -460,21 +689,6 @@
    "why": [
     "Real estate"
    ]
-  },
-  {
-   "id": "d01b5d9dce5d",
-   "title": "Recent experiences of AI-enabled offensive security tools",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVVnVkZjTE5maHpBblJwNHR4LUhxS1dMd09uRHJVOU82UWZ1bjlWSzFya0R4S0dyNFlsczNxVjNYcWdiR0o1MDVCMUNTdWhJblJJNFNkeGJEU1NGWmx2NU5leTVhQkh5QmZfMUhVMmJCMW9TeHRTZjFtdUxBQjJGenhKMUxuRTdUUVlFUGgtdVptY2phdUE?oc=5",
-   "source": "cyber.gov",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-03T11:45:50Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "Australia"
-   ],
-   "why": []
   },
   {
    "id": "0042b773395a",
@@ -760,7 +974,7 @@
   },
   {
    "id": "306751d74e7f",
-   "title": "WATCH: Fortinet Philippines country manager Bambi Escalante highlights the emerging cybersecurity threats in 2026, particularly the use of artificial intelligence (AI), stolen access, and adaptive attack methods, during a press conference in Makati City on Thursday (Dec. 3, 2026). She also…",
+   "title": "WATCH: Fortinet Philippines country manager Bambi Escalante highlights the emerging cybersecurity threats in 2026, particularly the use of artificial intelligence (AI), stolen access, and adaptive attack methods, during a press conference in Makati City on Thu",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOUhmdk1jR0FIQkNKOGhvVmxGVFFkbmY4b3pQdlhWb09yT0lyNElNbW52NjNVT2x2alNwWlNRYXFWU3B3NjIwYzJ4V0NlTUpVV25FUTkxY2p5OERWVzM0Z2x4YWhiUEJYV1lXVlNiSzJiUUNjMTF4WkU2TkNqcWViSzY3R0twaE1EQ0pla0ZmOC1HNE5JVkc5dzE2S2VtWk0xeEZhbE5vUUNiRE9TTmdMMTNoZ3hUOUJxajlyZnZpXzV4YnBtMDByMFFNeTBkVFhrbnU0dQ?oc=5",
    "source": "Facebook",
    "feed": "AU breach news",
@@ -793,6 +1007,33 @@
    ]
   },
   {
+   "id": "5738266f994c",
+   "title": "Monash IVF Halts ASX Trading After Major Data Breach",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdE9CR1dqREtXbTM2bkRmXzVOS0pJVG1DQm9QeGhHZ0VvT1J5Q2xrTGF4SnpSN0VJNzBBRXhESjZlVWNfTUtRY3BpODdMU3VaeDNtTGl6alZpbzl0dk84cFdBbC1NQQ?oc=5",
+   "source": "www.suaralandak.co.id",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-03T02:35:57Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnFhMTdZc00yVWVNcTdyblpwOTgtNmN3dTFFV1JSSFhaemJZUU9mXzhBMjd5V1JrNG9jQmN6UnFvSXFpNWcyclNUdHhWcFI3LU5JaktUaExRZ3h1aWFyNDZXejJXdnBGbXV6YjU2VVBsUWtSTjgwRmRzdnhiempqWnROYw?oc=5"
+    },
+    {
+     "source": "SMH.com.au",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEZ3cGVWNDBjd1o4U19YUVdNVVUzM3Z3OFA5dGMwb19Nemg1UUVSM0Z0bFdzU2VyZWpJcUlmR1Z1bUtGU3NvTW9vS0tGX3JWcC1TWU1tWlNSdlMzZzBMcnQ1THl6OTZSZFlRSE9kQzZKUndDeUpGVDBDQ1lLV1ZwOXVQMnNSdVFmRzNJMmI1dmd5b3JoWFB0VmRybjl4cDRoSS1lT0hMRGExSHM?oc=5"
+    }
+   ]
+  },
+  {
    "id": "63a9d84153c9",
    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
@@ -806,6 +1047,29 @@
    "why": []
   },
   {
+   "id": "3bb196f72f4d",
+   "title": "Troubled fertility chain hit with data breach",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTU5oTnhwWjA5WjJrQXlwekMxaHo5aTlySGtHTjY4a00xN25vZ1lBbEVBMU1VaF91UzZ1cXJfYWtlb0F5eE9iY3JYRnR0cWhKT0tjWDZwSjVPYUZMVmhXdEtzaVdEbDFvSXFqalVDTmNmVmdHU1NreTVoV3hiRTMwWVNMS3RPNXRDUDFqUVdWTVgzMTZR?oc=5",
+   "source": "The Courier | Ballarat, VIC",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-03T02:18:31Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Great Lakes Advocate",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWJUcWZiak41N2RNRlpMbExFbXUzT2h4ZmRIRzhBSjZnUGFfZFVVNjRWTlpYeVVpU0lGTlB4VGtHVk4zZWRfN01zTGxXTWNPRTR6Q2pCLWdSYUpBeTAtZ3BKZDBnSTNyaWJ6YjNLRXlMczNpakQyOU1LYnBlZlV6b2x2YWNTbE9hZFVlYmdGcU0wbjB1XzR4R3c5dnBJakE?oc=5"
+    }
+   ]
+  },
+  {
    "id": "476df3175fa0",
    "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
    "link": "https://isc.sans.edu/diary/rss/33572",
@@ -817,29 +1081,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "5310f4f1c3f4",
-   "title": "Monash IVF in trading halt over 'material' data breach",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnFhMTdZc00yVWVNcTdyblpwOTgtNmN3dTFFV1JSSFhaemJZUU9mXzhBMjd5V1JrNG9jQmN6UnFvSXFpNWcyclNUdHhWcFI3LU5JaktUaExRZ3h1aWFyNDZXejJXdnBGbXV6YjU2VVBsUWtSTjgwRmRzdnhiempqWnROYw?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-03T01:51:53Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "SMH.com.au",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEZ3cGVWNDBjd1o4U19YUVdNVVUzM3Z3OFA5dGMwb19Nemg1UUVSM0Z0bFdzU2VyZWpJcUlmR1Z1bUtGU3NvTW9vS0tGX3JWcC1TWU1tWlNSdlMzZzBMcnQ1THl6OTZSZFlRSE9kQzZKUndDeUpGVDBDQ1lLV1ZwOXVQMnNSdVFmRzNJMmI1dmd5b3JoWFB0VmRybjl4cDRoSS1lT0hMRGExSHM?oc=5"
-    }
-   ]
   },
   {
    "id": "a3a46c0d4ff6",
@@ -856,23 +1097,6 @@
    ],
    "why": [
     "Phishing"
-   ]
-  },
-  {
-   "id": "a9602ad18c4b",
-   "title": "Troubled fertility chain hit with data breach",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWJUcWZiak41N2RNRlpMbExFbXUzT2h4ZmRIRzhBSjZnUGFfZFVVNjRWTlpYeVVpU0lGTlB4VGtHVk4zZWRfN01zTGxXTWNPRTR6Q2pCLWdSYUpBeTAtZ3BKZDBnSTNyaWJ6YjNLRXlMczNpakQyOU1LYnBlZlV6b2x2YWNTbE9hZFVlYmdGcU0wbjB1XzR4R3c5dnBJakE?oc=5",
-   "source": "Great Lakes Advocate",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-03T00:58:44Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   },
   {
@@ -1022,9 +1246,9 @@
    ]
   },
   {
-   "id": "b620b5156cef",
+   "id": "7d37329bbf7f",
    "title": "Foxconn hit by data breach as hackers demand $15 million ransom, threaten to leak stolen files on December 19 | Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVXJ6Z1lra212VDdRMW1tYldHU2VaWlFZTFA0WWZxSm40dVVsMTVaaWZGeTN6VENXVk1qLWRvenI5LTB1NmFNaW5mUzhoSGczWmlhcGpzTVhldnJPT1BRWjVfdmpmeXpOZy1fWHhIQnRMRnYwelZuYlpiT3I1U0IwZWkwdzlrVUxiS1ppbEN4SlpUV3lBMFNBcGd6TnZ2U1FIejlBTFE2UDNUV2xoVDBkOFcyMzNZbnBYYXN2WjJQS1I1YXoxRFJ3RS1YcTFPVlpEUTVaVHUwSTRSQjk1Zjhyb2pDd2gzdXV4dUctZjdJaGtHUlFZRnpVQ1huQ2I3eDlMVXNJY1Z0UWtsYzNxckNN0gGPAkFVX3lxTE5VcnpnWWtrbXZUN1ExbW1iV0dTZVpaUVlMUDRZZnFKbjR1VWwxNVppZkZ5M3pUQ1dWTWotZG96cjktMHU2YU1pbmZTOGhIZzNaaWFwanNNWGV2ck9PUFFaNV92amZ5ek5nLV9YeEhCdExGdjB6Vm5iWmJPcjVTQjBlaTB3OWtVTGJLWmlsQ3hKWlRXeUEwU0FwZ3pOdnZTUUh6OUFMUTZQM1RXbGhUMGQ4VzIzM1lucFhhc3ZaMlBLUjVhejFEUndFLVhxMU9WWkRRNVpUdTBJNFJCOTVmOHJvakN3aDN1dXh1Ry1mN0loa0dSUVlGelVDWG5DYjd4OUxVc0ljVnRRa2xjM3FyQ00?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYUtKLW5TNnhHZzIwZWJ5VDFFNDRhNnRIdE9IU0hJSV9nOG0wWVdiWUNTb201TGQwWDB5S1FLMnBfdEZCM1FUcDlRczZiWDRUNTFxekQ5b0YzMGR6XzBmbWZYR3h2V2ZWUGlsaFBKYjFJRkpvcVhkMFkyaVdHblk5QXZ5N1RVTEJ5aVcwcEJhZGFVWVFCNzE1aVNfNThvVlpyTTJzOEVteGpGREVOa0k4UzV1bEdRaTBhU0NqOWFZaU5UdXNrSHJIbllnN3FFdmpudDBJRDB1N00wRkxtaGh3V1JJVzN5RHlGSmtYWnI3QkxWOS0ya1gzVWp4ejUtTEJNdEpjUTNkQVJIUdIBjwJBVV95cUxOVXJ6Z1lra212VDdRMW1tYldHU2VaWlFZTFA0WWZxSm40dVVsMTVaaWZGeTN6VENXVk1qLWRvenI5LTB1NmFNaW5mUzhoSGczWmlhcGpzTVhldnJPT1BRWjVfdmpmeXpOZy1fWHhIQnRMRnYwelZuYlpiT3I1U0IwZWkwdzlrVUxiS1ppbEN4SlpUV3lBMFNBcGd6TnZ2U1FIejlBTFE2UDNUV2xoVDBkOFcyMzNZbnBYYXN2WjJQS1I1YXoxRFJ3RS1YcTFPVlpEUTVaVHUwSTRSQjk1Zjhyb2pDd2gzdXV4dUctZjdJaGtHUlFZRnpVQ1huQ2I3eDlMVXNJY1Z0UWtsYzNxckNN?oc=5",
    "source": "Hindustan Times",
    "feed": "Real estate cyber news",
    "region": "Global",
@@ -6884,229 +7108,6 @@
     "Vulnerability"
    ],
    "epss": 0.0186
-  },
-  {
-   "id": "de8cd31c4430",
-   "title": "Oneida County real estate: See all residential properties sold, Nov. 9-15",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUpfd3VnWG4xR0RTYXNaUHBGNmh5ZDlEQmFVNVV6blRnT3RWcTY1UnZPUDdnSHNaNHhqeUlqNnprMzgzRzd5by1BVWJHZmozRjJHMFV0RzlPMG83eU1TYzVIX3Ria195U1ozUTJDNVJoSzJWQnJWbjV2dHpJOE5fSTU5S2RzWWt2VGwwLTdTWGtZUnV3SUVMRllMZkRfQmctX1VDUUVKN0VOYVBTR1FCaUhaemUtZDJ3WWpyWW5xcmJ6dw?oc=5",
-   "source": "Syracuse.com",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-22T20:26:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "f6ee8bdc262f",
-   "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-   "link": "https://isc.sans.edu/diary/rss/33530",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-22T18:40:18Z",
-   "summary": "BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "5cb853167678",
-   "title": "Madison County real estate: See all residential properties sold, Nov. 9-15",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYkpKREVjLVVjT1lwMXpvX09rNlZxYUMwd3pqQndsQTZ4T1N6d0h4ODNtT3R0R0xqQjMyN1h6eTNKN1RLQWpyYmtkWDlZZVhvZTdRcFpJR2NMd0N0QkgwOVhOeDRZR2pLWWFDUXp4Q0x3NUM4RDZDODNFakxlcEFYNFFRZFZEZFhqMjd6aEV2TzBwbDRzMTdoM2haSktNVWJZdk15b3lYdlhhUU1kSEVhNC1jeTVPZlZuQXdNWDJiTG9YN1E?oc=5",
-   "source": "Syracuse.com",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-22T16:46:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "855a50efe0f3",
-   "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-   "link": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-22T15:43:04Z",
-   "summary": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "2361e0929a29",
-   "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-   "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-22T15:15:25Z",
-   "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html"
-    }
-   ]
-  },
-  {
-   "id": "ea51b7bd2b69",
-   "title": "On the 22nd, President Lee Jae Myung repeatedly refuted the suspicion of breach of trust in the Daej..",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlSUZvQ2ZzWnJ2ODNGdEJadEQ2SDVqR0duQ3ZfUWFZY0hhdTVBOHFVRVNKV2dhZ1ZFR0NmekgxZzhZNl9tdmhUMTFSblpsQmFVWU1j?oc=5",
-   "source": "매일경제",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-22T09:13:12Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "0be8ff22df4a",
-   "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-   "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-22T05:03:41Z",
-   "summary": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "670ffd6d4560",
-   "title": "Cloud Service Providers Uganda: 2026 Licensing and Data Compliance Guide",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzhOaG13VUhRVzZLTy12MTJ3Zl9oX1gwMDhOVFMzSlhMSW5PZGRKcXV3a1JtZnBkMXZtUXNFaVpMRlBaa0JEQm96U1JCMUFvNFU0ZnNNZ1VKUmFsRDFPMU04WkVqVGpYcC14MXpQajhjMkdUQTdIYWNabVU4MlRJSm5sZHpYRy1XY2k2eGZkSTNwUk5rZ3c?oc=5",
-   "source": "Global Advisory Experts",
-   "feed": "OAIC / Privacy news",
-   "region": "Global",
-   "published": "2026-11-22T03:12:33Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "aeb7ef21f8ed",
-   "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-   "link": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-22T00:53:02Z",
-   "summary": "The FBI is investigating an apparent hack of a national law enforcement database that it maintains. The post FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "9f2af01a2aa9",
-   "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-   "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-21T22:59:58Z",
-   "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "Identity"
-   ],
-   "why": [
-    "Data breach",
-    "Identity"
-   ]
-  },
-  {
-   "id": "1e1dbef95d66",
-   "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-21T18:01:58Z",
-   "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. [...]",
-   "score": 15,
-   "tags": [
-    "Real estate",
-    "Microsoft 365",
-    "Data breach",
-    "Vulnerability"
-   ],
-   "why": [
-    "Real estate",
-    "Microsoft 365",
-    "Data breach",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "43ac47294e6e",
-   "title": "FBI hack update: Trump jokes about NCIC database breach as leak concerns grow | Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS1JkbGVOR1pIOWJIWVRDMUx3OFpJSE53NnFvMzhEMkgxMk9IY0xkSzVLRWFuQlpJeUR4d0V3cUIwRU9JV0R6SnJJUWw5b0JvTXBMeXl5Tk1DQ2lqaVFYUXpZN0tnX3F6R3h1VHJteWZVU01wMjIzQkJhX2hZY2M0X25xMU13Ni01QlkxcjhQSm5IZVl1MXplRFB4S1NwTUc4YXFIVjdfZXZwYVJfQ25SMHBjcF9KUHUwN1R2VGllTEw0OFpsTmVXck5LNjlERGVDbFBGM0wwOENGQ0huM3pxbEdqSU0zMUc4YXl2cUF4TWZaR3PSAfgBQVVfeXFMTUloWmpzTTZnbG5WNDM0dGQtSWFMUXZuX1E1U1FWU0RUT0NzQy1aZlFkZU0yWWRYVFY1Uk1iMVhBS0lDcVRVSWZhdkIxN1JScW1EM0Q1Umk3cEhTMk9aOVRFdVZLVzN3V2ZJOW1KbWd2aFNhS1JqNll0Yzd2Y1AzUlJPX3JWVFpBQzRqc2g0b2dIYUx1NW1MekZMejZTaUlxZWZrNWs5R21ZZ19KVXRkSFlXb3FCN3RhejY2MVEtdFhubzJYelBSaEZKVUdhb0NFdnAtUDNNYjZuZ0M5ZlhpVW04dmc5VU41TVVQZk9MS19vSC1CSHp2Zng?oc=5",
-   "source": "Hindustan Times",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-21T17:44:40Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "12c1b3dc2b59",
-   "title": "Gurugram: 32nd Avenue's directors among four arrested in ₹32.4 lakh real estate fraud",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUTFiajZteWF0d3lMZWRvdmRJdndUT2ZraUd3V2hYWlB1VU1icFNzWEV5SWYwZmlyV2NuaHdZQzAwQVMyMFFmQ3dXWUVyTFpiLTRxMGp0MmJJQndRYlBFYVZ3S05WT2VOa2pMVDJ4TmMzZzJEemxvTnNxN0dlMlJfMkVWLUJ5RUtWTzhhRDBQXzJNT0huRDU5Mk00Sml5ZVZ4V0ZxZV9Pb1cwREk5aGdWek5MWnJGbzhYLXh3d0xPSDNUMlRzMVYyWFhPdGtGSDY1Mk1OQnRIQlNzd0RnbW5LWjRpZlZLS2PSAewBQVVfeXFMUE52OFRhYWF4ZnVOYzB5eGlpWWpfUEV6ZUducXpMZGNLUVpYM3VlSE1UUnJpdXNmeVlvYVFrUkhwckdZRmM1ZEJsZXhKWDJLTEtENEwxT2lUY085TEVzWVp0b2ZwT2xTX3ZLLUJIOU9PTTlEN3Yzbno4TDF1VDNlOVp5cjdFc3dBUnlSYUJ3WElrYlNlTmZYM0FBVHdDRi0zbWllVU13SjZkTlBzTjd3QmtpLVpiWGNCQ01Za0xGZzIxMHpMeDd6RUFSLUdQdk5KdnpsWU1wd3JWbUJtdDlSWlB1cHZmbUZ0SFU0eGY?oc=5",
-   "source": "ET Realty",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-21T15:04:03Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
   }
  ]
 }
