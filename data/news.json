@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T07:51:15Z",
+ "generated": "2026-12-05T18:01:53Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -28,19 +28,19 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "error": null
   },
   {
    "name": "Real estate cyber news",
-   "ok": true,
-   "count": 4,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -82,7 +82,7 @@
   {
    "name": "Microsoft Security Blog",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
@@ -100,11 +100,110 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 33,
+   "count": 34,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "3a40f2d15c4d",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-05T15:05:15Z",
+   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "09ee05503634",
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-05T14:10:19Z",
+   "summary": "[...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "2ce1bfce29ed",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-05T11:17:01Z",
+   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will…",
+   "score": 0,
+   "tags": [],
+   "why": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+    }
+   ]
+  },
+  {
+   "id": "615036abdf2c",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-05T11:16:48Z",
+   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "d4d78b40951e",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-05T11:04:59Z",
+   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072…",
+   "score": 5,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "epss": 0.0047
+  },
+  {
+   "id": "3a698d7f728a",
+   "title": "Woolworths Says Cyber Attack Exposed 14 Million Customer Records",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVBvbTlJQVl4Y3ByVHpYSUdJbGV2Q2R2LUxJZ1d3UU9yYTdnZUJyUUR1VGNjVjVZWHJIV0laSTMxZ0JpWEpOcllodElXN2dGMjJnQ1dTd0Zkd3FCUFdPbGMzRGJZYV9CWi1UWVNSUmRuemxmcXhEdGFCZVpVWFlPSDJXX05VOGNKdm5jMXNXNzllbEd0RFpra1dUMnpmX3ZqanZFYTB5M3NoaDZDN1ljQWtuZ3R0NjQxODNSbi1RSWxGbVN6Y0NWZWpFU0Z1eWIy?oc=5",
+   "source": "UrduPoint",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-05T09:05:01Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "bf5b1116b5d1",
    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -259,25 +358,6 @@
    ]
   },
   {
-   "id": "7697a23da5fa",
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-04T18:09:49Z",
-   "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-    }
-   ]
-  },
-  {
    "id": "8d50f433820e",
    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
    "link": "https://isc.sans.edu/diary/rss/33576",
@@ -400,13 +480,13 @@
    "why": []
   },
   {
-   "id": "a77bc527cbfd",
+   "id": "adf6411381a9",
    "title": "Gov’t bodies told to explain missing breach reports",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3ZlTXZCSDVTaktrTUM3WEU5enU2SUNQa0JLUVdOYTNDNVNPRjBuNDY3WmE0T2dMbEIxUHZLblR6R3V3OVVwN1dUZ3pqdnpKb1pudkszT1laUlg0bWxlSmdxRnhtWllyQy1uUDFVVWNzeFJTRllpbUxfbjkwRzhybFR6ZE9Kck90UWfSAZcBQVVfeXFMT1ppeUtWUXpwakxSblE5YjQxTzg3VFN4SGJ3QlplYmRsVGJTMUlSeEpMNTBhWW9sN1ZjUmR0TUVBXzc2QlBsOTZWekhzNE1KUXR6OE92Y0xrOF96NFFPcmRCQ2NralEweFlBeEIwVWFMZzNYN2ZhNXJrekJrVmViQlJlWC11cTIwM1pUSFBfYjRHNVN0SmNXYw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWml5S1ZRenBqTFJuUTliNDFPODdUU3hIYndCWmViZGxUYlMxSVJ4Skw1MGFZb2w3VmNSZHRNRUFfNzZCUGw5NlZ6SHM0TUpRdHo4T3ZjTGs4X3o0UU9yZEJDY2tqUTB4WUF4QjBVYUxnM1g3ZmE1cmt6QmtWZWJCUmVYLXVxMjAzWlRIUF9iNEc1U3RKY1dj0gGXAUFVX3lxTE9aaXlLVlF6cGpMUm5ROWI0MU84N1RTeEhid0JaZWJkbFRiUzFJUnhKTDUwYVlvbDdWY1JkdE1FQV83NkJQbDk2VnpIczRNSlF0ejhPdmNMazhfejRRT3JkQkNja2pRMHhZQXhCMFVhTGczWDdmYTVya3pCa1ZlYkJSZVgtdXEyMDNaVEhQX2I0RzVTdEpjV2M?oc=5",
    "source": "SunStar Publishing Inc.",
    "feed": "OAIC / Privacy news",
    "region": "Global",
-   "published": "2026-12-04T13:08:29Z",
+   "published": "2026-12-04T13:10:44Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -831,6 +911,25 @@
    ]
   },
   {
+   "id": "b8de7d960a25",
+   "title": "Australian supermarket giant Woolworths reports data breach",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWVSeS1yOENmSnZWa3pzOU50ZG5HTk8xUEFhTERraURoai1EX2JjWWhXNWdFdHNGMThadEVfa0VfRE5JelVVenZkejBieWgyR3Z0eHVDc0xJVkptemcyTVNlem5rVG9WeDNmUmliTEFleEVjZVJfZ0VxT1R3d2JkMmc4ZjlPUzlhTnJv?oc=5",
+   "source": "The Sun Malaysia",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T07:09:15Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
    "id": "f826bc33c8c8",
    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
@@ -862,6 +961,23 @@
    ],
    "why": [
     "Data breach"
+   ]
+  },
+  {
+   "id": "35534346b6f0",
+   "title": "The Australian Government's lead for cybersecurity. The ASD's ACSC is part of the Australian Signals Directorate.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWNBRERoNnRuZHl1blFGOERVNGs5bGhYNlhwOEZXSzFtcGZPNkQxY0Z4VWVpUXkxUTcxWkpuZkpxSTBkWEU4RUJGSnRjWWtaSXBnLV9tN21UM3k2Z08tMnhzWlgwSnNOcVROSDlyWFdndmtSSzhYX3dUVzF5dktSLXpwbGJBODFSVy1YWHh6TWdzaFU5SlZYYXhONUgxQVpSa0pfYzFCQjFEdjdI?oc=5",
+   "source": "cyber.gov",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-04T05:49:52Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
    ]
   },
   {
@@ -7012,138 +7128,6 @@
    "why": [
     "Identity"
    ]
-  },
-  {
-   "id": "b141796041db",
-   "title": "Retail ranks among least-insured sectors as ransomware attacks peak",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRm41dGN5MkU0X0QxZU5KVVJfdU80X25OcGk1Wkw5VjNUazVxNGZqZF9wbkYtbGlxZE1SRjI2a3pub0VqRnRrN1BkLUV1ZE0yLUl4M3BacW1mMGJ2S05pcG1nUWRPX0hMenJBajNXMHN2bGNkLV9GZWxVNEM4dER2eWxtZU9icFc2cEtranNDcmxMZVpzZW95UC1aY2ZuUXhlNDF2VFNVZTFkOWNtN0tvZ1B2M3p1UDVNWVppZEhvb29rS0luTUxFSA?oc=5",
-   "source": "Insurance Business",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-24T08:15:08Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "f81f8adf1410",
-   "title": "Clear Group adds London HNW and real estate broker Alexander Miller",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdUxpT0lLUFYtUWpTQVVLUGNUN2J2U0stTWRUZnlqZ1FxaTBvV1hUaEl3VG9VODB3S0c0TUpvUjg4RlAxdkg2Uklkc19aUkZsQ2YtZW9yU0VOQnBJVmQyUFRxZVpLQW9hOExTMXJBT3BlQjduMVp1OG5TZXFWeHM0NU9ySy0tVTB2NWRuMVRnTXgySDJFU2ppSkZwZnRHdmwwYXMwYkQ5cUJyRGZhWHZWdWFYM3VUNDBEcWJRTURidjVBa0NHM05rM0ZjdUd5X1hZWHNVOA?oc=5",
-   "source": "Insurance Business",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-24T07:17:28Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "a0a25e5ec068",
-   "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-   "link": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-24T06:02:57Z",
-   "summary": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. \"It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time…",
-   "score": 8,
-   "tags": [
-    "Microsoft 365",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Microsoft 365",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/"
-    }
-   ]
-  },
-  {
-   "id": "14a00d8221c4",
-   "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-24T06:02:45Z",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below - CVE-2026-134624 (CVSS…",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "epss": 0.0186
-  },
-  {
-   "id": "573c3eb87449",
-   "title": "Hackers Use Fake Chrome Extension to Steal Login Credentials and Spy Through Webcams",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42TTFTZldXc3RSbkFJMzgwZWZjT2tFNE10cUdmUmZzRUNjZEdwTEszNk9JX1dMbXVRWVVDR3l5MjhyOXZrNFpwTmRqSUg0UVdBT2VGQlpaTdIBXEFVX3lxTE43bXFQOVNpVnRSb1pQdG0yaVlwX1hxR1JKU0hRMndBSy1QR1hoRUZ6UklZV2x2QTlyWXMtalZBa0VIcG5wblE1Wm5vLVZKcWY1M3VaLS1qNzliMVJl?oc=5",
-   "source": "GBHackers News",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-24T05:22:04Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "36c32778b931",
-   "title": "The real cost of a cyber breach: What CFOs need to know",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYmJJX3VlT0FxWVZnMzZ4MkR0bXlaUzNUTTNDZDlHamo1dlBKQnpQYjBfSndCMmFfblFsWEk1TzVENjdTN0YzVm1ya2JVRjlkUXhLM1dxVWxiMkYyczVRUmwxSEIyNTV5anRHMWx6Unk2TXExbEZZTUttdnA?oc=5",
-   "source": "RSM Global",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-24T02:54:24Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "74976701e761",
-   "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-   "link": "https://isc.sans.edu/diary/rss/33550",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-24T02:32:00Z",
-   "summary": "This subnet is assigned to a web hosting and virtual private server (VPS) provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph shows the DShield sensor activity over the past 90 days for this subnet and it is still ongoing as of this writing.",
-   "score": 1,
-   "tags": [],
-   "why": []
   }
  ]
 }
