@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:31:25Z",
+ "generated": "2026-12-05T01:09:29Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,19 +16,19 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
    "name": "ASD / ACSC in the news",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4,
+   "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 11,
+   "count": 13,
    "error": null
   },
   {
@@ -52,7 +52,7 @@
   {
    "name": "CISA KEV",
    "ok": true,
-   "count": 28,
+   "count": 24,
    "error": null
   },
   {
@@ -100,11 +100,45 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 38,
+   "count": 34,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "041efec5afd0",
+   "title": "Woolworths warns customers to brace for scams after data breach",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzM5SWlxRWR6dmRkVDZtSzVYWDU2NzJGR0pYYlJ0T2dHUGY3N0E2MFg2Z0pJYXNWRUlHTUstcG1NX08zVUZxZzhnaDhQNXdIUVloSUplYjB6ODUwd0FrUWR0NFVHenJGcjRvNE1iRUdjY3lGQWZobnc3dlU3UXVnOTM2cGxYTk5wZVhERzFfamhvNU9QYWowWGtVM0lYV2lPblRMNVo5Y2RSZTJ4bkE?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-04T23:23:10Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "7d5cc40dd9f3",
+   "title": "Urgent warning for Gold Coast theme park visitors after Village Roadshow data breach exposes personal details",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSjV4ZWdKdE9NeGRZUkRqMEFKLW1tR1Z5ek5sU1ZkX1JTVmpqY2hiZ3lFUl85N19aYVFHMEJsaTV4cGtUUmY5VDRrNXBjMGRiRm40ajhVeEJScE9tQnhjMmlpRmhsNFZ6TFQ2T1c3Nl9YV0NiNld4ZUVzOWVmRENsUF8yM18tRnRURVUweTZxdk9Md1BOeUFHNUdxMDBFUVFYYVBkYVdyeHdWVGtMNExxdlNwMVY2UzU3TjMzZmNSb0NBSnY4bkhyOXZIdVAzYUlFS3plSUhUc3E4bTRyc2pUNF9Uc05XRHRXQ2ZKT0pnRHnSAfYBQVVfeXFMUDcyT2FraTRHRGttNWRBZnUxanpPaVdnMS1hUG15clNZQUp3YTJoQ0t5WWJsWXZ2ZnkzSHcxUGpwelkwOUhMX0hJbXdWcjB1X2U0T2czZlliVzY4RVVfRUUxdFdQWnFvRnFzdUJCdk9jZEZIR2ZSbmVzMlB5ZGdfaUNxRVFfcE5ySjBobVFJM2dISC1RS0JZTk0tMmZ5OEI3bW04N3IyaHdoeXh4UEVQWU5OTkVYOHoxdUMtRGwzNWM5LWc5cVU2WjdnVDRMd2hQaVZrRVNfMTNWWktNN0tmclhsOW9FY2FvY1NUS1kwekEtQnZ2UHFn?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-04T22:43:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "524e2ebfc037",
    "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -150,6 +184,29 @@
    ],
    "why": [
     "Real estate"
+   ]
+  },
+  {
+   "id": "14a1d3e3d026",
+   "title": "DoorDash says AI-powered cyber-attack exposed user data",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmRPaUxSR1ZMOFAzejAwSEw0NUxIWElKV2tpWDJSVEFOejJwcU00ZExqeEFLSngxeFp3UmtybWtrVjlFY3BscGlFeFlQZ1NHd0RmVHY4LW83V2hmMFNLa0FvRFppRURPOFlvRlpnYWRGUTZsRklvSl9GblBIeFdRMjZLZFhOb0drLVpMZzhLNHZMNnVhQWhSbWFNY0l2aDNGVDVsTXVIWnRaaGV1TlpkSWNiRjRxYjliYkHSAc4BQVVfeXFMTzAxaGdtSmRCaklLdWVNNUtzVjVOdU1xdVNyUEhwaXV3OEFSMC1iWlNJQWFERGs1eHFYVWZWRGdjRU11M2FzRVVxODJMOFgtY3FEWTlBa01aSm10dzRiNWYzQWJvM0VBaGk1dVhsTGIxSGJfVTY1aFJvOEtqUHBhVVJqejNKaDJKVllZWldfYkM3N3ZFaFJPdzZVdDc2LUd4WFY3a1RQdXhqdzdxOC1xWTRldl95T1VReWswSlRWVjFiTHhjdFQ3Xy1XM3VGbGc?oc=5",
+   "source": "104.5 WOKV",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-04T19:02:40Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    }
    ]
   },
   {
@@ -259,26 +316,13 @@
    "why": []
   },
   {
-   "id": "7c0dc986abc4",
-   "title": "Who's Responsible for the AI Agents Running in Your Network?",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-04T15:00:00Z",
-   "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "e17b6b3d8b12",
-   "title": "Woolworths Says 14 Million Australian Customers' Data Exposed in Cyber Breach",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0VrQzdiSW5RbF9ocnRCUVJwd0RKaFhWRkloejAzNmdVUi1qWjgwSWJaajdNajhmN0szaklkeDJqLU9aNnl2Y20zZTkyOGM2bGRoSDNneXJycHloVWVUSXdsN0F4WmlzSFZHb0daVHNzNnlGWmFLMHN2WDBoMWJJbTNkeWNIdml6RjZGNEVaTXR6UXotZ0VDeFUzQUFPRGxyOHpxWVFQUWZvWlJRdWc?oc=5",
-   "source": "NTD News",
+   "id": "d262b7fa3540",
+   "title": "Australia's Woolworths says millions of customer records exposed in cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5",
+   "source": "thenational.co.za",
    "feed": "AU breach news",
    "region": "AU",
-   "published": "2026-12-04T14:51:38Z",
+   "published": "2026-12-04T15:00:00Z",
    "summary": "",
    "score": 13,
    "tags": [
@@ -291,18 +335,23 @@
    ],
    "also": [
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5"
-    },
-    {
-     "source": "WTVB",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1ZUaDdrSU9LbFlBU1NLQlF3YU5zYUpBRkpyVV9RUmpER2lWN1lobV9iS2gwY1EzTWwtazd3dE05c1VuSUVqU1Rmd0FmSnZTc1VHc1R6QTVaVkZManR3cmtfeGREV3c3SUk4SGZ3akFoZHBpakRnWkJuMkotT3hDaW5tRXoyQU4ySkh0bnJvcGNYTFBnbHc1MXdnRGhtVHJUS3JxSWsxRkxuaWM?oc=5"
-    },
-    {
-     "source": "Insurance Journal",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WNzI4dTM0MmxCUWE2R0xFeUJKc3c2MUI5d25POXFUWUZhRTV5SWNMQTNmVFE4WlViYzVRdFVUUFdRc1ExZDcyYmp0UDN4WUpRVG1zb254MnlUV01MdGVtMUNJRWNocjVISmc4SFVHZ19CTFlVZzJWRnNvUUMtZw?oc=5"
+     "source": "Free Malaysia Today",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVBlMVBKWkUxYjN2SnliVmhsbHYxSjFHdy1SQkYxRkMwdGhVZ1JNcW1VMDJsRUtZcGt2ellUeDJKMDUwQ3gwQ2FnLUhoUlFVeDhTQ0xOSl9SWHVzRUFMNWFteXFtSzFKYml5MzlPc01yWTZteXBYc0dwWnpNRVd3Zy0yZUg2a3p1eEUtRDZjYnZuWXZIQkJzaXY4SFdHOUQxeEMxNUYzTXN2TE9TWHphS1VJMERzZlJhZzcteDhBTGFiSHR5UldseFJsVkRlV0Q1MGdublFJMmtzZTQ?oc=5"
     }
    ]
+  },
+  {
+   "id": "7c0dc986abc4",
+   "title": "Who's Responsible for the AI Agents Running in Your Network?",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-04T15:00:00Z",
+   "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+   "score": 0,
+   "tags": [],
+   "why": []
   },
   {
    "id": "1d8e19e4666e",
@@ -569,6 +618,39 @@
    "why": []
   },
   {
+   "id": "7485b1cfc812",
+   "title": "Woolworths says 14 million Australian customers’ data exposed in cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1ZUaDdrSU9LbFlBU1NLQlF3YU5zYUpBRkpyVV9RUmpER2lWN1lobV9iS2gwY1EzTWwtazd3dE05c1VuSUVqU1Rmd0FmSnZTc1VHc1R6QTVaVkZManR3cmtfeGREV3c3SUk4SGZ3akFoZHBpakRnWkJuMkotT3hDaW5tRXoyQU4ySkh0bnJvcGNYTFBnbHc1MXdnRGhtVHJUS3JxSWsxRkxuaWM?oc=5",
+   "source": "WTVB",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-04T09:19:44Z",
+   "summary": "",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "NTD News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0VrQzdiSW5RbF9ocnRCUVJwd0RKaFhWRkloejAzNmdVUi1qWjgwSWJaajdNajhmN0szaklkeDJqLU9aNnl2Y20zZTkyOGM2bGRoSDNneXJycHloVWVUSXdsN0F4WmlzSFZHb0daVHNzNnlGWmFLMHN2WDBoMWJJbTNkeWNIdml6RjZGNEVaTXR6UXotZ0VDeFUzQUFPRGxyOHpxWVFQUWZvWlJRdWc?oc=5"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5"
+    },
+    {
+     "source": "Insurance Journal",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WNzI4dTM0MmxCUWE2R0xFeUJKc3c2MUI5d25POXFUWUZhRTV5SWNMQTNmVFE4WlViYzVRdFVUUFdRc1ExZDcyYmp0UDN4WUpRVG1zb254MnlUV01MdGVtMUNJRWNocjVISmc4SFVHZ19CTFlVZzJWRnNvUUMtZw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "3aae7f73c268",
    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
@@ -620,6 +702,23 @@
    ]
   },
   {
+   "id": "271a70b72162",
+   "title": "McKissock Promo Codes for Real Estate: Save 15% [Verified Discounts]",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42TjBTQlJrbmtycFM4ejRMMll4RkJjM2VMUWg2ZVVkWF9yc2lZaTJ6QXg3SUxhZ194UzlJODFaU2lfbWg3SVEwd0owVks1YV9jM09SdUVOSDlhX1RsYTZsR0htalRtd1k2cEkzbjdCR3BBTEV2NEE?oc=5",
+   "source": "Miami Herald",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-04T08:26:31Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
    "id": "be138bf98864",
    "title": "DXC’s Xchanging Subsidiary Falls Prey to Ransomware Attack",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNS3RzQUhseGVlT2U3TEc4dnVOS3VaMXVqMVVjRUVlYUlMdUV0YUY0S3ZybHYtS0JEUG9KMVk0MS04c05DVkdfY0RqRmRwRnpVVllMZjhVTHRUWXdTU1g5MWl30gFiQVVfeXFMUE1LdHNBSGx4ZWVPZTdMRzh2dU5LdVoxdWoxVWNFRWVhSUx1RXRhRjRLdnJsdi1LQkRQb0oxWTQxLThzTkNWR19jRGpGZHBGelVWWUxmOFVMdFRZd1NTWDkxaXc?oc=5",
@@ -650,25 +749,6 @@
     "Data breach"
    ],
    "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "ee8940b711aa",
-   "title": "Australia’s Woolworths says millions of customer records exposed in cyber attack",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVBlMVBKWkUxYjN2SnliVmhsbHYxSjFHdy1SQkYxRkMwdGhVZ1JNcW1VMDJsRUtZcGt2ellUeDJKMDUwQ3gwQ2FnLUhoUlFVeDhTQ0xOSl9SWHVzRUFMNWFteXFtSzFKYml5MzlPc01yWTZteXBYc0dwWnpNRVd3Zy0yZUg2a3p1eEUtRDZjYnZuWXZIQkJzaXY4SFdHOUQxeEMxNUYzTXN2TE9TWHphS1VJMERzZlJhZzcteDhBTGFiSHR5UldseFJsVkRlV0Q1MGdublFJMmtzZTQ?oc=5",
-   "source": "Free Malaysia Today",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T07:53:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
     "Data breach"
    ]
   },
@@ -855,23 +935,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "c7c62d4ce62d",
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-04T01:08:48Z",
-   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
   },
   {
    "id": "5da16df85d64",
@@ -1405,6 +1468,25 @@
    "why": [
     "Microsoft 365",
     "AI threats"
+   ]
+  },
+  {
+   "id": "76b61f08814e",
+   "title": "Karnataka High Court Reserves Decision on Quashing of Multiple FIRs in Real Estate Dispute; Developers Contend Breach of Contract, Not Cheating. Court Examines Whether Civil Dispute Can Attract Criminal Liability Under Sections 406 and 420 of Indian P",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aeE1walZKeFpzMTdNMlBfcmxzYnY2SXlwQjBYRDkyTEROQmVJTzFmQ1JFbmV4UU5OTE9fZk1XRDlNLXk5OWNMVGxMd3EwenRUXzdtVWpvNURxMnVxZzlvdHVGaFNYZw?oc=5",
+   "source": "Lawtext",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-03T13:09:37Z",
+   "summary": "",
+   "score": 14,
+   "tags": [
+    "Real estate",
+    "Data breach"
+   ],
+   "why": [
+    "Real estate",
+    "Data breach"
    ]
   },
   {
@@ -4002,23 +4084,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "271a70b72162",
-   "title": "McKissock Promo Codes for Real Estate: Save 15% [Verified Discounts]",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42TjBTQlJrbmtycFM4ejRMMll4RkJjM2VMUWg2ZVVkWF9yc2lZaTJ6QXg3SUxhZ194UzlJODFaU2lfbWg3SVEwd0owVks1YV9jM09SdUVOSDlhX1RsYTZsR0htalRtd1k2cEkzbjdCR3BBTEV2NEE?oc=5",
-   "source": "Miami Herald",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-29T17:44:14Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
   },
   {
    "id": "00939d404eda",
@@ -7081,59 +7146,6 @@
     "Vulnerability"
    ],
    "epss": 0.0112
-  },
-  {
-   "id": "bcdfeee02e85",
-   "title": "CVE-2026-131914: Idunno AntiCsrf — Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-11-24T00:00:00Z",
-   "summary": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users… CISA remediation due 2026-11-27.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0424
-  },
-  {
-   "id": "9705b45f3848",
-   "title": "CVE-2026-132165: Drupal Core — Drupal Core Remote Code Execution Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-11-24T00:00:00Z",
-   "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to… CISA remediation due 2026-11-27.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.1495
-  },
-  {
-   "id": "6a57f5edfd55",
-   "title": "Industrial Serial Gateways Broadcast That They're Insecure",
-   "link": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-23T22:02:46Z",
-   "summary": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
