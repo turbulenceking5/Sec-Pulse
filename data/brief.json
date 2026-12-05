@@ -1,83 +1,86 @@
 {
- "date": "2026-12-04",
- "generated": "2026-12-03T21:25:45+00:00",
- "title": "Sec-Pulse brief - Fri 04 Dec",
+ "date": "2026-12-05",
+ "generated": "2026-12-05T01:10:12+00:00",
+ "title": "Sec-Pulse brief - Sat 05 Dec",
  "items": [
   {
-   "id": "aee3105fdb0a",
-   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "id": "7485b1cfc812",
+   "title": "Woolworths says 14 million Australian customers’ data exposed in cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1ZUaDdrSU9LbFlBU1NLQlF3YU5zYUpBRkpyVV9RUmpER2lWN1lobV9iS2gwY1EzTWwtazd3dE05c1VuSUVqU1Rmd0FmSnZTc1VHc1R6QTVaVkZManR3cmtfeGREV3c3SUk4SGZ3akFoZHBpakRnWkJuMkotT3hDaW5tRXoyQU4ySkh0bnJvcGNYTFBnbHc1MXdnRGhtVHJUS3JxSWsxRkxuaWM?oc=5",
+   "source": "WTVB",
+   "region": "AU",
+   "published": "2026-12-04T09:19:44Z",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "838a9eeee592",
+   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1U2Qjl5cVR6bnM3UjZoMGFRS3ZrcldXa3daX2hKTmFWWTVNVjlwUGZGV016T1hxeGMyd3paM1BGR0JoNGVoZ1FEWW16Ujc1V1JvSV9JUDRvTW91U2ViNGpwamthaW5KczlBV0hfaHFBcFhTYVlYTUNMcjI3VXBxVWtBdzFKLXNKVTRPbGFDUjJMeFZPREI5Q2ZIWDhBT05rZ1NwaVhVR1BSMGtPNmVjX0xqVmJqSDVz0gG4AUFVX3lxTFBTVTZCOXlxVHpuczdSNmgwYVFLdmtyV1drd1pfaEpOYVZZNU1WOXBQZkZXTXpPWHF4YzJ3elozUEZHQmg0ZWhnUURZbXpSNzVXUm9JX0lQNG9Nb3VTZWI0anBqa2FpbkpzOUFXSF9ocUFwWFNhWVhNQ0xyMjdVcHFVa0F3MUotc0pVNE9sYUNSMkx4Vk9EQjlDZkhYOEFPTmtnU3BpWFVHUFIwa082ZWNfTGpWYmpINXM?oc=5",
    "source": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-03T14:14:17Z",
-   "score": 15,
+   "region": "AU",
+   "published": "2026-12-04T08:38:40Z",
+   "score": 14,
    "tags": [
-    "Real estate",
-    "Phishing",
-    "Microsoft 365"
-   ],
-   "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]"
-  },
-  {
-   "id": "95c47fb88279",
-   "title": "Commercial real estate leaders risk costly repercussions from underestimating cyber threats",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTG5ZR3hCcXoxdlczZ0o0al9TNnRGdVNMd1dlZHFTdHUwbWs1TXhzXy14czRpdy05eVEydmVhNzdOR04xS2dicVJ3SWVmcnkwX1FJUkJBWDlid0MwbTI3RXhEaHJxdVRheFMtUTRiVGZZMkJoY0x6TXlhNGxaMHhranBJQ3prNXg2bWw2blozRXE1cTVSM0YzVjVBd0NyRUJqblJzWWVucmhsYUh0UDFrU242OU9lOC1COWtxQ2tqNXkyYUtH?oc=5",
-   "source": "Deloitte",
-   "region": "Global",
-   "published": "2026-12-03T11:55:03Z",
-   "score": 10,
-   "tags": [
-    "Real estate"
+    "Australia",
+    "Data breach"
    ],
    "summary": ""
   },
   {
-   "id": "08534fd60daf",
-   "title": "Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOckd1R0tjNE0zZVJHSndOTUZXQnhBNDl6cnBtRFpHeV9zYTB6S3pUaHRoSzRhS2thSDkwY3VHdzJzVV93aWI5cHR6MlhGSHotLU04ZHZiY0FUelFBVVZoN0t2T1l3czRJTkp0TVB1SElYbkswYWdiRHAwSjBkUXNycXhNNm1FLUI3OU5BTlk1emVxQ1ZVRFZCU25FLXdTOUYzZkdpR1JjTTZRM1RNUk9Bay1MRGliQ0FkQ1VUOGFlSk9nNzFTRTRRNk53?oc=5",
-   "source": "TradingView",
-   "region": "Global",
-   "published": "2026-12-03T07:28:00Z",
-   "score": 10,
+   "id": "d262b7fa3540",
+   "title": "Australia's Woolworths says millions of customer records exposed in cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5",
+   "source": "thenational.co.za",
+   "region": "AU",
+   "published": "2026-12-04T15:00:00Z",
+   "score": 13,
    "tags": [
-    "Real estate"
+    "Australia",
+    "Data breach"
    ],
    "summary": ""
   },
   {
-   "id": "6d0a575f80eb",
-   "title": "Asas Makeen Signs Agreement With Hamah Capital To Establish Private Real Estate Fund",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeHpFN0RMTUFnMTFfQ0laRGJtZUQtRHBvclZvY1pqUi1oLVhFOHhNT3lNOS1zengybWFNR1hlVHQxSTFkb3k1ZzRFTXBWcmVSZlZiV1hqSFRqVUNsdGlsR1p4d0ZVWHRVdHlXMFV4RXM5Mmt5dnJPU25USWpOMFVlTVRkSVRFOG9jZ2h0OFBxal9seVB3YU1jLUJpblRQZlNBUld6a1ZUbmRnV2pQNnFWNXc4NC1kUUF2bUNVaFhSZVIzSzVyZ0JMRS16SVFQVVMyaS1PRXFKZGU5QzBfMGpoVFRxV0wzcHNhUmc?oc=5",
-   "source": "TradingView",
-   "region": "Global",
-   "published": "2026-12-03T06:40:00Z",
-   "score": 10,
+   "id": "be7ce632f590",
+   "title": "Woolworths confirms cyber breach of 14M-record Australian customer database, restricts Everyday Rewards",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUVdnN2EwOTZjTzJOSDl3QkMyT3hIVWNERUdsdFJuRnZXZ2NCdUVMXzJuenZIYjhLRTR6ekkyMjQ5WGR1Z29vOWp6cHpHT0ZUczZMWjFsMzhjcEJnblBmM0UyZzB6SXpzaTQ1YjVBLUJmZnI0bUJVS1YwNHRGWUpwaUlFUXNDTGdLR3FwdGE4TGFjMFpmODZoWi1hNDExY0lQVTZlNVNPaVYybml0YmZZc0VhamN1TVdoWFlRTlZhUWU?oc=5",
+   "source": "MLQ.ai",
+   "region": "AU",
+   "published": "2026-12-04T05:16:58Z",
+   "score": 13,
    "tags": [
-    "Real estate"
+    "Australia",
+    "Data breach"
    ],
    "summary": ""
   },
   {
-   "id": "dc01f27c2e3f",
-   "title": "FS Credit Real Estate Income Trust Authorizes Repurchases In Excess Of 2% Monthly Limit For November 2026",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQ0h1bU9BNmc4NjY2QzBYZ2EyT3VKWFVMN2FxY3M3aVU5cUQwUExESXJzUy13MU1pSFBRV3M0WFUwVUFRYnhvVkpqSThEdkpkLThqQVYyeGc5VjA3c28wTVNRbFRsNUVSQkJaUjIzWURFX255MHVRMmJMNVR6UDRNazRuR0pWNVRGaVMyMXNjdVZpUC1hQlUwUldrd01tRXl6cG9hdUJGWTBuNlhlVktMdEo4eVpEYnJoX3plaDgxUHNnaHN5LVB3eTNkMktiQUtLQ2ZpS0E5cDZISHlzUXhLMWxDSWtLRGVrUG5tYWpROVBIV1pSMmRlZUlaU1Nrei1LNjFrNQ?oc=5",
-   "source": "TradingView",
-   "region": "Global",
-   "published": "2026-12-02T23:29:25Z",
-   "score": 10,
+   "id": "8074cbb1973b",
+   "title": "Woolworths data breach has the potential to be largest in Australian history",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlEzbm1YM2RTaXZlX2ZPQWlCWE5UOVJlQnBZaUp5bXJjcktZaW9MUk1qVEE1SGRVclE3OGxEdEZfVko5ZGF0RW0zZWV6WlFoalJvdFF3WFBpSnBsMUV6STJ1NVRBbTlvTl9sYXA1TEVueDFGZERiU0xFS3dFWlZqS1B0bFlKQ0pIV1FrNlZYR3otcFFVR3c?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "region": "AU",
+   "published": "2026-12-04T04:20:18Z",
+   "score": 13,
    "tags": [
-    "Real estate"
+    "Australia",
+    "Data breach"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 61,
-  "au": 1,
-  "kev": 1
+  "recent": 63,
+  "au": 7,
+  "kev": 3
  },
  "lesson": {
-  "id": "3.3",
-  "title": "Containment, eradication and recovery"
+  "id": "3.4",
+  "title": "AU bonus: BEC and payment redirection playbook"
  }
 }
