@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:09:29Z",
+ "generated": "2026-12-05T07:51:15Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
@@ -100,11 +100,43 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 34,
+   "count": 33,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "bf5b1116b5d1",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-05T05:55:22Z",
+   "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "a1ce6eda0fee",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-05T05:51:09Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December…",
+   "score": 7,
+   "tags": [
+    "Actively exploited",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Actively exploited",
+    "SaaS / cloud"
+   ]
+  },
   {
    "id": "041efec5afd0",
    "title": "Woolworths warns customers to brace for scams after data breach",
@@ -314,31 +346,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "d262b7fa3540",
-   "title": "Australia's Woolworths says millions of customer records exposed in cyberattack",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5",
-   "source": "thenational.co.za",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T15:00:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Free Malaysia Today",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVBlMVBKWkUxYjN2SnliVmhsbHYxSjFHdy1SQkYxRkMwdGhVZ1JNcW1VMDJsRUtZcGt2ellUeDJKMDUwQ3gwQ2FnLUhoUlFVeDhTQ0xOSl9SWHVzRUFMNWFteXFtSzFKYml5MzlPc01yWTZteXBYc0dwWnpNRVd3Zy0yZUg2a3p1eEUtRDZjYnZuWXZIQkJzaXY4SFdHOUQxeEMxNUYzTXN2TE9TWHphS1VJMERzZlJhZzcteDhBTGFiSHR5UldseFJsVkRlV0Q1MGdublFJMmtzZTQ?oc=5"
-    }
-   ]
   },
   {
    "id": "7c0dc986abc4",
@@ -753,6 +760,31 @@
    ]
   },
   {
+   "id": "ee8940b711aa",
+   "title": "Australia’s Woolworths says millions of customer records exposed in cyber attack",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVBlMVBKWkUxYjN2SnliVmhsbHYxSjFHdy1SQkYxRkMwdGhVZ1JNcW1VMDJsRUtZcGt2ellUeDJKMDUwQ3gwQ2FnLUhoUlFVeDhTQ0xOSl9SWHVzRUFMNWFteXFtSzFKYml5MzlPc01yWTZteXBYc0dwWnpNRVd3Zy0yZUg2a3p1eEUtRDZjYnZuWXZIQkJzaXY4SFdHOUQxeEMxNUYzTXN2TE9TWHphS1VJMERzZlJhZzcteDhBTGFiSHR5UldseFJsVkRlV0Q1MGdublFJMmtzZTQ?oc=5",
+   "source": "Free Malaysia Today",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T07:53:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "thenational.co.za",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "924e41f241bd",
    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
    "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
@@ -921,6 +953,23 @@
    "why": [
     "Australia",
     "Data breach"
+   ]
+  },
+  {
+   "id": "a459ad83b24a",
+   "title": "Guidelines for cyber security incidents | cyber.gov.au",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaG9EaDJSdEd1QUJDMXlBLUsxY0RuUDJjUHpyV0JwQUxmRXZqWkxLY2I2QzVkT2pBdmNfT0JEb2k5Wjh0d1JKOFRTSVk2enpGN003QjJTdmF5dU81eXNCVjZ1Z0NnZWVNcEhRM3NSUU96NjVRSHpVbDNwcFlyaWdfbGJB?oc=5",
+   "source": "cyber.gov",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-04T03:48:43Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
    ]
   },
   {
@@ -1542,8 +1591,7 @@
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
     }
-   ],
-   "epss": 0.0335
+   ]
   },
   {
    "id": "ce0c4fb6008b",
@@ -7096,56 +7144,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "732957406cb2",
-   "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-   "link": "https://isc.sans.edu/diary/rss/33552",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-24T02:00:04Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "5064ec7b7a58",
-   "title": "Yuma Hospital Settles Ransomware Suit for $1.985M",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmVMcUJYdTUzZlU0VkdIUDRQdE14dXVjTm51STBPOFUtMHZVYnFvRjRJSjhZbWM4R1RhbGZETkVLQzdXMDlXOUNCdTVZSGlEQkhCTjdFYmhDOS11ZkFsRU1vajhlZi0xZHVXbGpPMlVQTEFFdVhsaWlBWVVYNlZxUXJHRlA3cHhkYkQtcnBKM2tuLXhzSkZGOGdKWGFkVFZ3THc?oc=5",
-   "source": "Wisevoter",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-24T01:14:19Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "15ad0cfbac27",
-   "title": "CVE-2026-132224: Optimizely Web Experimentation — Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-11-24T00:00:00Z",
-   "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result… CISA remediation due 2026-11-27.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0112
   }
  ]
 }
