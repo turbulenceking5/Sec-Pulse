@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:38:09Z",
+ "generated": "2026-12-06T16:43:51Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,31 +16,31 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -100,11 +100,30 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 34,
+   "count": 33,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "220246871ad6",
+   "title": "Australian supermarket chain Woolworths says 14 million Australian customers’ data exposed in cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ITnRNblFZS0RRNHRaOTVmUDdUUmxMOXE4SG5fdlhJRjFJMTZxWlV3aDJFTXdFWm9oUlROdnROeVhFWnJZU0tpTDZodElEb2I5eDVJaHVIUQ?oc=5",
+   "source": "Asia Insurance Post",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-06T08:43:29Z",
+   "summary": "",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
   {
    "id": "8483b137831a",
    "title": "Mixpanel discloses new security breach impacting customers",
@@ -573,6 +592,31 @@
    "why": []
   },
   {
+   "id": "d262b7fa3540",
+   "title": "Australia's Woolworths says millions of customer records exposed in cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5",
+   "source": "thenational.co.za",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T15:00:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Free Malaysia Today",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVBlMVBKWkUxYjN2SnliVmhsbHYxSjFHdy1SQkYxRkMwdGhVZ1JNcW1VMDJsRUtZcGt2ellUeDJKMDUwQ3gwQ2FnLUhoUlFVeDhTQ0xOSl9SWHVzRUFMNWFteXFtSzFKYml5MzlPc01yWTZteXBYc0dwWnpNRVd3Zy0yZUg2a3p1eEUtRDZjYnZuWXZIQkJzaXY4SFdHOUQxeEMxNUYzTXN2TE9TWHphS1VJMERzZlJhZzcteDhBTGFiSHR5UldseFJsVkRlV0Q1MGdublFJMmtzZTQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "7c0dc986abc4",
    "title": "Who's Responsible for the AI Agents Running in Your Network?",
    "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
@@ -625,13 +669,13 @@
    "why": []
   },
   {
-   "id": "adf6411381a9",
+   "id": "a77bc527cbfd",
    "title": "Gov’t bodies told to explain missing breach reports",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWml5S1ZRenBqTFJuUTliNDFPODdUU3hIYndCWmViZGxUYlMxSVJ4Skw1MGFZb2w3VmNSZHRNRUFfNzZCUGw5NlZ6SHM0TUpRdHo4T3ZjTGs4X3o0UU9yZEJDY2tqUTB4WUF4QjBVYUxnM1g3ZmE1cmt6QmtWZWJCUmVYLXVxMjAzWlRIUF9iNEc1U3RKY1dj0gGXAUFVX3lxTE9aaXlLVlF6cGpMUm5ROWI0MU84N1RTeEhid0JaZWJkbFRiUzFJUnhKTDUwYVlvbDdWY1JkdE1FQV83NkJQbDk2VnpIczRNSlF0ejhPdmNMazhfejRRT3JkQkNja2pRMHhZQXhCMFVhTGczWDdmYTVya3pCa1ZlYkJSZVgtdXEyMDNaVEhQX2I0RzVTdEpjV2M?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3ZlTXZCSDVTaktrTUM3WEU5enU2SUNQa0JLUVdOYTNDNVNPRjBuNDY3WmE0T2dMbEIxUHZLblR6R3V3OVVwN1dUZ3pqdnpKb1pudkszT1laUlg0bWxlSmdxRnhtWllyQy1uUDFVVWNzeFJTRllpbUxfbjkwRzhybFR6ZE9Kck90UWfSAZcBQVVfeXFMT1ppeUtWUXpwakxSblE5YjQxTzg3VFN4SGJ3QlplYmRsVGJTMUlSeEpMNTBhWW9sN1ZjUmR0TUVBXzc2QlBsOTZWekhzNE1KUXR6OE92Y0xrOF96NFFPcmRCQ2NralEweFlBeEIwVWFMZzNYN2ZhNXJrekJrVmViQlJlWC11cTIwM1pUSFBfYjRHNVN0SmNXYw?oc=5",
    "source": "SunStar Publishing Inc.",
    "feed": "OAIC / Privacy news",
    "region": "Global",
-   "published": "2026-12-04T13:10:44Z",
+   "published": "2026-12-04T13:08:29Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -873,6 +917,10 @@
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5"
     },
     {
+     "source": "AOL.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDRyNmk4N1ZtVGMtdzlVQUczNHdNUkMtN2VDVWh0SU9pZEp6MTl4S3k0UEo5LUFqckZac0VlOUpwREd2MWJ0azJMa1V1RVJVWmx1anRFWFEzS1hpTjZIbnk2T2h0UU8zSzZuYlVVNWJsbmRMM1lQY253SFlxeVRmMzNVT1hQd2lkRkxjbg?oc=5"
+    },
+    {
      "source": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ2FENl9xR0gxWU1sdGozNm00WnFsSjMzVmFoQmFMQk1HSVlPYkdKZ1lQdXdLd0x0dnp1NVpSRldEdVdZZWw0NFN4ckxTQnNaRldiWmVUZnBZSUVwWl9LWS1Pd01zbjVteWdzVzJRWWxpdEZlcllBV2RUZmc4SXFXdVlsaDVqM2RRQXc?oc=5"
     },
@@ -989,31 +1037,6 @@
    ]
   },
   {
-   "id": "ee8940b711aa",
-   "title": "Australia’s Woolworths says millions of customer records exposed in cyber attack",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVBlMVBKWkUxYjN2SnliVmhsbHYxSjFHdy1SQkYxRkMwdGhVZ1JNcW1VMDJsRUtZcGt2ellUeDJKMDUwQ3gwQ2FnLUhoUlFVeDhTQ0xOSl9SWHVzRUFMNWFteXFtSzFKYml5MzlPc01yWTZteXBYc0dwWnpNRVd3Zy0yZUg2a3p1eEUtRDZjYnZuWXZIQkJzaXY4SFdHOUQxeEMxNUYzTXN2TE9TWHphS1VJMERzZlJhZzcteDhBTGFiSHR5UldseFJsVkRlV0Q1MGdublFJMmtzZTQ?oc=5",
-   "source": "Free Malaysia Today",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T07:53:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "thenational.co.za",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5"
-    }
-   ]
-  },
-  {
    "id": "924e41f241bd",
    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
    "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
@@ -1076,6 +1099,22 @@
     {
      "source": "SMH.com.au",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEZ3cGVWNDBjd1o4U19YUVdNVVUzM3Z3OFA5dGMwb19Nemg1UUVSM0Z0bFdzU2VyZWpJcUlmR1Z1bUtGU3NvTW9vS0tGX3JWcC1TWU1tWlNSdlMzZzBMcnQ1THl6OTZSZFlRSE9kQzZKUndDeUpGVDBDQ1lLV1ZwOXVQMnNSdVFmRzNJMmI1dmd5b3JoWFB0VmRybjl4cDRoSS1lT0hMRGExSHM?oc=5"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+    },
+    {
+     "source": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd2xfNjRubVhFX2JNaFdQUDNqY1FSOTBWaU9WSWhBTFIxSS1SeFpuY0RtbUFjaTg5eW5SYnFIcjhCejk0enlEb21tZTYxNnAzUnp2THdkcjdHejJucmQxT2lrYm9fYnlmUExZWDM5a0UxWlh5b0VyY2RaMXhPVk1vTnNjaVg3cnpjLUVGSUxCT3dwVm1lcmo5V3FTR2ZZYnpNN2szOWE1S21TZ1M4bjlVVGUycF9tckY3Tmk5TTBNaEpkS1hTLUVpZi1zNUgxcHJIUzNlTkkyOFpTMGM?oc=5"
+    },
+    {
+     "source": "Insurance Business",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTm1LU1otX1IxMGtyXzl6S214bElXbjRxb3FPVjVrY01uTWczWExib1RzWG5QY0pld192LTNQWDNJUDQySnRfQUF0S1Y2d1k2dmY5UlU5Zml6eE9LV09ETlZsdl9MUGFINWtJdU1lUW95UmJhQUd2Skh2YlFfYzAzLUZtLUFWZjRzSF9ra1VwZ0JNZGpiamx1TDBWLWRRa2UxMEdyMktUVFpoSThaWklUU2lwaHNyZ0RhdWVkQXVZc3B1cU9BbFlEUVBwUl82VWVzeG9kMTBwYko?oc=5"
+    },
+    {
+     "source": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMEZNU0laTDJMUWhPRUNWN2dzdWwxZGZZYTBPbUxUS3hjUkR6SnBPSjhIYkVkc1JGdTFYYjlPaEh2NEtDXzJBaGIwdHN1a0hCeENhUW8tNkZXTG9HM0p0cVhLWEFUSnVCcWR6SHJ6Ujk4a0JIRW1ta3p1RWtsbERqTVRCT3FYQnc?oc=5"
     }
    ]
   },
@@ -1286,35 +1325,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "5da16df85d64",
-   "title": "Australia’s Monash IVF says cyberattack exposed sensitive patient information",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd2xfNjRubVhFX2JNaFdQUDNqY1FSOTBWaU9WSWhBTFIxSS1SeFpuY0RtbUFjaTg5eW5SYnFIcjhCejk0enlEb21tZTYxNnAzUnp2THdkcjdHejJucmQxT2lrYm9fYnlmUExZWDM5a0UxWlh5b0VyY2RaMXhPVk1vTnNjaVg3cnpjLUVGSUxCT3dwVm1lcmo5V3FTR2ZZYnpNN2szOWE1S21TZ1M4bjlVVGUycF9tckY3Tmk5TTBNaEpkS1hTLUVpZi1zNUgxcHJIUzNlTkkyOFpTMGM?oc=5",
-   "source": "The Straits Times",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T00:45:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Insurance Business",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTm1LU1otX1IxMGtyXzl6S214bElXbjRxb3FPVjVrY01uTWczWExib1RzWG5QY0pld192LTNQWDNJUDQySnRfQUF0S1Y2d1k2dmY5UlU5Zml6eE9LV09ETlZsdl9MUGFINWtJdU1lUW95UmJhQUd2Skh2YlFfYzAzLUZtLUFWZjRzSF9ra1VwZ0JNZGpiamx1TDBWLWRRa2UxMEdyMktUVFpoSThaWklUU2lwaHNyZ0RhdWVkQXVZc3B1cU9BbFlEUVBwUl82VWVzeG9kMTBwYko?oc=5"
-    },
-    {
-     "source": "Ticker News",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMEZNU0laTDJMUWhPRUNWN2dzdWwxZGZZYTBPbUxUS3hjUkR6SnBPSjhIYkVkc1JGdTFYYjlPaEh2NEtDXzJBaGIwdHN1a0hCeENhUW8tNkZXTG9HM0p0cVhLWEFUSnVCcWR6SHJ6Ujk4a0JIRW1ta3p1RWtsbERqTVRCT3FYQnc?oc=5"
-    }
-   ]
   },
   {
    "id": "50dd20bc44bd",
@@ -1601,23 +1611,6 @@
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
     }
-   ]
-  },
-  {
-   "id": "f830cc2a280c",
-   "title": "Monash IVF Halts Share Trading After 'Material' Data Breach",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOURfOGRhb0xCcGExNXd5UURpMkFqb25fNkctZm1ENGlNbHBIcGM0d3JxLTlRUC1jUjVIRG02TlFsSHBMOGpBZzlrbzhKRVBNOHNkOF85NTlHMXVxWC04ZDNLOGROb2JZVXZ5SnhUSm9Yc3lkUEtMSHpvOWpaNGltSEZVUVV1OWJYQmZLdklNOHp1Q2VSZnl4bmQ2Mlg0dFZRUlE?oc=5",
-   "source": "Dosya Haber",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-03T17:56:00Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   },
   {
@@ -7095,6 +7088,26 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "15ad0cfbac27",
+   "title": "CVE-2026-132224: Optimizely Web Experimentation — Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-11-24T00:00:00Z",
+   "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result… CISA remediation due 2026-11-27.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.0112
   }
  ]
 }
