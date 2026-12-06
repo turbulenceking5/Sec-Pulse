@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T18:01:53Z",
+ "generated": "2026-12-06T00:08:16Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,14 +28,14 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 10,
+   "count": 12,
    "error": null
   },
   {
    "name": "Real estate cyber news",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 5,
+   "error": null
   },
   {
    "name": "OAIC / Privacy news",
@@ -105,6 +105,72 @@
   }
  ],
  "items": [
+  {
+   "id": "8483b137831a",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-05T20:33:30Z",
+   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "score": 7,
+   "tags": [
+    "Data breach",
+    "Vulnerability",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "Vulnerability",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "9b8de0da4a23",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-05T19:29:11Z",
+   "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "score": 0,
+   "tags": [],
+   "why": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    }
+   ]
+  },
+  {
+   "id": "9926459b9adc",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-05T18:48:22Z",
+   "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "adfec11ac3ac",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-05T17:28:53Z",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
   {
    "id": "3a40f2d15c4d",
    "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -260,7 +326,7 @@
    "source": "7NEWS",
    "feed": "AU breach news",
    "region": "Global",
-   "published": "2026-12-04T22:43:00Z",
+   "published": "2026-12-04T22:41:00Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -298,6 +364,23 @@
    ],
    "why": [
     "Vulnerability"
+   ]
+  },
+  {
+   "id": "67e493ee14a8",
+   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+   "source": "Reuters",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-04T20:11:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -339,6 +422,32 @@
      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
     }
    ]
+  },
+  {
+   "id": "a6a8896269f9",
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-04T18:59:17Z",
+   "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "19945d1a6ce4",
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-04T18:15:04Z",
+   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "score": 0,
+   "tags": [],
+   "why": []
   },
   {
    "id": "09c14f27d7f2",
@@ -894,6 +1003,43 @@
    ]
   },
   {
+   "id": "bb0e8d1a1403",
+   "title": "Watch 9News Melbourne - Season 2026 - Monash IVF data breach",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0gxdjhLalNTdVhlUVFMV0lQeHdmOWotTHMxYlpOc1hGdzNIN290cG93YVU4MnRIQ290R2V2WTYtQXNmUW42a2tfS0xMdE8xWXd6Nmw5M1JSc0tac204RDFuOWFMWWptWUVmdU1uVW9OSkNHRTdLOHlNd21sdC1UcFZsaUJHVzduVHc?oc=5",
+   "source": "9Now",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T07:28:05Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOURfOGRhb0xCcGExNXd5UURpMkFqb25fNkctZm1ENGlNbHBIcGM0d3JxLTlRUC1jUjVIRG02TlFsSHBMOGpBZzlrbzhKRVBNOHNkOF85NTlHMXVxWC04ZDNLOGROb2JZVXZ5SnhUSm9Yc3lkUEtMSHpvOWpaNGltSEZVUVV1OWJYQmZLdklNOHp1Q2VSZnl4bmQ2Mlg0dFZRUlE?oc=5"
+    },
+    {
+     "source": "www.suaralandak.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdE9CR1dqREtXbTM2bkRmXzVOS0pJVG1DQm9QeGhHZ0VvT1J5Q2xrTGF4SnpSN0VJNzBBRXhESjZlVWNfTUtRY3BpODdMU3VaeDNtTGl6alZpbzl0dk84cFdBbC1NQQ?oc=5"
+    },
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnFhMTdZc00yVWVNcTdyblpwOTgtNmN3dTFFV1JSSFhaemJZUU9mXzhBMjd5V1JrNG9jQmN6UnFvSXFpNWcyclNUdHhWcFI3LU5JaktUaExRZ3h1aWFyNDZXejJXdnBGbXV6YjU2VVBsUWtSTjgwRmRzdnhiempqWnROYw?oc=5"
+    },
+    {
+     "source": "SMH.com.au",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEZ3cGVWNDBjd1o4U19YUVdNVVUzM3Z3OFA5dGMwb19Nemg1UUVSM0Z0bFdzU2VyZWpJcUlmR1Z1bUtGU3NvTW9vS0tGX3JWcC1TWU1tWlNSdlMzZzBMcnQ1THl6OTZSZFlRSE9kQzZKUndDeUpGVDBDQ1lLV1ZwOXVQMnNSdVFmRzNJMmI1dmd5b3JoWFB0VmRybjl4cDRoSS1lT0hMRGExSHM?oc=5"
+    }
+   ]
+  },
+  {
    "id": "d90d73473f8a",
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
@@ -1414,37 +1560,6 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
-    }
-   ]
-  },
-  {
-   "id": "f830cc2a280c",
-   "title": "Monash IVF Halts Share Trading After 'Material' Data Breach",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOURfOGRhb0xCcGExNXd5UURpMkFqb25fNkctZm1ENGlNbHBIcGM0d3JxLTlRUC1jUjVIRG02TlFsSHBMOGpBZzlrbzhKRVBNOHNkOF85NTlHMXVxWC04ZDNLOGROb2JZVXZ5SnhUSm9Yc3lkUEtMSHpvOWpaNGltSEZVUVV1OWJYQmZLdklNOHp1Q2VSZnl4bmQ2Mlg0dFZRUlE?oc=5",
-   "source": "Dosya Haber",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-03T17:56:00Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "www.suaralandak.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdE9CR1dqREtXbTM2bkRmXzVOS0pJVG1DQm9QeGhHZ0VvT1J5Q2xrTGF4SnpSN0VJNzBBRXhESjZlVWNfTUtRY3BpODdMU3VaeDNtTGl6alZpbzl0dk84cFdBbC1NQQ?oc=5"
-    },
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnFhMTdZc00yVWVNcTdyblpwOTgtNmN3dTFFV1JSSFhaemJZUU9mXzhBMjd5V1JrNG9jQmN6UnFvSXFpNWcyclNUdHhWcFI3LU5JaktUaExRZ3h1aWFyNDZXejJXdnBGbXV6YjU2VVBsUWtSTjgwRmRzdnhiempqWnROYw?oc=5"
-    },
-    {
-     "source": "SMH.com.au",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEZ3cGVWNDBjd1o4U19YUVdNVVUzM3Z3OFA5dGMwb19Nemg1UUVSM0Z0bFdzU2VyZWpJcUlmR1Z1bUtGU3NvTW9vS0tGX3JWcC1TWU1tWlNSdlMzZzBMcnQ1THl6OTZSZFlRSE9kQzZKUndDeUpGVDBDQ1lLV1ZwOXVQMnNSdVFmRzNJMmI1dmd5b3JoWFB0VmRybjl4cDRoSS1lT0hMRGExSHM?oc=5"
     }
    ]
   },
@@ -6988,145 +7103,6 @@
    ],
    "why": [
     "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "69034002ed20",
-   "title": "Yahoo emails may have been stolen, as hackers claim data breach",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zazhCV2tyS0oxTEEtS0dxM0xud3UxX05TeEtsclBTTUEzcmE4Y0xXbWhmUktDZWVES0EyVFNDdzVhck4yT0Z3WV85WW5GbGU2RG5mV0xLVEZvcDcwbmd5T1ViTVZWTlk?oc=5",
-   "source": "Cybernews",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-24T12:04:18Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Hassan KOHEN",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVZ1c09ibklQNkJlUlhBN3F2a0ZGcElDRU9KanhBRnNTMmlMVVpsM3dZRFI1bWwwSHZMaExjWEY3Mkw0bmlTVl9SQUxoUVhMS3FTc0tQSGh2bXVFRmZJVldQNmFVV2NnVEZOb1g2VHVNN1ZQWVVOWWd3MU5tempkeElkYXVoOHEz?oc=5"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/"
-    },
-    {
-     "source": "Yahoo News Australia",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BdU1oWVJsckYxZy1sSlh2TUNVRzN3SnF0ZjVwVHVHTXZqM2E2dVBVNk8xcm1ZUS1Nd1JTQnAycW5NWlp4T1hmcDc3U3BLSTBQM0MxdGFrTHhhR1NoenFpcG5qMFgyRXA1M1V1SlZyMmREdmROTmw4?oc=5"
-    },
-    {
-     "source": "Gulf News",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGNmSUdtSGtJYmdUanllbVhpQ0J4VXBwYWlZczdsRUFiSXhlVGZDekNNckJRd3NYd3NKOGRGOFVIX3gwX0h4TVFNQUZNVndRMC1tTDBqYkpfb1RJdlZnaGRsM0tRZmZXUGNpbjBsVTUtdUVxUE5UeEg3ZG5jQWl5Y0JlUFByRGk5emNHalQzQ2ZwbVE1V09EREFOaGVYZEw1elh5RVlBVWlPSzNfQlkzc3VGZ2pYUdIByAFBVV95cUxNNG53M0VpcG15YXRoNEV1TkVOTUFLTWljaHZGQTVUbDA1alQ0Q3ZDQ3lwVHk3ZHhBaTIycE9wMHRXWDFlSkFJeTY2YVhMbllyNVZZbHczdnNBUXNHMWdlVlNTazFMTkxucFNZT0FXYmc0aE16bVpBVzZwWDhPblJKcGdEbThJbmRydGNfaG9IbTAzWGp6dUV0RXgzSmlJcTRIalQzVmdyNVlWN1RtUF9TZEVHcjFsMVRJYjJ6UUhObkxveXRpNGdEeQ?oc=5"
-    },
-    {
-     "source": "iTnews",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1FhZko4YjNScFVfVmhmWHVBQkFmdnRtUzZWQUJEbHhFejd5MEswWmwxSmVjTUU0cnp3SFB2N2RXZ0dPRmJyTjg2dlZhd3FqVVFJWEh5NERnVXdIcjVlbU5XbFI5U0pEU2I2R3ppRVZfWUpIOEk4WU93ZlpNN2lxVnlRMEFHZF9IRGg4dW1UMURBTzltNEVSOV9ydWhEa1plR0lHRWs3clhPQXBIR2VF?oc=5"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks"
-    }
-   ]
-  },
-  {
-   "id": "bb2efaa9d0e6",
-   "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
-   "link": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-24T12:02:00Z",
-   "summary": "A quirk in how the .NET Framework loads a program file let a local attacker run untrusted code past two separate protections on Windows built to block it, Google Project Zero researcher James Forshaw showed in a write-up published yesterday. The same loading behavior bypassed Oracle VirtualBox's…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "bb2aa84be511",
-   "title": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
-   "link": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-24T12:01:54Z",
-   "summary": "What if your biggest SOC budget problem isn't how much you spend, but how much analyst time you lose? According to ANY.RUN's estimates, SOC teams could recover 450 analyst hours per 1,000 investigated alerts through faster threat analysis and IOC research. That's a significant opportunity as…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "f3a43b39549f",
-   "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
-   "link": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-24T11:50:21Z",
-   "summary": "Hackers stole personal information from the company’s customer portal and supplier relationship management platform. The post 1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/"
-    },
-    {
-     "source": "Seoul Economic Daily",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1FRUk5LZF9CUzQxRXVPM1cxaERaS18tV1RvaklqNEVVVXA5b3dYREpNdzVjMzFFUXFxZWxNMmd4S3YwVUpTZEx5MnhySzBCdThtWnBOdHBaZUpXS2hQN1dTMWw0SXVXZDZsZU9qbnRGRHVkWjZHdjRqNXBqbGd6NUZncVZEbEI5VjJTYlZCWlJWRFFGbGRKYXdDZEdSZw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "15b8b568346d",
-   "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-   "link": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-24T10:44:44Z",
-   "summary": "Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "20534b25c7da",
-   "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
-   "link": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-24T10:35:04Z",
-   "summary": "The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations. The post Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "06ddd1a68807",
-   "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-   "link": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-24T08:34:20Z",
-   "summary": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed. The company disclosed…",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
    ]
   }
  ]
