@@ -1,16 +1,16 @@
 {
- "date": "2026-12-05",
- "generated": "2026-12-05T01:10:12+00:00",
- "title": "Sec-Pulse brief - Sat 05 Dec",
+ "date": "2026-12-06",
+ "generated": "2026-12-06T00:23:23+00:00",
+ "title": "Sec-Pulse brief - Sun 06 Dec",
  "items": [
   {
-   "id": "7485b1cfc812",
-   "title": "Woolworths says 14 million Australian customers’ data exposed in cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1ZUaDdrSU9LbFlBU1NLQlF3YU5zYUpBRkpyVV9RUmpER2lWN1lobV9iS2gwY1EzTWwtazd3dE05c1VuSUVqU1Rmd0FmSnZTc1VHc1R6QTVaVkZManR3cmtfeGREV3c3SUk4SGZ3akFoZHBpakRnWkJuMkotT3hDaW5tRXoyQU4ySkh0bnJvcGNYTFBnbHc1MXdnRGhtVHJUS3JxSWsxRkxuaWM?oc=5",
-   "source": "WTVB",
+   "id": "964fe52a38d1",
+   "title": "Woolworths New Zealand customers unaffected by ‘Australia’s largest data breach’",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2VzUEx2a0lVQXV4MFk3TXdTQ2U5U0s5SS1XbTg0OHhfMXpLWkFYSHQ2Nm5IanU3NjMwS2pscjRaNzZhcEk5UkYyVy00ZFdJcU1WcWRNS2ZTdVRjSnpaaF9JcXFpRmpGSHYzamtXTnZTMTNDQ2FxcUItSDl4ZmNrMUNBakFyS2xsbEZyRjRoWkFHc2ZfVldEbHpMME5feDVycUJ3bEdTT0xUd2ZoSHE1SnowV3dCQWcwa19XUHEzREoyWGRzQlcxTVBWWHNCeXZVeFBlV1ZTb2w?oc=5",
+   "source": "NZ Herald",
    "region": "AU",
-   "published": "2026-12-04T09:19:44Z",
-   "score": 14,
+   "published": "2026-12-04T22:13:34Z",
+   "score": 13,
    "tags": [
     "Australia",
     "Data breach"
@@ -18,69 +18,68 @@
    "summary": ""
   },
   {
-   "id": "838a9eeee592",
-   "title": "Woolworths discloses data breach affecting 14 million Australians",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1U2Qjl5cVR6bnM3UjZoMGFRS3ZrcldXa3daX2hKTmFWWTVNVjlwUGZGV016T1hxeGMyd3paM1BGR0JoNGVoZ1FEWW16Ujc1V1JvSV9JUDRvTW91U2ViNGpwamthaW5KczlBV0hfaHFBcFhTYVlYTUNMcjI3VXBxVWtBdzFKLXNKVTRPbGFDUjJMeFZPREI5Q2ZIWDhBT05rZ1NwaVhVR1BSMGtPNmVjX0xqVmJqSDVz0gG4AUFVX3lxTFBTVTZCOXlxVHpuczdSNmgwYVFLdmtyV1drd1pfaEpOYVZZNU1WOXBQZkZXTXpPWHF4YzJ3elozUEZHQmg0ZWhnUURZbXpSNzVXUm9JX0lQNG9Nb3VTZWI0anBqa2FpbkpzOUFXSF9ocUFwWFNhWVhNQ0xyMjdVcHFVa0F3MUotc0pVNE9sYUNSMkx4Vk9EQjlDZkhYOEFPTmtnU3BpWFVHUFIwa082ZWNfTGpWYmpINXM?oc=5",
+   "id": "6cbd8b15beb1",
+   "title": "Real estate fraud complaints point to nearly $2M in potential losses",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFF0Rkt1TmVMbmdybzZtbWF2eXVnMmtRZnBkTVUyLUxNdTNMMjRDdGxaS0ZWWmlMOVBOLXdzN1YwSzZ3cTdlc0Z4RGFWV2M5UFRBSnNweGJ4M1duNXBSOFBnY0FGMVd2SEc1cURZd1VUNjNEOEZ1QUxGXzh2QjI5OVR5WVFFanhrZEg3Y1l2d3U3eUpZeDA1cE14bHYtd2h4bTNv?oc=5",
+   "source": "Moorpark Acorn",
+   "region": "Global",
+   "published": "2026-12-04T20:09:19Z",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "8483b137831a",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
    "source": "BleepingComputer",
-   "region": "AU",
-   "published": "2026-12-04T08:38:40Z",
-   "score": 14,
+   "region": "Global",
+   "published": "2026-12-05T20:33:30Z",
+   "score": 7,
    "tags": [
-    "Australia",
-    "Data breach"
+    "Data breach",
+    "Vulnerability",
+    "SaaS / cloud"
    ],
-   "summary": ""
+   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
   },
   {
-   "id": "d262b7fa3540",
-   "title": "Australia's Woolworths says millions of customer records exposed in cyberattack",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5",
-   "source": "thenational.co.za",
-   "region": "AU",
-   "published": "2026-12-04T15:00:00Z",
-   "score": 13,
+   "id": "a1ce6eda0fee",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-05T05:51:09Z",
+   "score": 7,
    "tags": [
-    "Australia",
-    "Data breach"
+    "Actively exploited",
+    "SaaS / cloud"
    ],
-   "summary": ""
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December…"
   },
   {
-   "id": "be7ce632f590",
-   "title": "Woolworths confirms cyber breach of 14M-record Australian customer database, restricts Everyday Rewards",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUVdnN2EwOTZjTzJOSDl3QkMyT3hIVWNERUdsdFJuRnZXZ2NCdUVMXzJuenZIYjhLRTR6ekkyMjQ5WGR1Z29vOWp6cHpHT0ZUczZMWjFsMzhjcEJnblBmM0UyZzB6SXpzaTQ1YjVBLUJmZnI0bUJVS1YwNHRGWUpwaUlFUXNDTGdLR3FwdGE4TGFjMFpmODZoWi1hNDExY0lQVTZlNVNPaVYybml0YmZZc0VhamN1TVdoWFlRTlZhUWU?oc=5",
-   "source": "MLQ.ai",
-   "region": "AU",
-   "published": "2026-12-04T05:16:58Z",
-   "score": 13,
+   "id": "3a698d7f728a",
+   "title": "Woolworths Says Cyber Attack Exposed 14 Million Customer Records",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVBvbTlJQVl4Y3ByVHpYSUdJbGV2Q2R2LUxJZ1d3UU9yYTdnZUJyUUR1VGNjVjVZWHJIV0laSTMxZ0JpWEpOcllodElXN2dGMjJnQ1dTd0Zkd3FCUFdPbGMzRGJZYV9CWi1UWVNSUmRuemxmcXhEdGFCZVpVWFlPSDJXX05VOGNKdm5jMXNXNzllbEd0RFpra1dUMnpmX3ZqanZFYTB5M3NoaDZDN1ljQWtuZ3R0NjQxODNSbi1RSWxGbVN6Y0NWZWpFU0Z1eWIy?oc=5",
+   "source": "UrduPoint",
+   "region": "Global",
+   "published": "2026-12-05T09:05:01Z",
+   "score": 6,
    "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "8074cbb1973b",
-   "title": "Woolworths data breach has the potential to be largest in Australian history",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlEzbm1YM2RTaXZlX2ZPQWlCWE5UOVJlQnBZaUp5bXJjcktZaW9MUk1qVEE1SGRVclE3OGxEdEZfVko5ZGF0RW0zZWV6WlFoalJvdFF3WFBpSnBsMUV6STJ1NVRBbTlvTl9sYXA1TEVueDFGZERiU0xFS3dFWlZqS1B0bFlKQ0pIV1FrNlZYR3otcFFVR3c?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "region": "AU",
-   "published": "2026-12-04T04:20:18Z",
-   "score": 13,
-   "tags": [
-    "Australia",
     "Data breach"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 63,
-  "au": 7,
-  "kev": 3
+  "recent": 21,
+  "au": 1,
+  "kev": 0
  },
  "lesson": {
-  "id": "3.4",
-  "title": "AU bonus: BEC and payment redirection playbook"
+  "id": "3.5",
+  "title": "Preparation and post-incident activity"
  }
 }
