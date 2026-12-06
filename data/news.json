@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:43:51Z",
+ "generated": "2026-12-06T17:55:33Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -105,6 +105,23 @@
   }
  ],
  "items": [
+  {
+   "id": "af6bbfa027ec",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-06T17:23:14Z",
+   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+   "score": 3,
+   "tags": [
+    "Microsoft 365"
+   ],
+   "why": [
+    "Microsoft 365"
+   ]
+  },
   {
    "id": "220246871ad6",
    "title": "Australian supermarket chain Woolworths says 14 million Australian customers’ data exposed in cyber breach",
@@ -456,10 +473,10 @@
    ]
   },
   {
-   "id": "14a1d3e3d026",
+   "id": "5493c6fdf011",
    "title": "DoorDash says AI-powered cyber-attack exposed user data",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmRPaUxSR1ZMOFAzejAwSEw0NUxIWElKV2tpWDJSVEFOejJwcU00ZExqeEFLSngxeFp3UmtybWtrVjlFY3BscGlFeFlQZ1NHd0RmVHY4LW83V2hmMFNLa0FvRFppRURPOFlvRlpnYWRGUTZsRklvSl9GblBIeFdRMjZLZFhOb0drLVpMZzhLNHZMNnVhQWhSbWFNY0l2aDNGVDVsTXVIWnRaaGV1TlpkSWNiRjRxYjliYkHSAc4BQVVfeXFMTzAxaGdtSmRCaklLdWVNNUtzVjVOdU1xdVNyUEhwaXV3OEFSMC1iWlNJQWFERGs1eHFYVWZWRGdjRU11M2FzRVVxODJMOFgtY3FEWTlBa01aSm10dzRiNWYzQWJvM0VBaGk1dVhsTGIxSGJfVTY1aFJvOEtqUHBhVVJqejNKaDJKVllZWldfYkM3N3ZFaFJPdzZVdDc2LUd4WFY3a1RQdXhqdzdxOC1xWTRldl95T1VReWswSlRWVjFiTHhjdFQ3Xy1XM3VGbGc?oc=5",
-   "source": "104.5 WOKV",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORk5Val9RVUstS2RfU2NwV2hQX25HR3U2R2JnaXVBMzE3UVp4eHpON1AxczVJWFFCaVZFelZta0hwX2V2aDZhdzdfYVRudHNCQUVQZGVJT2lvX0VObk95RV8ta0Z0ZEdtLVpROXRuQ09ES3F6enNGM2hiemk0Ym9kby1mSXN6Y0RxN2VEU0lPc3dsTE1oOUZndXdFQ1laYmJ4MHR5a19hMGw1RUEyTUJpVmtDMDJwOUZnNjVv0gHPAUFVX3lxTE9EVXh1X3VVZy1RaDhzT0R1d0xlOHNkYW1SRml4Y1NXVUhGME40Ym14elotbkg4WHc1RklueUVISGlFRXJRdU4wb2xmczlxZy1CMk5vcGFKcDdJMDR4Ul9pRHBiRWxDUk9KX1FPRWJrXy11aXFJS0duWjYyRHBuNFE2UWMxOWZMS1p5azVMV3lxU2tDUnVfMzRWUjJScXhMU1B3UmFhTzN2MDRGVGFmQk1xY3BxLWx5dVAyOXJSMHF4X3FkS1JpU0lRLV9IR0liTQ?oc=5",
+   "source": "WSB-TV",
    "feed": "AU breach news",
    "region": "Global",
    "published": "2026-12-04T19:02:40Z",
@@ -475,6 +492,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+     "source": "104.5 WOKV",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmRPaUxSR1ZMOFAzejAwSEw0NUxIWElKV2tpWDJSVEFOejJwcU00ZExqeEFLSngxeFp3UmtybWtrVjlFY3BscGlFeFlQZ1NHd0RmVHY4LW83V2hmMFNLa0FvRFppRURPOFlvRlpnYWRGUTZsRklvSl9GblBIeFdRMjZLZFhOb0drLVpMZzhLNHZMNnVhQWhSbWFNY0l2aDNGVDVsTXVIWnRaaGV1TlpkSWNiRjRxYjliYkHSAc4BQVVfeXFMTzAxaGdtSmRCaklLdWVNNUtzVjVOdU1xdVNyUEhwaXV3OEFSMC1iWlNJQWFERGs1eHFYVWZWRGdjRU11M2FzRVVxODJMOFgtY3FEWTlBa01aSm10dzRiNWYzQWJvM0VBaGk1dVhsTGIxSGJfVTY1aFJvOEtqUHBhVVJqejNKaDJKVllZWldfYkM3N3ZFaFJPdzZVdDc2LUd4WFY3a1RQdXhqdzdxOC1xWTRldl95T1VReWswSlRWVjFiTHhjdFQ3Xy1XM3VGbGc?oc=5"
     }
    ]
   },
@@ -7088,26 +7109,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "15ad0cfbac27",
-   "title": "CVE-2026-132224: Optimizely Web Experimentation — Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-11-24T00:00:00Z",
-   "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result… CISA remediation due 2026-11-27.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0112
   }
  ]
 }
