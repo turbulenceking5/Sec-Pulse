@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:08:16Z",
+ "generated": "2026-12-06T00:22:40Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null
   },
   {
@@ -333,6 +333,25 @@
     "Data breach"
    ],
    "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "964fe52a38d1",
+   "title": "Woolworths New Zealand customers unaffected by ‘Australia’s largest data breach’",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2VzUEx2a0lVQXV4MFk3TXdTQ2U5U0s5SS1XbTg0OHhfMXpLWkFYSHQ2Nm5IanU3NjMwS2pscjRaNzZhcEk5UkYyVy00ZFdJcU1WcWRNS2ZTdVRjSnpaaF9JcXFpRmpGSHYzamtXTnZTMTNDQ2FxcUItSDl4ZmNrMUNBakFyS2xsbEZyRjRoWkFHc2ZfVldEbHpMME5feDVycUJ3bEdTT0xUd2ZoSHE1SnowV3dCQWcwa19XUHEzREoyWGRzQlcxTVBWWHNCeXZVeFBlV1ZTb2w?oc=5",
+   "source": "NZ Herald",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T22:13:34Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
     "Data breach"
    ]
   },
@@ -1561,6 +1580,23 @@
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
     }
+   ]
+  },
+  {
+   "id": "f830cc2a280c",
+   "title": "Monash IVF Halts Share Trading After 'Material' Data Breach",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOURfOGRhb0xCcGExNXd5UURpMkFqb25fNkctZm1ENGlNbHBIcGM0d3JxLTlRUC1jUjVIRG02TlFsSHBMOGpBZzlrbzhKRVBNOHNkOF85NTlHMXVxWC04ZDNLOGROb2JZVXZ5SnhUSm9Yc3lkUEtMSHpvOWpaNGltSEZVUVV1OWJYQmZLdklNOHp1Q2VSZnl4bmQ2Mlg0dFZRUlE?oc=5",
+   "source": "Dosya Haber",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-03T17:56:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -7063,46 +7099,6 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/"
     }
-   ]
-  },
-  {
-   "id": "0c4445d4ccaf",
-   "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-   "link": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-24T13:28:21Z",
-   "summary": "A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053, is characterized by the use of voice phishing (aka…",
-   "score": 15,
-   "tags": [
-    "Phishing",
-    "Ransomware",
-    "Data breach",
-    "Identity"
-   ],
-   "why": [
-    "Phishing",
-    "Ransomware",
-    "Data breach",
-    "Identity"
-   ]
-  },
-  {
-   "id": "6085ef54790f",
-   "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
-   "link": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-24T12:42:09Z",
-   "summary": "Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it. In March 2026, the hackers who hijacked Trivy, a widely used open-source security scanner, planted…",
-   "score": 2,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
    ]
   }
  ]
