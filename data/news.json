@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:22:40Z",
+ "generated": "2026-12-06T07:38:09Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
@@ -34,13 +34,13 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "Krebs on Security",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
@@ -254,6 +254,23 @@
    "epss": 0.0047
   },
   {
+   "id": "7762bbf304b6",
+   "title": "11st customer and seller data compromised in external security breach : Business/Industry : JKN",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Gbi1lMUpOUWtZNEtYR3ZGU044T0dMZlNaUVYybjVTWEhLN3JUWEFVOFpaU2ZKcGlvM01Fbk1SN0llczZDaHpYQXc5dFlHTmhDWW5maGJIa1VGWWdFM2RmS0hR?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-05T10:15:03Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "3a698d7f728a",
    "title": "Woolworths Says Cyber Attack Exposed 14 Million Customer Records",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVBvbTlJQVl4Y3ByVHpYSUdJbGV2Q2R2LUxJZ1d3UU9yYTdnZUJyUUR1VGNjVjVZWHJIV0laSTMxZ0JpWEpOcllodElXN2dGMjJnQ1dTd0Zkd3FCUFdPbGMzRGJZYV9CWi1UWVNSUmRuemxmcXhEdGFCZVpVWFlPSDJXX05VOGNKdm5jMXNXNzllbEd0RFpra1dUMnpmX3ZqanZFYTB5M3NoaDZDN1ljQWtuZ3R0NjQxODNSbi1RSWxGbVN6Y0NWZWpFU0Z1eWIy?oc=5",
@@ -326,7 +343,7 @@
    "source": "7NEWS",
    "feed": "AU breach news",
    "region": "Global",
-   "published": "2026-12-04T22:41:00Z",
+   "published": "2026-12-04T22:44:09Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -852,12 +869,16 @@
    ],
    "also": [
     {
-     "source": "NTD News",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0VrQzdiSW5RbF9ocnRCUVJwd0RKaFhWRkloejAzNmdVUi1qWjgwSWJaajdNajhmN0szaklkeDJqLU9aNnl2Y20zZTkyOGM2bGRoSDNneXJycHloVWVUSXdsN0F4WmlzSFZHb0daVHNzNnlGWmFLMHN2WDBoMWJJbTNkeWNIdml6RjZGNEVaTXR6UXotZ0VDeFUzQUFPRGxyOHpxWVFQUWZvWlJRdWc?oc=5"
-    },
-    {
      "source": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5"
+    },
+    {
+     "source": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ2FENl9xR0gxWU1sdGozNm00WnFsSjMzVmFoQmFMQk1HSVlPYkdKZ1lQdXdLd0x0dnp1NVpSRldEdVdZZWw0NFN4ckxTQnNaRldiWmVUZnBZSUVwWl9LWS1Pd01zbjVteWdzVzJRWWxpdEZlcllBV2RUZmc4SXFXdVlsaDVqM2RRQXc?oc=5"
+    },
+    {
+     "source": "NTD News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0VrQzdiSW5RbF9ocnRCUVJwd0RKaFhWRkloejAzNmdVUi1qWjgwSWJaajdNajhmN0szaklkeDJqLU9aNnl2Y20zZTkyOGM2bGRoSDNneXJycHloVWVUSXdsN0F4WmlzSFZHb0daVHNzNnlGWmFLMHN2WDBoMWJJbTNkeWNIdml6RjZGNEVaTXR6UXotZ0VDeFUzQUFPRGxyOHpxWVFQUWZvWlJRdWc?oc=5"
     },
     {
      "source": "Insurance Journal",
@@ -7074,32 +7095,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "db22ce6bdf49",
-   "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-   "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-24T13:28:26Z",
-   "summary": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the…",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "epss": 0.2071,
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/"
-    }
-   ]
   }
  ]
 }
