@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:28:26Z",
+ "generated": "2026-12-07T08:34:51Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 13,
+   "count": 7,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
@@ -100,11 +100,141 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 33,
+   "count": 34,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "eac131adf70a",
+   "title": "216 Hit in Korea Development Bank Hack; IDs, Account Numbers Leaked",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVc2ZFdtZ1MwV1NGZmJkY20tZG9obHkzRjNNRWVfWHdpd0lLMGRkMVdEWVRiZ3JBa0JveG5IVDhEemFpQ1JaLUVrT3lBeG94RXZTbVlodi1LN0dpalVyU0JZQVUxcU95dzUwbldaRmtUTUNydFdrZmdmYnlFbFpiUHRRRVBSZGI1ZWJQUVExUFIwSTVyc1V5d0FrX0xZZWRkV3c?oc=5",
+   "source": "Seoul Economic Daily",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-07T08:11:01Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "21cec637880a",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-07T06:16:21Z",
+   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other…",
+   "score": 10,
+   "tags": [
+    "Actively exploited",
+    "Microsoft 365",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Microsoft 365",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+    }
+   ]
+  },
+  {
+   "id": "a8d91b3007ea",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-07T05:42:14Z",
+   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.0093
+  },
+  {
+   "id": "343d6bb0dc29",
+   "title": "Triple Whale Breach May Expose Scanlan Theodore Customer Data",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNEFDSzVBc2VYMFV1U1dZU3J3eDhzRkdjeUpHTS1raEFxal9BQnZCRjIyVnlHRXZZSi1lSjBwc2tMRnVWcGZmRk0yUTlMMlJxc2tiOTNObzNLb19KX0pjNURlVnV2eHBYMm1xZHZOTllmVFROUXBPQTVCbWRSR0V1UzBRM1hpdmc4dW9wdzBvTDYxdw?oc=5",
+   "source": "Wisevoter",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-07T05:26:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "8c6bb2b397e6",
+   "title": "Aussie fashion brand stung in data breach",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZFJueGRyc3pDdHUzdlU0S1FCS1o4bWwwcHd4dWpwdF9OUmtOY3g3X2MxcjBQSktfTWpKeWRDNFpKSW9qQnhuZER6cUlsc2xNVjlCUnFWZmw5elAwTjk4bWhoTEJOWW5SYzRuby01aDlibjMxRzJyVGtoaHUwVVVJVEVLc3gzVWpFLWExMi01ZG1HMjBUVHdvRW1YZDZ3N085bndYbUNYYU9VWTZ3OUJwcFJEX3RKMXY4ZlFZYU5SWWxvM0E3cF9mZTdvVkRlNkI1clAzcHlYbHRtZEJTbFlnZ0w2em5ra0M4N3VhS0V4WnpsaGw5OXJKcnRfMmw0NjBrbkpteA?oc=5",
+   "source": "Adelaide Now",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-07T05:03:45Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "31471b95732d",
+   "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+   "link": "https://isc.sans.edu/diary/rss/33580",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-07T02:15:11Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "b3124d0de5dc",
+   "title": "KBS Drama Special follows detective hunting serial killer and rental scam victims",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVncyXzRiWk9jS2VJdnBFd2duS2w0QjdRVDg3bktMQ1liajdVVUQwTmUyMkpNYXlWNkxKcUQ4MFhCZExvR1ZLZWRXbGNFOXRsUW9DeXdTVG5xTXRRdlo4c0NiTUNXbFJnYzNCTmUxUndTeUtyRFF3VldyaHBqREVqa3Blb0ZtVE1FRDV4T0tJdnJ2WDc0N3RvWFg5cm7SAZwBQVVfeXFMTVZ3Ml80YlpPY0tlSXZwRXdnbktsNEI3UVQ4N25LTENZYmo3VVVEME5lMjJKTWF5VjZMSnFEODBYQmRMb0dWS2VkV2xjRTl0bFFvQ3l3U1RucU10UXZaOHNDYk1DV2xSZ2MzQk5lMVJ3U3lLckRRd1ZXcmhwakRFamtwZW9GbVRNRUQ1eE9LSXZydlg3NDd0b1hYOXJu?oc=5",
+   "source": "Chosunbiz",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-07T00:50:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
   {
    "id": "71181b7c44b5",
    "title": "Australian food supply chain vulnerable to cyber attacks, BSI warns",
@@ -496,6 +626,29 @@
    ]
   },
   {
+   "id": "8a47a56e8a2e",
+   "title": "DoorDash customer data compromised in AI-assisted breach",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9obVVHUlI4S3BsRG9nVGpxcmM1OTlEdXdrYVFUMjF4MnNHR1cyUVVFb0lmYk84TlF1cmI3LS0yMEI2TkR1MXNnMGlNX1BnR0RmUGszbFpxRVhrcDFvNV9tRTJSX21yeWNjUjhTeHBLSi12OFhwWHlwdXhoVzdaVmc?oc=5",
+   "source": "Newsday",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-04T23:36:19Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+    }
+   ]
+  },
+  {
    "id": "041efec5afd0",
    "title": "Woolworths warns customers to brace for scams after data breach",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzM5SWlxRWR6dmRkVDZtSzVYWDU2NzJGR0pYYlJ0T2dHUGY3N0E2MFg2Z0pJYXNWRUlHTUstcG1NX08zVUZxZzhnaDhQNXdIUVloSUplYjB6ODUwd0FrUWR0NFVHenJGcjRvNE1iRUdjY3lGQWZobnc3dlU3UXVnOTM2cGxYTk5wZVhERzFfamhvNU9QYWowWGtVM0lYV2lPblRMNVo5Y2RSZTJ4bkE?oc=5",
@@ -866,19 +1019,6 @@
      "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
     }
    ]
-  },
-  {
-   "id": "ccbeed83a0ad",
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-04T11:50:11Z",
-   "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
   },
   {
    "id": "6b07480ef2f1",
@@ -7003,125 +7143,6 @@
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html"
     }
-   ]
-  },
-  {
-   "id": "6c270107d398",
-   "title": "Rackspace shuts down Spot cloud platform after security breach",
-   "link": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-24T21:37:30Z",
-   "summary": "Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving customers until December 8 to migrate their services and download their data. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "c9a24388ebed",
-   "title": "Security breach at Anmer Hall, Teen fights for life after Schoolies attack",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWw5N3NWTFAzWjJwTE0xd1VzcGtMUEhEaVY1dnFUbWV6SFlmSjFrNzFGb3BDT1g2WVR4TWlfaHdZMTJQbHU1WVZpX0VKeDNhSWdUQnNoRjJVUi1MWjZaRkVTN1FkYkdRZHd6Szl6SGJRTHVuNGs3WDdUUm1ESGRWLW1MZExXdjFWTUo1MmxsMk1qZmVyUGlXVk5tRkZNUTdra01EZkpkTVI4TnJzaFNlbGUyRURsdWhYTXQxSWhzaw?oc=5",
-   "source": "7NEWS",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-24T20:24:16Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "0bc0f9692115",
-   "title": "New Inception extortion gang launches large-scale vishing campaign",
-   "link": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-24T20:21:20Z",
-   "summary": "A newly formed data extortion group named 'Inception' has been linked to a large-scale campaign that targets single sign-on (SSO) credentials of multiple global brands and firms. [...]",
-   "score": 10,
-   "tags": [
-    "Phishing",
-    "Ransomware",
-    "Identity"
-   ],
-   "why": [
-    "Phishing",
-    "Ransomware",
-    "Identity"
-   ]
-  },
-  {
-   "id": "5f76ac4f7ca9",
-   "title": "Turnitin discloses cyberattack affecting customer-facing systems",
-   "link": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-24T18:59:52Z",
-   "summary": "Turnitin disclosed via a statement from its CEO, Chris Caren, that it recently detected unauthorized activity involving certain customer-facing systems. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "adb18ca6aea0",
-   "title": "Radware discloses breach exposing customer cloud access keys",
-   "link": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-24T17:49:05Z",
-   "summary": "Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall) management API that was left exposed online. [...]",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "Edge devices"
-   ],
-   "why": [
-    "Data breach",
-    "Edge devices"
-   ]
-  },
-  {
-   "id": "6b48789d1147",
-   "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
-   "link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-24T16:54:07Z",
-   "summary": "A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus. Central to the group's operations is a backdoor called KuboShell that uses the InterPlanetary File System (IPFS) for…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "63399c74702a",
-   "title": "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof",
-   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-24T16:30:19Z",
-   "summary": "The ShinyHunters extortion gang claims to have returned in posts on a new data leak site after a series of arrests over the past two months targeting alleged members. [...]",
-   "score": 7,
-   "tags": [
-    "Ransomware",
-    "Data breach"
-   ],
-   "why": [
-    "Ransomware",
-    "Data breach"
    ]
   }
  ]
