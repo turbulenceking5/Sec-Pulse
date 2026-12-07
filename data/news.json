@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:16:49Z",
+ "generated": "2026-12-07T00:28:26Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 14,
+   "count": 13,
    "error": null
   },
   {
@@ -977,6 +977,23 @@
    ]
   },
   {
+   "id": "766acd3d5706",
+   "title": "KDB investigates potential customer data breach; financial authorities to conduct on-site inspection on the 5th",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iOXdZdzZ6bVAzd191TUF0TzdmdVJaUS10UVBSYTMtTlR1R1NGLWFXamdELTlrUklZTXVqRnZaQlNWZy1pbTg4cUUxOFgtWXRFQ25BdkVyeFBPNTdwZUMwTkF3?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-04T10:50:04Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "6e430d660a7a",
    "title": "UK Advances Targeted Ransomware Payment Ban",
    "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
@@ -1388,6 +1405,10 @@
     {
      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRmNzMEtFbGVKWldjbm1FUGQ3Y0hwT1FheDdlSklTYTBGUHNnUUUtWHRtR2RnZXFURnRKNkZDbWRqbXk3NjlScHJFc0F5MllhQ1pBaWVJbDRQTzlJb1VEckZpSG9Dei1VdXJuRE9iMkdDNkpwaXgwd2xaangwLWNodHZneGp0WnBubFlnUHFzeUhrNUxIaHVoeDlLeW9YcXZvcUMw?oc=5"
+    },
+    {
+     "source": "InDaily South Australia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb1RrTkVVZ01vSmIxaWpQMEdFUzBhaDRIODB0bGdYWlZUTTRJSUp0TERBWEVpd2NPanFENGZGTTdFV0U4X3RZNzg0aDhhSFZwWkZWX1JDVHpya2c4NlcyUDlfME5RalljbktuOFpzbmVEWXBuX0lFalVlZm5oQVhOOG9VNmYySUJ5dS1mVHlnd0RaY1NseFF0cjRFZzVkYmR1OUpzNDh5dw?oc=5"
     }
    ]
   },
@@ -7101,29 +7122,6 @@
    "why": [
     "Ransomware",
     "Data breach"
-   ]
-  },
-  {
-   "id": "cad292c7e46b",
-   "title": "European Commission confirms data theft in EU Academy breach",
-   "link": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-24T16:22:44Z",
-   "summary": "The European Commission, the European Union's main executive body, has confirmed that attackers breached its EU Academy online learning hub and stole the personal data of an undisclosed number of users. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/"
-    }
    ]
   }
  ]
