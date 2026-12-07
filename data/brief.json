@@ -1,16 +1,16 @@
 {
- "date": "2026-12-06",
- "generated": "2026-12-06T00:23:23+00:00",
- "title": "Sec-Pulse brief - Sun 06 Dec",
+ "date": "2026-12-07",
+ "generated": "2026-12-07T00:29:09+00:00",
+ "title": "Sec-Pulse brief - Mon 07 Dec",
  "items": [
   {
-   "id": "964fe52a38d1",
-   "title": "Woolworths New Zealand customers unaffected by ‘Australia’s largest data breach’",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2VzUEx2a0lVQXV4MFk3TXdTQ2U5U0s5SS1XbTg0OHhfMXpLWkFYSHQ2Nm5IanU3NjMwS2pscjRaNzZhcEk5UkYyVy00ZFdJcU1WcWRNS2ZTdVRjSnpaaF9JcXFpRmpGSHYzamtXTnZTMTNDQ2FxcUItSDl4ZmNrMUNBakFyS2xsbEZyRjRoWkFHc2ZfVldEbHpMME5feDVycUJ3bEdTT0xUd2ZoSHE1SnowV3dCQWcwa19XUHEzREoyWGRzQlcxTVBWWHNCeXZVeFBlV1ZTb2w?oc=5",
-   "source": "NZ Herald",
+   "id": "220246871ad6",
+   "title": "Australian supermarket chain Woolworths says 14 million Australian customers’ data exposed in cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ITnRNblFZS0RRNHRaOTVmUDdUUmxMOXE4SG5fdlhJRjFJMTZxWlV3aDJFTXdFWm9oUlROdnROeVhFWnJZU0tpTDZodElEb2I5eDVJaHVIUQ?oc=5",
+   "source": "Asia Insurance Post",
    "region": "AU",
-   "published": "2026-12-04T22:13:34Z",
-   "score": 13,
+   "published": "2026-12-06T08:43:29Z",
+   "score": 14,
    "tags": [
     "Australia",
     "Data breach"
@@ -18,12 +18,26 @@
    "summary": ""
   },
   {
-   "id": "6cbd8b15beb1",
-   "title": "Real estate fraud complaints point to nearly $2M in potential losses",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFF0Rkt1TmVMbmdybzZtbWF2eXVnMmtRZnBkTVUyLUxNdTNMMjRDdGxaS0ZWWmlMOVBOLXdzN1YwSzZ3cTdlc0Z4RGFWV2M5UFRBSnNweGJ4M1duNXBSOFBnY0FGMVd2SEc1cURZd1VUNjNEOEZ1QUxGXzh2QjI5OVR5WVFFanhrZEg3Y1l2d3U3eUpZeDA1cE14bHYtd2h4bTNv?oc=5",
-   "source": "Moorpark Acorn",
+   "id": "71181b7c44b5",
+   "title": "Australian food supply chain vulnerable to cyber attacks, BSI warns",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkl0Sy1Wb0lvUnY4WmRaVko3SDZpZ3ZxQXJtNk1ncHBrQ0NCQXg3QS03VDVUbmg4Uy1VT2doRDlvODh0Uk5uYVRKN2o3T1doa3ZsMmhzQmU4OHhGM1NpOFFZdkczdkpGRktKdFdSTWNEUm4tOFJIMjhmN0RpUGZnMWttaER0aG1VblQwRF9jTkpVLUpJYWVxVkxXbw?oc=5",
+   "source": "IT Brief Australia",
+   "region": "AU",
+   "published": "2026-12-06T22:12:00Z",
+   "score": 12,
+   "tags": [
+    "Australia",
+    "SaaS / cloud"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "b821c6f05e94",
+   "title": "Tompkins County real estate: See all residential properties sold, Nov. 23-29",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUHJ1TXlKdUNSQXJLTjgteURHQ0hTOVJKOGpsREk5Rkh3R193VEdQcW41LXQxVTBmUXlZdDlWSzVGMEQ2NUktWElmbHp4UlBfVUs3QXVJbmpRV3J2SWlHZnZ4SGxxZVlYX0RVaENFLTBma1NiYkxQR1FGMFFsSktRSWYzdmFWbmlGWnhBUTNzYXNscVJHcXNNcVZiMFB3Znl3R0t5bTNWX2xYWHNlZDBEWk5OcUh5QUZsUFgzcTNhOGt6cWg3dkE?oc=5",
+   "source": "Syracuse.com",
    "region": "Global",
-   "published": "2026-12-04T20:09:19Z",
+   "published": "2026-12-06T18:36:00Z",
    "score": 10,
    "tags": [
     "Real estate"
@@ -31,42 +45,28 @@
    "summary": ""
   },
   {
-   "id": "8483b137831a",
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "id": "aed2d28d20a6",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
    "source": "BleepingComputer",
    "region": "Global",
-   "published": "2026-12-05T20:33:30Z",
-   "score": 7,
+   "published": "2026-12-06T21:01:30Z",
+   "score": 9,
    "tags": [
+    "Ransomware",
     "Data breach",
-    "Vulnerability",
     "SaaS / cloud"
    ],
-   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
+   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]"
   },
   {
-   "id": "a1ce6eda0fee",
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source": "The Hacker News",
+   "id": "14adb3411e80",
+   "title": "Interac contains AI-assisted breach affecting 7,900 people",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVdIdU0zU1UwNE5ITW1KMEFRT1VsVjk0MGRqZ1VhN0lVeHo5cnBITTJESjd0NEQ5RFoweWRFY3RCR0taRmRwZ2FKUDZzTHZLUWlNVXRDdEs1QkJ6MnUyT3kyOHc5TnN6QTkxeGs2aWh4MUhtdmJDTWYxSkw1SFpWZXhhYVVlZlFvMmI2WkJLSnh3QXRKNEUtUHpqX2V3QXFHZkNF?oc=5",
+   "source": "Dosya Haber",
    "region": "Global",
-   "published": "2026-12-05T05:51:09Z",
+   "published": "2026-12-06T19:52:05Z",
    "score": 7,
-   "tags": [
-    "Actively exploited",
-    "SaaS / cloud"
-   ],
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December…"
-  },
-  {
-   "id": "3a698d7f728a",
-   "title": "Woolworths Says Cyber Attack Exposed 14 Million Customer Records",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVBvbTlJQVl4Y3ByVHpYSUdJbGV2Q2R2LUxJZ1d3UU9yYTdnZUJyUUR1VGNjVjVZWHJIV0laSTMxZ0JpWEpOcllodElXN2dGMjJnQ1dTd0Zkd3FCUFdPbGMzRGJZYV9CWi1UWVNSUmRuemxmcXhEdGFCZVpVWFlPSDJXX05VOGNKdm5jMXNXNzllbEd0RFpra1dUMnpmX3ZqanZFYTB5M3NoaDZDN1ljQWtuZ3R0NjQxODNSbi1RSWxGbVN6Y0NWZWpFU0Z1eWIy?oc=5",
-   "source": "UrduPoint",
-   "region": "Global",
-   "published": "2026-12-05T09:05:01Z",
-   "score": 6,
    "tags": [
     "Data breach"
    ],
@@ -74,12 +74,12 @@
   }
  ],
  "stats": {
-  "recent": 21,
-  "au": 1,
+  "recent": 12,
+  "au": 2,
   "kev": 0
  },
  "lesson": {
-  "id": "3.5",
-  "title": "Preparation and post-incident activity"
+  "id": "4.1",
+  "title": "Vulnerability reporting and metrics"
  }
 }
