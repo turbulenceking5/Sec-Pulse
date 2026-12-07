@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:55:33Z",
+ "generated": "2026-12-07T00:16:49Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 12,
+   "count": 14,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": null
   },
   {
@@ -105,6 +105,123 @@
   }
  ],
  "items": [
+  {
+   "id": "71181b7c44b5",
+   "title": "Australian food supply chain vulnerable to cyber attacks, BSI warns",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkl0Sy1Wb0lvUnY4WmRaVko3SDZpZ3ZxQXJtNk1ncHBrQ0NCQXg3QS03VDVUbmg4Uy1VT2doRDlvODh0Uk5uYVRKN2o3T1doa3ZsMmhzQmU4OHhGM1NpOFFZdkczdkpGRktKdFdSTWNEUm4tOFJIMjhmN0RpUGZnMWttaER0aG1VblQwRF9jTkpVLUpJYWVxVkxXbw?oc=5",
+   "source": "IT Brief Australia",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-06T22:12:00Z",
+   "summary": "",
+   "score": 12,
+   "tags": [
+    "Australia",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Australia",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "def52dc26a11",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-06T21:27:55Z",
+   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "5493a6ec489d",
+   "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+   "link": "https://isc.sans.edu/diary/rss/33578",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-06T21:21:01Z",
+   "summary": "A new major Wireshark version was released: version 5 .",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "aed2d28d20a6",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-06T21:01:30Z",
+   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "score": 9,
+   "tags": [
+    "Ransomware",
+    "Data breach",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Ransomware",
+    "Data breach",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "14adb3411e80",
+   "title": "Interac contains AI-assisted breach affecting 7,900 people",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVdIdU0zU1UwNE5ITW1KMEFRT1VsVjk0MGRqZ1VhN0lVeHo5cnBITTJESjd0NEQ5RFoweWRFY3RCR0taRmRwZ2FKUDZzTHZLUWlNVXRDdEs1QkJ6MnUyT3kyOHc5TnN6QTkxeGs2aWh4MUhtdmJDTWYxSkw1SFpWZXhhYVVlZlFvMmI2WkJLSnh3QXRKNEUtUHpqX2V3QXFHZkNF?oc=5",
+   "source": "Dosya Haber",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-06T19:52:05Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "79b7166fde9a",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-06T18:36:49Z",
+   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "score": 3,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "b821c6f05e94",
+   "title": "Tompkins County real estate: See all residential properties sold, Nov. 23-29",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUHJ1TXlKdUNSQXJLTjgteURHQ0hTOVJKOGpsREk5Rkh3R193VEdQcW41LXQxVTBmUXlZdDlWSzVGMEQ2NUktWElmbHp4UlBfVUs3QXVJbmpRV3J2SWlHZnZ4SGxxZVlYX0RVaENFLTBma1NiYkxQR1FGMFFsSktRSWYzdmFWbmlGWnhBUTNzYXNscVJHcXNNcVZiMFB3Znl3R0t5bTNWX2xYWHNlZDBEWk5OcUh5QUZsUFgzcTNhOGt6cWg3dkE?oc=5",
+   "source": "Syracuse.com",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-06T18:36:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
   {
    "id": "af6bbfa027ec",
    "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -193,6 +310,29 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "67e493ee14a8",
+   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+   "source": "Reuters",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-05T17:59:29Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "News.com.au",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOU0tcjNxUGNZaGRHWEpDVmd2cnE4TGM4TnljcUdVanhIdlhPdFFPX2s3X013VE04bmNfZVBZMUt2cnN1a0FQQkFCVHk5eG0xMm9ORHNoVUtYMmZrbllya2pfODJLZ2pLSEM5ckJaZXBvMDhXZWppZGNIT1hMcE9tb180NVlFdnkwazNMVWxzSVVzX2ZPZjh4UDhhUjVpdkNQQU85QUNKM0tTREtBS0dIMkszUU1LWmVZeVdiYmtwN085ZmZrZUhwSWVHNVhtck1tMjduT3MxSkR3OE1kczFadFBnSi1FMXNrMG5hcHV3TDnSAfYBQVVfeXFMTlJ4WndueXpOQnd2V0cyOTY3ZW9SNGRCYncyQXgxXzlPNTU3UENRUmVYaDZYMzduNTl3UkhLUUNZM2tmaVM2TTVfdXczd1V0U3R3N19FX0lYTmFsN1NXSTdvNHdqTEhabldBd3FZekF0S3BBdVhJUWlpY1RRaEtmY2NEcm16SXRDby1iRF9VYWVTVC1oZXNpWmY5bGN5cy1KNGY3Z01CSlgxZ3oxb0RjLXp1blVrQTRodm5wTGltTW0tZEREYjQ4VXFFYWU4cUcxcE1HSVViLW9ibGYyNmN2NWVtejA0Ty1kRmxzQkhKZVBQSEoydnFn?oc=5"
+    }
+   ]
   },
   {
    "id": "adfec11ac3ac",
@@ -439,23 +579,6 @@
    ]
   },
   {
-   "id": "67e493ee14a8",
-   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-   "source": "Reuters",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-04T20:11:00Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
    "id": "6cbd8b15beb1",
    "title": "Real estate fraud complaints point to nearly $2M in potential losses",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFF0Rkt1TmVMbmdybzZtbWF2eXVnMmtRZnBkTVUyLUxNdTNMMjRDdGxaS0ZWWmlMOVBOLXdzN1YwSzZ3cTdlc0Z4RGFWV2M5UFRBSnNweGJ4M1duNXBSOFBnY0FGMVd2SEc1cURZd1VUNjNEOEZ1QUxGXzh2QjI5OVR5WVFFanhrZEg3Y1l2d3U3eUpZeDA1cE14bHYtd2h4bTNv?oc=5",
@@ -611,31 +734,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "d262b7fa3540",
-   "title": "Australia's Woolworths says millions of customer records exposed in cyberattack",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5",
-   "source": "thenational.co.za",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T15:00:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Free Malaysia Today",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVBlMVBKWkUxYjN2SnliVmhsbHYxSjFHdy1SQkYxRkMwdGhVZ1JNcW1VMDJsRUtZcGt2ellUeDJKMDUwQ3gwQ2FnLUhoUlFVeDhTQ0xOSl9SWHVzRUFMNWFteXFtSzFKYml5MzlPc01yWTZteXBYc0dwWnpNRVd3Zy0yZUg2a3p1eEUtRDZjYnZuWXZIQkJzaXY4SFdHOUQxeEMxNUYzTXN2TE9TWHphS1VJMERzZlJhZzcteDhBTGFiSHR5UldseFJsVkRlV0Q1MGdublFJMmtzZTQ?oc=5"
-    }
-   ]
   },
   {
    "id": "7c0dc986abc4",
@@ -847,7 +945,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0135,
+   "epss": 0.0166,
    "also": [
     {
      "source": "The Hacker News",
@@ -956,6 +1054,25 @@
    ]
   },
   {
+   "id": "c4cfaccd3412",
+   "title": "Australia's Woolworths Says Up To 14 Million Customer Records Exposed In Cyber Attack",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmgydDFCbW9wdmpxRFEyVWxLTjlPTVZrYk9aQWtIOGJwQ3NKZzNGa21jc3JJa2xraUEzNm9qTGgxZy1NaHNhZFJpNDhqTmpyalc4UlVwZGxlMWx2WUFhV2FtaXAzUW15dFQ5amRkVGczeWFodElrZEVfNTdPUEhfbU9obUQ1VkluM1NoWnZldE9JVTVwNjRodjFzZG5vSDZPLWJCYWV4b0dpZU9NRkxjTGtudTc?oc=5",
+   "source": "Mena FN",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T09:16:08Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
    "id": "3aae7f73c268",
    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
@@ -1058,6 +1175,31 @@
    ]
   },
   {
+   "id": "ee8940b711aa",
+   "title": "Australia’s Woolworths says millions of customer records exposed in cyber attack",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVBlMVBKWkUxYjN2SnliVmhsbHYxSjFHdy1SQkYxRkMwdGhVZ1JNcW1VMDJsRUtZcGt2ellUeDJKMDUwQ3gwQ2FnLUhoUlFVeDhTQ0xOSl9SWHVzRUFMNWFteXFtSzFKYml5MzlPc01yWTZteXBYc0dwWnpNRVd3Zy0yZUg2a3p1eEUtRDZjYnZuWXZIQkJzaXY4SFdHOUQxeEMxNUYzTXN2TE9TWHphS1VJMERzZlJhZzcteDhBTGFiSHR5UldseFJsVkRlV0Q1MGdublFJMmtzZTQ?oc=5",
+   "source": "Free Malaysia Today",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T07:53:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "thenational.co.za",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "924e41f241bd",
    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
    "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
@@ -1157,25 +1299,6 @@
    ]
   },
   {
-   "id": "b8de7d960a25",
-   "title": "Australian supermarket giant Woolworths reports data breach",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWVSeS1yOENmSnZWa3pzOU50ZG5HTk8xUEFhTERraURoai1EX2JjWWhXNWdFdHNGMThadEVfa0VfRE5JelVVenZkejBieWgyR3Z0eHVDc0xJVkptemcyTVNlem5rVG9WeDNmUmliTEFleEVjZVJfZ0VxT1R3d2JkMmc4ZjlPUzlhTnJv?oc=5",
-   "source": "The Sun Malaysia",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T07:09:15Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
    "id": "f826bc33c8c8",
    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
@@ -1190,6 +1313,25 @@
    ],
    "why": [
     "Ransomware"
+   ]
+  },
+  {
+   "id": "b8de7d960a25",
+   "title": "Australian supermarket giant Woolworths reports data breach",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWVSeS1yOENmSnZWa3pzOU50ZG5HTk8xUEFhTERraURoai1EX2JjWWhXNWdFdHNGMThadEVfa0VfRE5JelVVenZkejBieWgyR3Z0eHVDc0xJVkptemcyTVNlem5rVG9WeDNmUmliTEFleEVjZVJfZ0VxT1R3d2JkMmc4ZjlPUzlhTnJv?oc=5",
+   "source": "The Sun Malaysia",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-04T07:06:20Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
    ]
   },
   {
@@ -1384,7 +1526,7 @@
     "Vulnerability",
     "SaaS / cloud"
    ],
-   "epss": 0.015
+   "epss": 0.0283
   },
   {
    "id": "f03f9196b465",
@@ -1404,7 +1546,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.007
+   "epss": 0.0306
   },
   {
    "id": "d82c2a3f3138",
@@ -1424,7 +1566,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.006
+   "epss": 0.0253
   },
   {
    "id": "7689f1d56a2e",
@@ -4299,7 +4441,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0037
+   "epss": 0.0072
   },
   {
    "id": "2c2e2f8ce55d",
@@ -4349,7 +4491,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0086
+   "epss": 0.0092
   },
   {
    "id": "c6956696e238",
@@ -5258,7 +5400,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.2274
+   "epss": 0.4019
   },
   {
    "id": "df885d426e95",
@@ -5278,7 +5420,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.7119
+   "epss": 0.3851
   },
   {
    "id": "052535ca7277",
@@ -6118,7 +6260,7 @@
      "url": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/"
     }
    ],
-   "epss": 0.7119
+   "epss": 0.4019
   },
   {
    "id": "851806c24f2d",
@@ -6620,7 +6762,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0294
+   "epss": 0.0296
   },
   {
    "id": "2f79e0b49840",
@@ -6983,132 +7125,6 @@
      "url": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/"
     }
    ]
-  },
-  {
-   "id": "53b9a53ef0e1",
-   "title": "How Southeastern University Got a Handle on Its Data",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-24T15:46:46Z",
-   "summary": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "9f71c7065b82",
-   "title": "Is the Counter Ransomware Initiative Keeping Up With Ransomware?",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDRBZTIxcUdtVTR3VmQyYllZX3pHTU4tSGVfcy0xWEdSUWVralBZem81OG5CS1pTMEVaemFSNE1FMDFiVzJwOTN5Ylp5TjhXSUxvLTZJa3VVU0V6VS10QmJSUXdWd1ZnUFhXaU1OU1l6WEltYnJiSmpSVkZXU0ZHM19EcVdsRjJNaDJqUHJYZkJuUkFlSEpZMXZYVTduLTZZSkE?oc=5",
-   "source": "Lawfare",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-24T15:40:02Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "8ab707fb9348",
-   "title": "Real estate fraud in Ontario region leaves victim out $70,000",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWt3SjZpNklWaXVESF9fYmZWWkhqVTdod2g5REtPdWQwMjNhZ0xKRzdWOV9OdXhJZDZIUHV1QWJka21PczFka0g1YXIxQm9jalFTTTlhbHV3MHVNTHFEVkJvTHRLaGFqYzdRNzJheGNiUzVtNDQzNFA4T29ZOWR2MFJFbXhFZWZBSDhrQg?oc=5",
-   "source": "insauga.com",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-24T15:38:08Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "1f75de46df51",
-   "title": "Police disrupt 57 illegal streaming services with 7.3 million visits",
-   "link": "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-24T15:10:10Z",
-   "summary": "Law enforcement authorities from 11 countries have disrupted 57 illegal streaming services that operated hundreds of websites and drew over 7.3 million visits each year. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "a903b208e0b0",
-   "title": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
-   "link": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-24T15:01:11Z",
-   "summary": "AI-driven development is adding complexity to software supply chains, leaving security teams overwhelmed by vulnerabilities that may pose little actual risk. RapidFort explains how runtime visibility, container hardening, and automated remediation can reduce vulnerability noise and improve…",
-   "score": 4,
-   "tags": [
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Vulnerability",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "331ac2df7d66",
-   "title": "Housefishing could fool you with AI real estate photos",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11TWFRekdRQWN1UURyZ1pWMWh3SlN2VWxySkgyMDlWVWdWaWM1V1JYWmRmbkl3bmpZWm5aRmkzYi1UMWlFLW5vbG12a0d4bXNpQjlFQU9DNnJ4SmhsVW5kQnBtUEtqaVNlWERN?oc=5",
-   "source": "Kurt the CyberGuy",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-24T14:38:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "230a967c24e6",
-   "title": "McDonald's Japan data breach exposes customer location information",
-   "link": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-24T14:09:37Z",
-   "summary": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "a6ac99d677c5",
-   "title": "Anthropic Expands Enterprise Safeguards for Detecting AI Misuse",
-   "link": "https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-24T13:30:23Z",
-   "summary": "EFS helps zero-retention customers spot Claude misuse spread across many requests while keeping conversation data in their own cloud. The post Anthropic Expands Enterprise Safeguards for Detecting AI Misuse appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
