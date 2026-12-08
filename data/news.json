@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:55:10Z",
+ "generated": "2026-12-08T06:10:41Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,19 +22,19 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
@@ -52,7 +52,7 @@
   {
    "name": "CISA KEV",
    "ok": true,
-   "count": 25,
+   "count": 23,
    "error": null
   },
   {
@@ -100,11 +100,107 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 34,
+   "count": 32,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "8d8cc8f87cd5",
+   "title": "Woolworths Halts Online Shopping and Rewards Apps After Second Cyber Breach in Days, Shares Slide",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nUk9waWh4cmRXeU0zNmVQMGxTSkd4Smc1bmw0OVRaZEN4cF9URnQzUkdXVEdJeTIxck5LbnBwSV85Q0JHemNMQnVYbnd6bU0tcE4xUDJ3SkgyNVJDQ1FPMEg0VXoyVVhCYmtkeTZpMS1PUkNELVE?oc=5",
+   "source": "BigGo Finance",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-08T05:05:00Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "Australia"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a09ef2e17808",
+   "title": "Woolworths website goes dark after another suspected cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcUtIbWMwN2VrRDJCbzVRLWxVWUFYNlE0TXF6MXBQdGJnQkg4cEhwTzQ2MXJ5LUJNcFdWdDU5ajQ1bno2WU8wLVN3LUFiek5haHZQQXRRaWNZNlh2eFQxVjdWRm8wUDZMU0ZmbW5fREZqQlBHNFJobUZDUHRhQVFVM3RZMWpCUDFTSkc4RFh4VlIyaHd1c2Z4OE85TmcxMWdPc0dqWQ?oc=5",
+   "source": "SmartCompany",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-08T05:00:39Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "Australia"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "68d7f2bed719",
+   "title": "Woolworths cyber breach escalates as hackers advertise millions of customer records for sale",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTGFhdzJNQWNKZGJQMXdnUXRtT2xwdmdhNUVfUzA1VTFjS0hDdWVxUXFlQmVFajNCeGlNUWFaWnV6dkh5LW1lb0tiTnNwbkl1OVMxUG5nQlZBYTBpMUpnMTdscFB3eUNXenhnWUhCRVgxSzdqU2RHcTNqVmNiaWNHUWs1Y3N3OEptZkh6bEZxT0NMZk10UkFLOVRndmRRV3FnTlJ6TGJ2UV9jX0YydjloR2J1cVp3YVBhQTEzTmhmZ3JjUUZBMTVnQVFMNDBIV2tZcXNodGxqWQ?oc=5",
+   "source": "Australian Cyber Security Magazine",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-08T04:48:23Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "f849f25593a2",
+   "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+   "link": "https://isc.sans.edu/diary/rss/33586",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-08T02:00:03Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "6a72d12fd233",
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-08T01:25:53Z",
+   "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "65450432c9b7",
+   "title": "Parnas Hotel Confirms Hacking Breach; Number of Affected Customers Not Disclosed : Business/Industry : JKN",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tVGpPRUIxcTNKSXRfdVd1NWp3bTZaTzJxT0xoTU9NYnFUZ2h0dDQxWUp4TGNaYUFYOEUtU1d0VGxlSnJEWWNjb2ZIVUdKZjg0eldHc3ZxY24wVlBGSllXb3Nn?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-08T00:10:05Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "6f738bba5922",
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
@@ -140,6 +236,23 @@
    ]
   },
   {
+   "id": "1818d7c6d94c",
+   "title": "The key steps Woolworths customers should take after data breach",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejdUTDd1dE9jNXVsR2ZTNjdXZ0c4VFdDZWVjYmFCb2g4aTlwU2RqMXo1d29EOEdUb1BUb2JRazlOR2w3TGxQV0pHMjBqVTFac09YT21kWUFUMDc1dWhMNjE4YWw4V01feURnSnBMM3gxMTJNdnhsOUdoS016UWl3R1RBQ2ZBWWhXSjVsNTkzYlU4S1U0VUVET0drUWxxOEFzVWFPaVZfbzlHQQ?oc=5",
+   "source": "Nine.com.au",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-07T22:03:03Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "2a97e2a3b2a6",
    "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
    "link": "https://isc.sans.edu/diary/rss/33584",
@@ -167,6 +280,23 @@
    ],
    "why": [
     "Identity"
+   ]
+  },
+  {
+   "id": "77b40e38b782",
+   "title": "Japan's Biggest IPO Scrapped as WHI Holdings Cites Data Breach",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUp0c3NBbEJkNzBFOWRRSlYzSU83OGdHRG82QnlDSnpmQTByNzRNUHJXYVV5T1prNWZVNFNyYVZMdDJ4c2hfTGM2SEsycHowNlY2OGEwUXh4YVZ5ZG5nZnpMX3FUNV8wem9faDZsblE1SFRDZXRYZGJSa3ROd0xhTnBDX0hsaHVlTFBFWmpYY253OFdZdlk2ZjN3?oc=5",
+   "source": "Seoul Economic Daily",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-07T20:52:13Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -545,6 +675,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
     }
    ]
   },
@@ -951,6 +1085,19 @@
    "region": "Global",
    "published": "2026-12-05T18:48:22Z",
    "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "50afcaf81d82",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-05T18:12:30Z",
+   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The…",
    "score": 0,
    "tags": [],
    "why": []
@@ -2731,7 +2878,7 @@
    "id": "6d8c5a970951",
    "title": "Acting now on post-quantum cryptography | cyber.gov.au",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45cXdZZE8tczhqNTlKYTVzdzZ0SXUycTFmS1d1ZjFSUm8xZGtQT2RfZnlIZjJaZUZyTzJZcDdaWmhZbXUtaG9nek44blk1VlYtd0o1UjYydHlmcDZ5MmptanBFTVlROFJPNE9MZUJnY1NvNVNxaVVMMw?oc=5",
-   "source": "cyber.gov",
+   "source": "Cyber.gov.au",
    "feed": "ACSC (via Google News)",
    "region": "AU",
    "published": "2026-12-03T12:00:00Z",
@@ -6947,154 +7094,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "9bfa59db6a00",
-   "title": "Duo manage to skim victim off $70,000 in real estate scam",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaTFRZGJjTklNRm10NHNQa2NIWW1ZUnQ4Q0VacTVsM2hCOGpEVkRmLVAySi1tcGUteWhEMGsycWlXWThkaVFPYVFHY1NOUnFNX3BBank1YnFDaVU2RTlSMnh1NWZKOUhCTU1yQWpLTlhNQmp5d29JaWZLMzN2YS1lcjNqRQ?oc=5",
-   "source": "Durham Post",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-25T12:01:55Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "6a8ceb0f7d1b",
-   "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-   "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-25T11:51:48Z",
-   "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact…",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "d52cc031d711",
-   "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-25T11:23:26Z",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka…",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "epss": 0.1495
-  },
-  {
-   "id": "bd8fc6246012",
-   "title": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-25T11:16:32Z",
-   "summary": "Earlier this week, Microsoft resolved a known issue that was preventing some Microsoft 365 customers from accessing Office applications. [...]",
-   "score": 4,
-   "tags": [
-    "Microsoft 365"
-   ],
-   "why": [
-    "Microsoft 365"
-   ]
-  },
-  {
-   "id": "3885183f3278",
-   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-25T10:43:07Z",
-   "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "7d08c2d9b473",
-   "title": "Plagiarism Checker Turnitin Investigating Cyberattack",
-   "link": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-25T10:40:07Z",
-   "summary": "The edtech company says the systems are fully operational and safe to use while it investigates the incident. The post Plagiarism Checker Turnitin Investigating Cyberattack appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "822cf72da8c8",
-   "title": "Bithumb Hack Exposed More Users Over Longer Period Than Disclosed",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmZzV0J6ZFRtT2VMeXc1dHRVWmFHRFM2RVR3Q2lINVJKM3p1RGlrcmhBeGxkWThzdzRXUnk1VWpaRVdPQUYwUVJDZnpNVWdZMjZDOExmd3VUUDRjVkQ5OHBkd01SZEh6bnNUOHZYdVMtUU5XWXV4cnkzQ2JTMzE4V2NReGoxUVVSS24ySmlHRXZ2eFlGbUZ0RVRBRQ?oc=5",
-   "source": "Seoul Economic Daily",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-25T09:38:52Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "916629091cfd",
-   "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-   "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-25T09:06:59Z",
-   "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "00f16364aca5",
-   "title": "Microsoft confirms authentication issues after November updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-25T09:02:57Z",
-   "summary": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
   }
  ]
 }
