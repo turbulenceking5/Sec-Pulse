@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:10:41Z",
+ "generated": "2026-12-08T10:57:22Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,7 +22,7 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 4,
+   "count": 2,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": null
   },
   {
@@ -106,6 +106,230 @@
  ],
  "items": [
   {
+   "id": "723b6ba42dcb",
+   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-08T10:50:20Z",
+   "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    }
+   ]
+  },
+  {
+   "id": "d17ec65392a2",
+   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-08T10:40:24Z",
+   "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "efc231c0dc3c",
+   "title": "Australia Post Hacked, Personal Data of Around 5 Million Customers Exposed in Cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EMnVzWTlMV3YxeHIzaHprdUY4NnB0S0xHa3F4M0dCMjNuOGZNTTBNQ1RpTm9hWUlxd0I4RExYT2U3NFBrcVd4YnpoTlhGYnNITnZfTGhSa19mZEVqWkVGaWZR0gFnQVVfeXFMT0dFUEFRWm51bmEyUHIyY19BYWZqVUZuT1JhQzdPSWVRR3dXZl9wenNNeWtlekQwS2RkYkxkYzBVa1hiWVMzR0FiM2hEaWREZDlCX0pKa0JHNTB5blZ4dHpTdDB4U3k1OA?oc=5",
+   "source": "CyberSecurityNews",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-08T10:32:31Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "News24",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV2t0ZThwNEVoZ3pYR1JDNHI4MGpWdFJMd3FNdjJWUlZCdVlDcFRqaXY3U0JfbE5IdFotcW1xbnlaSk9BXzVGRmE1RXA5MkNfQjEybU9UYTgyWXBwOUd0Qk93SWxIeTV4YWI0V0ZEemFkQ2t4YWtENUNPX1c0UlZ4ZnpWc2FLSC0xdm43dzRVTzNMeGk1OE9Dck9IX1diLUNEbEpKdEtWLU9EWVZJM3YxVFlLeTFPSzRWZHBoVWlGZW9pZC1PTU5pYVMtNXdIQzFWcjU2RVZiWHBFRUFpNGNnb09RYWQxZ1RzWHpESzA0RGxUTHcyV1HSAfsBQVVfeXFMTzhWZXBLVUZBdXNWcV95aUZlc0dwQXlwbWpCcTZFYmRyTXpwOVJiNUpZM2o5TkwwYTVTWnBhVEl6MkxRenFPZ05CTldCQXU3ZlJJWWdNSGd1VzVQa0RGYjU5ZGRmUVZnSGxRRHNZT0RVMlRQSFM0RktCOExIVHdEYlktWTJhMlhoSXk3TEJScERyZkpYLTVfU2lqb0Nha1hLX0ZiUzZ1cC1lS1FHQkVlSmlpV2UtXzRqNFo1dEJtMHBRVnNIRjJsRFZaRDNMaTJjaFVHWjVMMUhTMXRRWS1mMXlTbnJZUDFIdklvVWRzT2QzQ0p0SmlDUUpiWjA?oc=5"
+    },
+    {
+     "source": "7NEWS",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTktsaG95WDI3elc0blRDbWdOY2FkcWZ6WlNyVG5yRFJtWUM0TDVvTEdPekhLRUhPZ0d4UkRrNFlBYnQtQUJGUjhfY1lfSi1GLTNiaW9CTFhiMHBIRDRQVUpFdTNwa1YxaVV5dHpvYjY4RUtKNzFMUGNxYUtYZjNUdzlFLUlDbi1YRlFiTEcyaEppVzZWeE5LOV9mVFZFQllJQS1wUVNoaEdnWlpkQ1RoRXdNVUNVNk9OWnFuelBEcllTR3JDTUHSAcsBQVVfeXFMT0pPZUhMY0ZPZXZHb2tWNUs5X1R4V3pzMlE1N2pHemNUdkk1RnhuVk9UVXB3SUhlYlNjTE1ZRGVPd1diSjJ1SVBCaTJBdFZNY0NrLWpDaHdfNGhxd2ZUS05uVERfUzhTdENFR2N2S2lBUDJmeEdxUGRQeGlWT1VVVGZrb05Od2dieWJnelVHbC1UWDJCVDNLMmFia0xvSE9BeXdQeTJqM1ctazdWanRTeko0VkowdEdzV0hIUlp6aE5MLW94SkV0Z00tWlU?oc=5"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    }
+   ]
+  },
+  {
+   "id": "00032581ffb5",
+   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+   "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-08T10:30:19Z",
+   "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "bf1836ab18d5",
+   "title": "How to protect yourself against large-scale data breaches like the Woolworths hack",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSG5hUGNWQkFvT2pScndGN0t2aUFLS2JWMVlySlZ5MXhWQ3FJaVJrT01JV1FCcmhDVGZ2V1NkU0lIOUlPUS10Q0d5V19qdkFTRER6Z01NaEdPVmdTQjNMaG5MbWhMY2szclI0WE1qOE1xRThWZlZRcHpIdDlveWxJNjV3UEJvQUsyMTJ0R2NBRzV0T210c0xsUTBaM1VSYzRSaGc?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-08T09:20:44Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "c3fe628fed1f",
+   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-08T08:57:35Z",
+   "summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek .",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+    }
+   ]
+  },
+  {
+   "id": "8ca80c056943",
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-08T08:48:17Z",
+   "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing…",
+   "score": 2,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+    }
+   ]
+  },
+  {
+   "id": "da6cff36c04e",
+   "title": "After months living in hotels a rental scam shattered their dreams",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3NHQ0lkeTRwd01HMzVrN3o5bkZNdkV2UkJlY05FdVNlT0pheGh1MTFzWjhnLXNDaWtqb2hJejZrRW5oZ05XYzZ4RDJ1a3F1MjZLTjBELThRa09RSEQ2WkUtc3RsRjRkd0lhSm1PZXc5WDZaMjBLUEw4Mnp3SmY5SUJUMFJuZi1fWlVxX2N3SlE1aGFGNTBMQg?oc=5",
+   "source": "Daily Mail",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-08T08:18:27Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "00a61c71635b",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-08T07:44:42Z",
+   "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "b2fc4fa53f79",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-08T07:36:09Z",
+   "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "a4218b84d158",
+   "title": "NHN Payco suffers data breach affecting 6.07 million users; payment data remains secure : Business/Industry : JKN",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sQ24ycms1anZ5d3lTN25YNGVZM2pVV29RYW9EWUo0M0ZBMXUtMWFoWTVKYXhFM3BYcVFfR1l3eHRyNHB0M0JLcUpENmRiN2pkU0I3VGg1LWh3LVYwQkdwaENn?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-08T07:25:05Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "3da0b34c8060",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-08T06:10:57Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has…",
+   "score": 5,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ]
+  },
+  {
    "id": "8d8cc8f87cd5",
    "title": "Woolworths Halts Online Shopping and Rewards Apps After Second Cyber Breach in Days, Shares Slide",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nUk9waWh4cmRXeU0zNmVQMGxTSkd4Smc1bmw0OVRaZEN4cF9URnQzUkdXVEdJeTIxck5LbnBwSV85Q0JHemNMQnVYbnd6bU0tcE4xUDJ3SkgyNVJDQ1FPMEg0VXoyVVhCYmtkeTZpMS1PUkNELVE?oc=5",
@@ -121,6 +345,16 @@
    ],
    "why": [
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+    },
+    {
+     "source": "RNZ",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGRRWVFDVHZHZ0VMMnRqc2lpeGxrN1Y5M09Nc0Q3SlV6RUMyTGI3ZklXODZ6LU41NXZaNmgycm9EWDRtcllhbzQ5dGRRaTVqU1gzNFBZV2gzdDdJVUhKTUY5V3IyYThmbXptY2ZLNEgzc1ZieE1vMnZzNXhNeXdvZjJjMXMxUGpOczVFRG5Pb1I5UDZlYVR3SHF5U1U0Qjl6Q0c2SkRCOFB0ZWRCOHcw?oc=5"
+    }
    ]
   },
   {
@@ -300,19 +534,6 @@
    ]
   },
   {
-   "id": "cc94864bdd52",
-   "title": "LG Energy Solution cyberattack disrupts global production",
-   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-07T20:30:40Z",
-   "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
    "id": "ea1e6a89dfe2",
    "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
    "link": "https://isc.sans.edu/diary/rss/33582",
@@ -395,23 +616,6 @@
    "why": [
     "Phishing",
     "Identity"
-   ]
-  },
-  {
-   "id": "a127ecd0208e",
-   "title": "DoorDash hack allegedly exposed 274 million email addresses",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-07T14:51:42Z",
-   "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   },
   {
@@ -1017,23 +1221,6 @@
    ],
    "why": [
     "Real estate"
-   ]
-  },
-  {
-   "id": "af6bbfa027ec",
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-06T17:23:14Z",
-   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-   "score": 3,
-   "tags": [
-    "Microsoft 365"
-   ],
-   "why": [
-    "Microsoft 365"
    ]
   },
   {
@@ -2895,7 +3082,7 @@
    "id": "d01b5d9dce5d",
    "title": "Recent experiences of AI-enabled offensive security tools",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVVnVkZjTE5maHpBblJwNHR4LUhxS1dMd09uRHJVOU82UWZ1bjlWSzFya0R4S0dyNFlsczNxVjNYcWdiR0o1MDVCMUNTdWhJblJJNFNkeGJEU1NGWmx2NU5leTVhQkh5QmZfMUhVMmJCMW9TeHRTZjFtdUxBQjJGenhKMUxuRTdUUVlFUGgtdVptY2phdUE?oc=5",
-   "source": "cyber.gov",
+   "source": "Cyber.gov.au",
    "feed": "ACSC (via Google News)",
    "region": "AU",
    "published": "2026-12-03T12:00:00Z",
@@ -6949,148 +7136,6 @@
    "region": "Global",
    "published": "2026-11-25T15:00:00Z",
    "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "e13089d7b52c",
-   "title": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties",
-   "link": "https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-25T14:15:25Z",
-   "summary": "An account tied to ShinyHunters announced the group’s return, as Okta spots possible links between Inception and ShinyHunters hackers. The post ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties appeared first on SecurityWeek .",
-   "score": 6,
-   "tags": [
-    "Ransomware",
-    "Identity"
-   ],
-   "why": [
-    "Ransomware",
-    "Identity"
-   ]
-  },
-  {
-   "id": "97a6faf096d8",
-   "title": "Oshawa suspects accused by Durham cops of using real estate scheme to steal $70K",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWFJ1WTR0VHFfRldncHZjSDA1LU80WXh0TnB2RGNCczFMUWVHamMxWmZzOHA2UmZ4QUJ1YlV5ODJiTHpsWkF4N2FzYXpkRmVZcHVJOTlzUjhyZ0RVVDVnYW85M1hJazFFRDVUcUlCazk3YUJwZ3lIV3l4RnlmdjVCUW4wblVvX09zNlR1VUJHUU9Tc1BYd3RyR1BpTS1yc0VnNEhReElHR0RnTFNodEtsOVFtVnRuNzh2SU1fRFFyYnRXUW1MT3BzWWdMRDVZRWNmaTlrdHBIUmpVdw?oc=5",
-   "source": "DurhamRegion.com",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-25T14:13:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "7968afa19ba3",
-   "title": "AI Is Exposing Problems Security Has Lived With for Years",
-   "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-25T14:06:06Z",
-   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "7c0a30093497",
-   "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-25T14:00:00Z",
-   "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "bb4d635f16b7",
-   "title": "US Treasury’s FinCEN Disconnects Systems Following Cyber Incident",
-   "link": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-25T13:39:21Z",
-   "summary": "FinCEN has extended deadlines for filers affected by the disruptions while it is investigating the incident. The post US Treasury’s FinCEN Disconnects Systems Following Cyber Incident appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "5aac1dca0d01",
-   "title": "Ground Truth: CISO Matt Martin on Building a Real Security Program Without an Enterprise Budget",
-   "link": "https://www.securityweek.com/ground-truth-ciso-matt-martin-on-building-a-real-security-program-without-an-enterprise-budget/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-25T13:30:00Z",
-   "summary": "Matthew Martin is Chief Information Security and Privacy Officer at Western Carolina University. The post Ground Truth: CISO Matt Martin on Building a Real Security Program Without an Enterprise Budget appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "149ecc0c13dd",
-   "title": "US Treasury hit with cyberattack hours after CIA breach",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckZHdXg4OEdvblU2QVdtZjVFTGE0b3hkVTdUdElueUZuODVVM2FLNmJZS2theEZ2MzNCRGlEV08xOUlNZGY1ZXdYRVRNcVRoM19WMDU2ODZ2MDRHaGtELUdZeTM1bzFMSjM1Uy1fSmdjWDBZT3prMmYxSy0zbHptRw?oc=5",
-   "source": "Cybernews",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-25T13:04:18Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "92db407f26f0",
-   "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-25T12:48:54Z",
-   "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/"
-    }
-   ],
-   "epss": 0.4019
-  },
-  {
-   "id": "851806c24f2d",
-   "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-   "link": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-25T12:30:08Z",
-   "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects…",
    "score": 0,
    "tags": [],
    "why": []
