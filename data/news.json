@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T03:51:45Z",
+ "generated": "2026-12-09T11:29:05Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "error": null
   },
   {
@@ -106,6 +106,304 @@
  ],
  "items": [
   {
+   "id": "7e6ccdf136b1",
+   "title": "NAB outage: Bank says no evidence of data breach amid cyber attack",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzBFdk5Eal9IMWhldXk2cjRPQXFoMkhUOHNrV2xLSWFpVHVnbng0NllIcnVrUXFTRVBKb1VtaTdtcllhdjMwbHlFMUl0Ulg4cFRLYXQ1N0gzdGRKS25jazNPV0NfQWhJNzNnUmNiRk9MdDluT3NYZjQweDlUNlY0Mjd5TTFnUUxK?oc=5",
+   "source": "Forbes Australia",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-09T11:17:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "53ea0e988448",
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-09T11:00:00Z",
+   "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+   "score": 4,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "f4b69977e7ff",
+   "title": "Cyberattacks Hit Several Munich Re Group Companies",
+   "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-09T10:54:02Z",
+   "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "b71f0a258b7b",
+   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-09T10:50:25Z",
+   "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+   "score": 5,
+   "tags": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    }
+   ],
+   "epss": 0.0253
+  },
+  {
+   "id": "80f8fe46f525",
+   "title": "Microsoft fixes boot issues caused by recent Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-09T09:44:22Z",
+   "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "ee4180b5a24e",
+   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+   "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-09T09:11:10Z",
+   "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
+   "score": 5,
+   "tags": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Edge devices",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "27bfce7b1d8f",
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-09T09:00:37Z",
+   "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote…",
+   "score": 6,
+   "tags": [
+    "Data breach",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Data breach",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+    }
+   ]
+  },
+  {
+   "id": "904d25cbadad",
+   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-09T08:25:38Z",
+   "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "6348a63569da",
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-09T07:04:21Z",
+   "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys,…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "694b664bacc6",
+   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-09T06:22:36Z",
+   "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server,…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "31259a415776",
+   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-09T06:22:09Z",
+   "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM)…",
+   "score": 5,
+   "tags": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Edge devices",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "47b204f8de61",
+   "title": "One 'distressing' Australia Post data breach detail is causing particular concern",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV19EdXZkM2tQRW5wa3dMc1c3VWJ3V1E2QVRYRU5JbXFjNkFQZ09yM2pIYzRCLUxoaVZpNTZWZHlHbnpUQWw5SE9kOWM1N2tIeVRMRHBIaU5oeU9mMTNTT1F0Uy1sRmlYZGV0bHBPY3JHYWRrNFp5MlNQWXoyczZudDlZVzlBTTdtZml4Rkc3T21mQjVYS25tR2U4MDJGM2MyMnc?oc=5",
+   "source": "SBS",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-09T04:54:16Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "https://aapnews.aap.com.au/",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXVoUmVtTHh0enMyVWZCOEtTMTFHV3A5TGdxNWF3dG9WMnlmclRsY0RaNDBuaTFuVEMyT3F1X1pmdWpIQWxhSXdrNUlsZWZORVdHa1NJZTljYzNmT2dJNFRuSGZzbHdWTXNvZnl6TkpKY0l0WnhLeFBiSE9GLTVUMnFiYlZpcUt0YWtGeTNucmo?oc=5"
+    },
+    {
+     "source": "SmartCompany",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2J1T1R2VXBsSTlFa0lKdU1LRnpLblNNdlJDaDRuUFVuOGNFM1RjUERCaXBESUdpTTktU1JrVXM5YnRza2NOWUxMSEg2OVFVME1pTDFBOVRPaW1OX01Sb2JlMWVIaG81VzZzeWtyUW5IX0NITVFQV3Bqa1REcFNQQlZRNW9VWEVHd1JyOVExalVoQmEwWjNsbUFjZ0ZjLXhKODJDQUJJOA?oc=5"
+    },
+    {
+     "source": "Toowoomba Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbl9EN0hEWktjY2k0UnFKQ052MEJTRkQtVVhZd0ZLLXloTWRKVHgzRVNYWkdjUVk3eXd1N1FOU2pLYklqbVdreFNrcWVjWU9rUG5ld29DeFNWTEF4cDNWMjFpM2taR1d5RThtZzQtRWN5N0dxbnpHd3Frd21JaEFtekU5TTlZdWp3LWozYkZqZ0pieWprMGRkczZJZUVBN01LTDU0LWVhNXA3OFZGcFhheExSS3F0RUpCNHJDS1p3MkM2X1lJdlZvQmFQaG5vR3g1WDNTaVI4Nmo4czNUY2ZhOFlNYjlRTVB0T3J2bTlEcXJHanBRdFBPWU9BcmdsQV9CbHhsZkI0a0pELUNG?oc=5"
+    },
+    {
+     "source": "CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EMnVzWTlMV3YxeHIzaHprdUY4NnB0S0xHa3F4M0dCMjNuOGZNTTBNQ1RpTm9hWUlxd0I4RExYT2U3NFBrcVd4YnpoTlhGYnNITnZfTGhSa19mZEVqWkVGaWZR0gFnQVVfeXFMT0dFUEFRWm51bmEyUHIyY19BYWZqVUZuT1JhQzdPSWVRR3dXZl9wenNNeWtlekQwS2RkYkxkYzBVa1hiWVMzR0FiM2hEaWREZDlCX0pKa0JHNTB5blZ4dHpTdDB4U3k1OA?oc=5"
+    },
+    {
+     "source": "News24",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV2t0ZThwNEVoZ3pYR1JDNHI4MGpWdFJMd3FNdjJWUlZCdVlDcFRqaXY3U0JfbE5IdFotcW1xbnlaSk9BXzVGRmE1RXA5MkNfQjEybU9UYTgyWXBwOUd0Qk93SWxIeTV4YWI0V0ZEemFkQ2t4YWtENUNPX1c0UlZ4ZnpWc2FLSC0xdm43dzRVTzNMeGk1OE9Dck9IX1diLUNEbEpKdEtWLU9EWVZJM3YxVFlLeTFPSzRWZHBoVWlGZW9pZC1PTU5pYVMtNXdIQzFWcjU2RVZiWHBFRUFpNGNnb09RYWQxZ1RzWHpESzA0RGxUTHcyV1HSAfsBQVVfeXFMTzhWZXBLVUZBdXNWcV95aUZlc0dwQXlwbWpCcTZFYmRyTXpwOVJiNUpZM2o5TkwwYTVTWnBhVEl6MkxRenFPZ05CTldCQXU3ZlJJWWdNSGd1VzVQa0RGYjU5ZGRmUVZnSGxRRHNZT0RVMlRQSFM0RktCOExIVHdEYlktWTJhMlhoSXk3TEJScERyZkpYLTVfU2lqb0Nha1hLX0ZiUzZ1cC1lS1FHQkVlSmlpV2UtXzRqNFo1dEJtMHBRVnNIRjJsRFZaRDNMaTJjaFVHWjVMMUhTMXRRWS1mMXlTbnJZUDFIdklvVWRzT2QzQ0p0SmlDUUpiWjA?oc=5"
+    },
+    {
+     "source": "7NEWS",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTktsaG95WDI3elc0blRDbWdOY2FkcWZ6WlNyVG5yRFJtWUM0TDVvTEdPekhLRUhPZ0d4UkRrNFlBYnQtQUJGUjhfY1lfSi1GLTNiaW9CTFhiMHBIRDRQVUpFdTNwa1YxaVV5dHpvYjY4RUtKNzFMUGNxYUtYZjNUdzlFLUlDbi1YRlFiTEcyaEppVzZWeE5LOV9mVFZFQllJQS1wUVNoaEdnWlpkQ1RoRXdNVUNVNk9OWnFuelBEcllTR3JDTUHSAcsBQVVfeXFMT0pPZUhMY0ZPZXZHb2tWNUs5X1R4V3pzMlE1N2pHemNUdkk1RnhuVk9UVXB3SUhlYlNjTE1ZRGVPd1diSjJ1SVBCaTJBdFZNY0NrLWpDaHdfNGhxd2ZUS05uVERfUzhTdENFR2N2S2lBUDJmeEdxUGRQeGlWT1VVVGZrb05Od2dieWJnelVHbC1UWDJCVDNLMmFia0xvSE9BeXdQeTJqM1ctazdWanRTeko0VkowdEdzV0hIUlp6aE5MLW94SkV0Z00tWlU?oc=5"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    }
+   ]
+  },
+  {
+   "id": "2e324e0132d8",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-09T04:52:38Z",
+   "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "f209c1d8863f",
+   "title": "Planes, banks, post offices, spies caught in hacks, cyber attacks, breaches and shutdowns",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSTl0Y3h2YU8xZ2lGQWppTHdQc0pZNm5wbVI5Ty1RMFM1UWN4TDFHUTJjeUtrS09FVjcxZXJKbmM0WmNYOGtOQ2ZFeEhvRE14bFFtSDdsc21vVUxNcGZUWGFXdkU2UHhUVmgwNG1oOUd1VXJRX1B2VkhmUE1BbDVTcS1IVzZvXzBpc20zV0hKS1ZMaW9nT2lpd2k5cC1CVXhIV2RLYW11Z0JvaFY2dGRGNDJkYmVhM1lERFM0SF9Qcng4cm5kMTNpQjVDck9qMW1nUWNadVl5ZjdTZw?oc=5",
+   "source": "RNZ",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-09T04:34:27Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "c7c1e537a888",
+   "title": "2027 outlook Archives",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KY3E1ajdSU0VidVlkZmJWNG1ZVDF2Z25Ja2oyVjIxSEQ1dmpMeU5jODEtbkdOVzR1VmRsb0pYNGMzWmlFRXVpcW9FaUNQZ2VSYXc?oc=5",
+   "source": "GoldSilver",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-09T04:07:39Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Microsoft 365"
+   ],
+   "why": [
+    "Microsoft 365"
+   ]
+  },
+  {
    "id": "34063eab3c22",
    "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
    "link": "https://isc.sans.edu/diary/rss/33590",
@@ -133,51 +431,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "170696b98b9e",
-   "title": "'Trust breached': Australia Post apologises for hack",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXVoUmVtTHh0enMyVWZCOEtTMTFHV3A5TGdxNWF3dG9WMnlmclRsY0RaNDBuaTFuVEMyT3F1X1pmdWpIQWxhSXdrNUlsZWZORVdHa1NJZTljYzNmT2dJNFRuSGZzbHdWTXNvZnl6TkpKY0l0WnhLeFBiSE9GLTVUMnFiYlZpcUt0YWtGeTNucmo?oc=5",
-   "source": "https://aapnews.aap.com.au/",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-09T01:48:16Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "SmartCompany",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2J1T1R2VXBsSTlFa0lKdU1LRnpLblNNdlJDaDRuUFVuOGNFM1RjUERCaXBESUdpTTktU1JrVXM5YnRza2NOWUxMSEg2OVFVME1pTDFBOVRPaW1OX01Sb2JlMWVIaG81VzZzeWtyUW5IX0NITVFQV3Bqa1REcFNQQlZRNW9VWEVHd1JyOVExalVoQmEwWjNsbUFjZ0ZjLXhKODJDQUJJOA?oc=5"
-    },
-    {
-     "source": "Toowoomba Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbl9EN0hEWktjY2k0UnFKQ052MEJTRkQtVVhZd0ZLLXloTWRKVHgzRVNYWkdjUVk3eXd1N1FOU2pLYklqbVdreFNrcWVjWU9rUG5ld29DeFNWTEF4cDNWMjFpM2taR1d5RThtZzQtRWN5N0dxbnpHd3Frd21JaEFtekU5TTlZdWp3LWozYkZqZ0pieWprMGRkczZJZUVBN01LTDU0LWVhNXA3OFZGcFhheExSS3F0RUpCNHJDS1p3MkM2X1lJdlZvQmFQaG5vR3g1WDNTaVI4Nmo4czNUY2ZhOFlNYjlRTVB0T3J2bTlEcXJHanBRdFBPWU9BcmdsQV9CbHhsZkI0a0pELUNG?oc=5"
-    },
-    {
-     "source": "CyberSecurityNews",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EMnVzWTlMV3YxeHIzaHprdUY4NnB0S0xHa3F4M0dCMjNuOGZNTTBNQ1RpTm9hWUlxd0I4RExYT2U3NFBrcVd4YnpoTlhGYnNITnZfTGhSa19mZEVqWkVGaWZR0gFnQVVfeXFMT0dFUEFRWm51bmEyUHIyY19BYWZqVUZuT1JhQzdPSWVRR3dXZl9wenNNeWtlekQwS2RkYkxkYzBVa1hiWVMzR0FiM2hEaWREZDlCX0pKa0JHNTB5blZ4dHpTdDB4U3k1OA?oc=5"
-    },
-    {
-     "source": "News24",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV2t0ZThwNEVoZ3pYR1JDNHI4MGpWdFJMd3FNdjJWUlZCdVlDcFRqaXY3U0JfbE5IdFotcW1xbnlaSk9BXzVGRmE1RXA5MkNfQjEybU9UYTgyWXBwOUd0Qk93SWxIeTV4YWI0V0ZEemFkQ2t4YWtENUNPX1c0UlZ4ZnpWc2FLSC0xdm43dzRVTzNMeGk1OE9Dck9IX1diLUNEbEpKdEtWLU9EWVZJM3YxVFlLeTFPSzRWZHBoVWlGZW9pZC1PTU5pYVMtNXdIQzFWcjU2RVZiWHBFRUFpNGNnb09RYWQxZ1RzWHpESzA0RGxUTHcyV1HSAfsBQVVfeXFMTzhWZXBLVUZBdXNWcV95aUZlc0dwQXlwbWpCcTZFYmRyTXpwOVJiNUpZM2o5TkwwYTVTWnBhVEl6MkxRenFPZ05CTldCQXU3ZlJJWWdNSGd1VzVQa0RGYjU5ZGRmUVZnSGxRRHNZT0RVMlRQSFM0RktCOExIVHdEYlktWTJhMlhoSXk3TEJScERyZkpYLTVfU2lqb0Nha1hLX0ZiUzZ1cC1lS1FHQkVlSmlpV2UtXzRqNFo1dEJtMHBRVnNIRjJsRFZaRDNMaTJjaFVHWjVMMUhTMXRRWS1mMXlTbnJZUDFIdklvVWRzT2QzQ0p0SmlDUUpiWjA?oc=5"
-    },
-    {
-     "source": "7NEWS",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTktsaG95WDI3elc0blRDbWdOY2FkcWZ6WlNyVG5yRFJtWUM0TDVvTEdPekhLRUhPZ0d4UkRrNFlBYnQtQUJGUjhfY1lfSi1GLTNiaW9CTFhiMHBIRDRQVUpFdTNwa1YxaVV5dHpvYjY4RUtKNzFMUGNxYUtYZjNUdzlFLUlDbi1YRlFiTEcyaEppVzZWeE5LOV9mVFZFQllJQS1wUVNoaEdnWlpkQ1RoRXdNVUNVNk9OWnFuelBEcllTR3JDTUHSAcsBQVVfeXFMT0pPZUhMY0ZPZXZHb2tWNUs5X1R4V3pzMlE1N2pHemNUdkk1RnhuVk9UVXB3SUhlYlNjTE1ZRGVPd1diSjJ1SVBCaTJBdFZNY0NrLWpDaHdfNGhxd2ZUS05uVERfUzhTdENFR2N2S2lBUDJmeEdxUGRQeGlWT1VVVGZrb05Od2dieWJnelVHbC1UWDJCVDNLMmFia0xvSE9BeXdQeTJqM1ctazdWanRTeko0VkowdEdzV0hIUlp6aE5MLW94SkV0Z00tWlU?oc=5"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
-    }
    ]
   },
   {
@@ -1384,24 +1637,6 @@
    "why": [
     "SaaS / cloud"
    ]
-  },
-  {
-   "id": "96c0b2e9bea5",
-   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-07T12:56:26Z",
-   "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0253
   },
   {
    "id": "7e60609c372d",
@@ -6896,270 +7131,6 @@
     "Vulnerability"
    ],
    "epss": 0.0482
-  },
-  {
-   "id": "9accdc5f01d7",
-   "title": "Samsung Securities Data Breach Widens to 12,168 Customers",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSDJHbzBoNDJVZWtHUHpfWU50bjNncmlPRUllbVNRRHBXWldzTXlkTjZNUHc0WGhMYlQ2S2tCRDNReWoxcDV0bXFQV1JUMDZfckdVWktRbk5ZZVhZV3ZMekllYUhjcEhFaDVVMS1hUERHd0NvbDJjSDFrT0xhV2NzektDdEx5ZXJtdDRIOEdpUTUyWUJGV2Q4dVR1SE5MZw?oc=5",
-   "source": "Seoul Economic Daily",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-27T07:48:07Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "c51ad7ce4d32",
-   "title": "Hex Package Manager Warns of Potential Data Breach",
-   "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-27T07:44:49Z",
-   "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .",
-   "score": 5,
-   "tags": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "why": [
-    "Data breach",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "62ce00fb3a46",
-   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-   "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-27T07:36:14Z",
-   "summary": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "bdba96d745bb",
-   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-27T06:04:20Z",
-   "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded,…",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "706168821faa",
-   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-27T05:48:20Z",
-   "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I…",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "bc0ba66fb5d5",
-   "title": "Korea Data Breach Reports Hit 1,019, 2.3 Times Last Year's Total",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlA1WXNLNGh2QVQ4dmF3WGtPM3RXVkl4N3JieDVoMEpCNkdvTkxDTUxlVFdHMGM5M0tubWU1b1ZIbFZma1ZaUGd4YzIzSEVJajlFQVBNZTE4aVRLRl8zek84aTRmcFVET0pxOEdHR2pCa2R1aGl3QlNWZWtlUlYxczA3b0JtcXpMTnBKcTlCU3VjdERIb2dvUXMydE9mSjZDejRUTmRn?oc=5",
-   "source": "Seoul Economic Daily",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-27T05:03:41Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "5f291e88b0a7",
-   "title": "Korea Scientists and Engineers Mutual-aid Association Hit by Hack, 210,000 Records Leaked",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3JPSENmd19IMnFNdEsxaUpLZ3FKMnM2OElHZElsNWZZdTVvT3dWaXBSak1IRkFTZjI5dkVURWRVSG80VDVQcEwyOXdRajh3ZHNrWk82eXNUSWszS1VHM01QVUptUDZxbFZBcVNMVHd4MGJwcWVoMDNJb2YxMTdMdGVSaUMxaWkyeVNSVDB6emVuckFjZEhkUC1n?oc=5",
-   "source": "Seoul Economic Daily",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-27T02:05:06Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "351b5c2f56fb",
-   "title": "CVE-2026-136716: Drupal Core — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-11-27T00:00:00Z",
-   "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete… CISA remediation due 2026-11-30.",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Data breach",
-    "Vulnerability"
-   ],
-   "why": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "epss": 0.5473
-  },
-  {
-   "id": "284a8dbee52e",
-   "title": "CVE-2026-120705: OSGeo GeoServer — OSGeo GeoServer XML Injection Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-11-27T00:00:00Z",
-   "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter… CISA remediation due 2026-11-30.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.4019
-  },
-  {
-   "id": "df885d426e95",
-   "title": "CVE-2026-129243: OSGeo GeoServer — OSGeo GeoServer Incorrect Authorization Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-11-27T00:00:00Z",
-   "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This… CISA remediation due 2026-11-30.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.3851
-  },
-  {
-   "id": "052535ca7277",
-   "title": "Flight Centre investigates data breach linked to third-party booking system",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRktWOHgzY2Zrekk3MmFCTjViRThZblVmcXhJSGkyQlZLNzl4TXNPWFczeWJoemlhWExZRG95TkJlczhEMjFvRFZCZ0RVLWlFSV9HNFZrM2FvR2s4cHJwMUZ3NW94dzk5MWJick5NUURNWmxCcDFTeTJHZWpTQXdMMHZ6WUZBYlpLS3owTkpxZFZvWGlyWUZpVDV5QXRIcFRlNWh5WnV2Tk9OMzZaWE1lRUcwcXBZem9scUxXRTZOajY?oc=5",
-   "source": "Australian Cyber Security Magazine",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-26T23:34:36Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "also": [
-    {
-     "source": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMWY2LWpDakpQb1ZPZWtJRmVsMnNrNkxqOVFiLVUyeERoM0IyNFE3bEctVFNGOWcwMEI3WkFCMm1DSDEyckN6MDJac0FlR3pEWGNKOVRVZW5ORmF6eGYyMGVJTWdteXRfVnBZd2dOaEVNZHZ4UXNhNmUyWGJ2aEcxcWQxNEdUZ0x5cTRLR0VwQWd3TUpf?oc=5"
-    },
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkotY1hIaThlZmJpREIzNnIzQkU1aHI1YTlrYlBkVnZ0bEc3ajRUamtteEZBdExXUXh4eGtTN1I1WWpkWkNseng5UDBBUWl4c2RER18xMmdOZEt2d3lrTzAzLXhoZUxZV1NoM25PUlkxQ0Rkck1jUFo3UmZjZGo4aUtRc3ZZdVVzQXZDWWdWdC1FS0plSWdQa0JTRy1Mb2NnazF5OWM5R1UxV3c?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "f93f83bbaaf5",
-   "title": "FIFA data breach: hackers accessed personal info",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmNCTEk5ZzFiVDRDelFjdkpfWE4tXzQwNWwtM3gwYWNOczFIek4zeUtPNTgtSDBCRXAzeC1LZkZvaS1tWWdyR2FsbTNDMFlQTWxOdjdWTU9tYVBOMnNxYUdtZ1ZnU1ZSUmRnTmhXU1pRalJ2cm9SVmtoQ0RpSUd6aUtha0ZNMVVLN2p0cUdxN3VhQQ?oc=5",
-   "source": "Briefs Finance",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-26T23:22:55Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "4344e53c7996",
-   "title": "Australian passports leaked in Flight Centre hack",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOW55VmcyeHdSdGhBZHJmZUJmcExtQl9wMEJwempoYjlRQWw0ODd0YXUtX1hDUmR4V0JFcVVLNWxJUWxGMlpfUUJubjNDZWpfczJMSW5SWDJuUGgwcHhFRXB4VGhLQUFCNDVNX2xFeklOVnlMZGxXU01QMHZiTFNWUnA4RGpkVVZWMmN5RXdmTE9hNDhLZXNSNkdtVHE0Ulhh0gGmAUFVX3lxTFBCVjk4MjE2eFZQMnZHUjJ3X3dISnlaZjZHbXpQa3hnRi0wbnNSM3RERzkwVVhKVEQ2LUUtLVo5WmVmMTJBazVERElXakpUZ3RIbHRuNWJOSGYtUHF6Umk3Y3lHVVd1VklBN0JmQllyQTBNOXFMVXFXWExxM0VGeTBGTWU3TDN3TlBDMzJ2M3ltMTVvekg1U0diYkFtR3BsOHBlUjJoWWc?oc=5",
-   "source": "Daily Mail",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-11-26T21:59:03Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "RNZ",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZDVKUnF4b2w5TXlKTkhRM3BnQ1UtTFhJbk1UZ1BxcHZDMVM1RFpmZENiSllZOE53Mi1ZdmJfMHdobF9rYzZLM1VUYVhyOEV6WGdEM2NfOHo2bUFxSDJIOU1xUDFkc1Z6T1dRVVo1VjZTUWJpaXFORU51RVVwX3htUTNJOWRZa09XcklGTGR6WnZNbEJlM2pCbldUUWk1YUdyc296RUgwV1ZZeEkwelVqQjVlYWZfWWpVQ29MMkJfbmI5ZG9NWThNQ2JaWQ?oc=5"
-    },
-    {
-     "source": "7NEWS",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPek1JVnZlMWViQi01elpNYVJqdTJYTVFKcjZRNVVWVGZyMzg3ZWxEOUFUSjZiVTlXUklxRUxmSlh1ZWg4NmgyMVRWZzhrZWVHNDk0QmpDNHVCMjRWQTFXd2VDb0Z0dHJZSHNpYTdsc3NNYTdpdC1BWG5aVTJTbW9MYVpnODdRYkJ4eFFMaFlfTmZacEx3RV9VSGlWbVNRelVPMVBRZWV3Y3J5RjJnU3FaS1VkUDljZHZyMHpQdmVzZGNBaUNoOXNHTVdKS2lzVVhpUE91OU9IUjUzWmw3alhIYtIB5gFBVV95cUxOdnNXLUdZYnBnVFpfTDdGSWk1bUc5RUx6cjN4WHM0dnFnY25OU1FXM2pnMkpkcTZXM2Y5LV9GNmlVSWRwR1FCNXZQM3hwazk2c0s3SHplN2dlMmRoTHc1X0FCY29DaFNEM2U1VkVCVHVEWnNNUlFObEx1UGtxaXVEallWSm9obHhZU19DeFhIdkUtdTRPaDBJajFrUmVXa1BGN0I4SDlMOVhLcUlrMFB3d3FHbThqZllZZ19yVWpWNEl5UU13M1RLSnMwR0txUndaM1JDQmo2MU1HRkJWZXM3ODB3RnhTQQ?oc=5"
-    },
-    {
-     "source": "The Courier | Ballarat, VIC",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0lLV0UtcWZVcTZVbHA5X2JpTkxQWUc5TkZKdjltY0drZEZvbVNQOTRydFEzcWFralFTYTB5OFk3NTJMczRhcTdOb1ZGenltSGJVbXhzYVlWdkRMbzN0SmZ2cjVjeGhQVXNMUGZ1MHYzeGxGQ0xaVk9JaDlUREhJRWRFNlZfWXFsWGtqWHhxNTY3TkR0MUliMHd3?oc=5"
-    },
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkotY1hIaThlZmJpREIzNnIzQkU1aHI1YTlrYlBkVnZ0bEc3ajRUamtteEZBdExXUXh4eGtTN1I1WWpkWkNseng5UDBBUWl4c2RER18xMmdOZEt2d3lrTzAzLXhoZUxZV1NoM25PUlkxQ0Rkck1jUFo3UmZjZGo4aUtRc3ZZdVVzQXZDWWdWdC1FS0plSWdQa0JTRy1Mb2NnazF5OWM5R1UxV3c?oc=5"
-    }
-   ]
   }
  ]
 }
