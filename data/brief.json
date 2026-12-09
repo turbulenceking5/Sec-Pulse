@@ -1,11 +1,68 @@
 {
- "date": "2026-12-08",
- "generated": "2026-12-08T06:11:19+00:00",
- "title": "Sec-Pulse brief - Tue 08 Dec",
+ "date": "2026-12-09",
+ "generated": "2026-12-09T03:52:28+00:00",
+ "title": "Sec-Pulse brief - Wed 09 Dec",
  "items": [
   {
+   "id": "170696b98b9e",
+   "title": "'Trust breached': Australia Post apologises for hack",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXVoUmVtTHh0enMyVWZCOEtTMTFHV3A5TGdxNWF3dG9WMnlmclRsY0RaNDBuaTFuVEMyT3F1X1pmdWpIQWxhSXdrNUlsZWZORVdHa1NJZTljYzNmT2dJNFRuSGZzbHdWTXNvZnl6TkpKY0l0WnhLeFBiSE9GLTVUMnFiYlZpcUt0YWtGeTNucmo?oc=5",
+   "source": "https://aapnews.aap.com.au/",
+   "region": "AU",
+   "published": "2026-12-09T01:48:16Z",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "a1a2256693ca",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "region": "Global",
+   "published": "2026-12-09T00:42:14Z",
+   "score": 11,
+   "tags": [
+    "Actively exploited",
+    "Microsoft 365",
+    "Vulnerability"
+   ],
+   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from…",
+   "epss": 0.0306
+  },
+  {
+   "id": "da6cff36c04e",
+   "title": "After months living in hotels a rental scam shattered their dreams",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3NHQ0lkeTRwd01HMzVrN3o5bkZNdkV2UkJlY05FdVNlT0pheGh1MTFzWjhnLXNDaWtqb2hJejZrRW5oZ05XYzZ4RDJ1a3F1MjZLTjBELThRa09RSEQ2WkUtc3RsRjRkd0lhSm1PZXc5WDZaMjBLUEw4Mnp3SmY5SUJUMFJuZi1fWlVxX2N3SlE1aGFGNTBMQg?oc=5",
+   "source": "Daily Mail",
+   "region": "Global",
+   "published": "2026-12-08T13:33:47Z",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "f708e3c54188",
+   "title": "Megaport’s Latitude.sh suffers security breach",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOenQ5ZUozYk1lU3FXbmY4dVZPVUhFTlFjZWowRTdIR0hzOWVDNTlxYkFDaDdHQU16WXYzeV8wejZEUG1GcEJDdTdSSFRMREk0c3ZUcS1HZTc2cTFCUk1Eckg5U2FTVGczMUNQTFRXR1NZelhTeG5FS3VLbHdpd2pTN0pBZjdlcjktaVF4S3N5MjFKQmFYV2pZ?oc=5",
+   "source": "ARNnet",
+   "region": "AU",
+   "published": "2026-12-08T23:32:36Z",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "Australia"
+   ],
+   "summary": ""
+  },
+  {
    "id": "8d8cc8f87cd5",
-   "title": "Woolworths Halts Online Shopping and Rewards Apps After Second Cyber Breach in Days, Shares Slide",
+   "title": "Woolworths Shuts Online Shopping and Rewards Apps After Fresh Cyber Breach, Shares Hit One-Month Low",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nUk9waWh4cmRXeU0zNmVQMGxTSkd4Smc1bmw0OVRaZEN4cF9URnQzUkdXVEdJeTIxck5LbnBwSV85Q0JHemNMQnVYbnd6bU0tcE4xUDJ3SkgyNVJDQ1FPMEg0VXoyVVhCYmtkeTZpMS1PUkNELVE?oc=5",
    "source": "BigGo Finance",
    "region": "AU",
@@ -16,70 +73,15 @@
     "Australia"
    ],
    "summary": ""
-  },
-  {
-   "id": "a09ef2e17808",
-   "title": "Woolworths website goes dark after another suspected cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcUtIbWMwN2VrRDJCbzVRLWxVWUFYNlE0TXF6MXBQdGJnQkg4cEhwTzQ2MXJ5LUJNcFdWdDU5ajQ1bno2WU8wLVN3LUFiek5haHZQQXRRaWNZNlh2eFQxVjdWRm8wUDZMU0ZmbW5fREZqQlBHNFJobUZDUHRhQVFVM3RZMWpCUDFTSkc4RFh4VlIyaHd1c2Z4OE85TmcxMWdPc0dqWQ?oc=5",
-   "source": "SmartCompany",
-   "region": "AU",
-   "published": "2026-12-08T05:00:39Z",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "Australia"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "12d8152d3837",
-   "title": "Monroe Police Issue Warning About Fake Rental Listings on TikTok",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ac0Y5bUR5dmVDZW1ZWk1XTW1tc0dONEsxcWlzOVl3aHNyaHhTb19YajFvUmNXVDlIYVBneW44X01OZTNVclM4RVpRMmliSUZUbTB2aXlTWjNtODBGRWZmSGlzNjYtWXE3VmtlcFBDNHctSlBvMVE?oc=5",
-   "source": "hudsonvalleycountry.com",
-   "region": "Global",
-   "published": "2026-12-07T14:23:55Z",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "21cec637880a",
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "source": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-07T06:16:21Z",
-   "score": 10,
-   "tags": [
-    "Actively exploited",
-    "Microsoft 365",
-    "Vulnerability"
-   ],
-   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other…"
-  },
-  {
-   "id": "b3124d0de5dc",
-   "title": "KBS Drama Special follows detective hunting serial killer and rental scam victims",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVncyXzRiWk9jS2VJdnBFd2duS2w0QjdRVDg3bktMQ1liajdVVUQwTmUyMkpNYXlWNkxKcUQ4MFhCZExvR1ZLZWRXbGNFOXRsUW9DeXdTVG5xTXRRdlo4c0NiTUNXbFJnYzNCTmUxUndTeUtyRFF3VldyaHBqREVqa3Blb0ZtVE1FRDV4T0tJdnJ2WDc0N3RvWFg5cm7SAZwBQVVfeXFMTVZ3Ml80YlpPY0tlSXZwRXdnbktsNEI3UVQ4N25LTENZYmo3VVVEME5lMjJKTWF5VjZMSnFEODBYQmRMb0dWS2VkV2xjRTl0bFFvQ3l3U1RucU10UXZaOHNDYk1DV2xSZ2MzQk5lMVJ3U3lLckRRd1ZXcmhwakRFamtwZW9GbVRNRUQ1eE9LSXZydlg3NDd0b1hYOXJu?oc=5",
-   "source": "Chosunbiz",
-   "region": "Global",
-   "published": "2026-12-07T00:50:00Z",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "summary": ""
   }
  ],
  "stats": {
-  "recent": 44,
-  "au": 2,
+  "recent": 59,
+  "au": 4,
   "kev": 0
  },
  "lesson": {
-  "id": "4.2",
-  "title": "Incident reporting and communication"
+  "id": "4.3",
+  "title": "Security metrics and KPIs"
  }
 }
