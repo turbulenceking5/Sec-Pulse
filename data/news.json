@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:35:04Z",
+ "generated": "2026-12-09T03:51:45Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,25 +22,25 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 5,
+   "count": 7,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -52,7 +52,7 @@
   {
    "name": "CISA KEV",
    "ok": true,
-   "count": 23,
+   "count": 20,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "Krebs on Security",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -100,11 +100,155 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 35,
+   "count": 32,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "34063eab3c22",
+   "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+   "link": "https://isc.sans.edu/diary/rss/33590",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-09T02:00:02Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "bc27b9dab899",
+   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-09T02:00:00Z",
+   "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "170696b98b9e",
+   "title": "'Trust breached': Australia Post apologises for hack",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXVoUmVtTHh0enMyVWZCOEtTMTFHV3A5TGdxNWF3dG9WMnlmclRsY0RaNDBuaTFuVEMyT3F1X1pmdWpIQWxhSXdrNUlsZWZORVdHa1NJZTljYzNmT2dJNFRuSGZzbHdWTXNvZnl6TkpKY0l0WnhLeFBiSE9GLTVUMnFiYlZpcUt0YWtGeTNucmo?oc=5",
+   "source": "https://aapnews.aap.com.au/",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-09T01:48:16Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SmartCompany",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2J1T1R2VXBsSTlFa0lKdU1LRnpLblNNdlJDaDRuUFVuOGNFM1RjUERCaXBESUdpTTktU1JrVXM5YnRza2NOWUxMSEg2OVFVME1pTDFBOVRPaW1OX01Sb2JlMWVIaG81VzZzeWtyUW5IX0NITVFQV3Bqa1REcFNQQlZRNW9VWEVHd1JyOVExalVoQmEwWjNsbUFjZ0ZjLXhKODJDQUJJOA?oc=5"
+    },
+    {
+     "source": "Toowoomba Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbl9EN0hEWktjY2k0UnFKQ052MEJTRkQtVVhZd0ZLLXloTWRKVHgzRVNYWkdjUVk3eXd1N1FOU2pLYklqbVdreFNrcWVjWU9rUG5ld29DeFNWTEF4cDNWMjFpM2taR1d5RThtZzQtRWN5N0dxbnpHd3Frd21JaEFtekU5TTlZdWp3LWozYkZqZ0pieWprMGRkczZJZUVBN01LTDU0LWVhNXA3OFZGcFhheExSS3F0RUpCNHJDS1p3MkM2X1lJdlZvQmFQaG5vR3g1WDNTaVI4Nmo4czNUY2ZhOFlNYjlRTVB0T3J2bTlEcXJHanBRdFBPWU9BcmdsQV9CbHhsZkI0a0pELUNG?oc=5"
+    },
+    {
+     "source": "CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EMnVzWTlMV3YxeHIzaHprdUY4NnB0S0xHa3F4M0dCMjNuOGZNTTBNQ1RpTm9hWUlxd0I4RExYT2U3NFBrcVd4YnpoTlhGYnNITnZfTGhSa19mZEVqWkVGaWZR0gFnQVVfeXFMT0dFUEFRWm51bmEyUHIyY19BYWZqVUZuT1JhQzdPSWVRR3dXZl9wenNNeWtlekQwS2RkYkxkYzBVa1hiWVMzR0FiM2hEaWREZDlCX0pKa0JHNTB5blZ4dHpTdDB4U3k1OA?oc=5"
+    },
+    {
+     "source": "News24",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV2t0ZThwNEVoZ3pYR1JDNHI4MGpWdFJMd3FNdjJWUlZCdVlDcFRqaXY3U0JfbE5IdFotcW1xbnlaSk9BXzVGRmE1RXA5MkNfQjEybU9UYTgyWXBwOUd0Qk93SWxIeTV4YWI0V0ZEemFkQ2t4YWtENUNPX1c0UlZ4ZnpWc2FLSC0xdm43dzRVTzNMeGk1OE9Dck9IX1diLUNEbEpKdEtWLU9EWVZJM3YxVFlLeTFPSzRWZHBoVWlGZW9pZC1PTU5pYVMtNXdIQzFWcjU2RVZiWHBFRUFpNGNnb09RYWQxZ1RzWHpESzA0RGxUTHcyV1HSAfsBQVVfeXFMTzhWZXBLVUZBdXNWcV95aUZlc0dwQXlwbWpCcTZFYmRyTXpwOVJiNUpZM2o5TkwwYTVTWnBhVEl6MkxRenFPZ05CTldCQXU3ZlJJWWdNSGd1VzVQa0RGYjU5ZGRmUVZnSGxRRHNZT0RVMlRQSFM0RktCOExIVHdEYlktWTJhMlhoSXk3TEJScERyZkpYLTVfU2lqb0Nha1hLX0ZiUzZ1cC1lS1FHQkVlSmlpV2UtXzRqNFo1dEJtMHBRVnNIRjJsRFZaRDNMaTJjaFVHWjVMMUhTMXRRWS1mMXlTbnJZUDFIdklvVWRzT2QzQ0p0SmlDUUpiWjA?oc=5"
+    },
+    {
+     "source": "7NEWS",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTktsaG95WDI3elc0blRDbWdOY2FkcWZ6WlNyVG5yRFJtWUM0TDVvTEdPekhLRUhPZ0d4UkRrNFlBYnQtQUJGUjhfY1lfSi1GLTNiaW9CTFhiMHBIRDRQVUpFdTNwa1YxaVV5dHpvYjY4RUtKNzFMUGNxYUtYZjNUdzlFLUlDbi1YRlFiTEcyaEppVzZWeE5LOV9mVFZFQllJQS1wUVNoaEdnWlpkQ1RoRXdNVUNVNk9OWnFuelBEcllTR3JDTUHSAcsBQVVfeXFMT0pPZUhMY0ZPZXZHb2tWNUs5X1R4V3pzMlE1N2pHemNUdkk1RnhuVk9UVXB3SUhlYlNjTE1ZRGVPd1diSjJ1SVBCaTJBdFZNY0NrLWpDaHdfNGhxd2ZUS05uVERfUzhTdENFR2N2S2lBUDJmeEdxUGRQeGlWT1VVVGZrb05Od2dieWJnelVHbC1UWDJCVDNLMmFia0xvSE9BeXdQeTJqM1ctazdWanRTeko0VkowdEdzV0hIUlp6aE5MLW94SkV0Z00tWlU?oc=5"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    }
+   ]
+  },
+  {
+   "id": "7b8b423eff88",
+   "title": "NHN Payco suffers data breach affecting 6.06 million users; NHN shares slide over 10%",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KeGpaU2FZSGpnV1V4LWlPSHdIRndscmpfZGNubFZWaVA5dl9WZkt4VWd5WU9HUF8ySDdubllkUHVsV2QwNUhaZ3lVZjhubTBjQ3puRE1WMGczUHVNTnBobEhB?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-09T01:35:03Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a1a2256693ca",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "feed": "Krebs on Security",
+   "region": "Global",
+   "published": "2026-12-09T00:42:14Z",
+   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from…",
+   "score": 11,
+   "tags": [
+    "Actively exploited",
+    "Microsoft 365",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Microsoft 365",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+    },
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    }
+   ],
+   "epss": 0.0306
+  },
   {
    "id": "f708e3c54188",
    "title": "Megaport’s Latitude.sh suffers security breach",
@@ -135,6 +279,23 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "3599275d6d13",
+   "title": "Staples Canada Reports Second Data Breach Within a Month",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNkJob2Rqd2EwcWpBVWtfc1UyZ3dlckt1VjRhQ0dSRHZ4ZlBwVXNpYmNVSVdZSUxkVU15TjY2cVBST1VWcE5BaXY5cnphaXRGaUVWWWcxS2xkdk5tSGRQT3RyeVZUNWNyVVFsamNObENJa2pzVWhEQ2RzY3ZkRkQyYm02Q2dSTUlDOXJuUUp0UndZNXpvZktHWDFsajdqLVp6?oc=5",
+   "source": "Dosya Haber",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-08T22:21:02Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "7b2ff2109bf2",
@@ -184,6 +345,23 @@
    "why": []
   },
   {
+   "id": "930fb7efccfe",
+   "title": "Kia is busted breaching privacy law after watchdog’s investigation",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjE4dEdCNjR1Q2Z3NlgyclNuY1h1QnNLZGJDSkVDZ0hfTkI5ai1NMnNMTkFJbEtaS25UWnFPVHNqVHRkVC1VdHY4TGhSSmUxbzVwTC1GVXBZY2o2WGZ5VFJRRjN4QmJKZjJ0WkdVdmsxX2tTVUthM0JCX2lkNUoyXzVmaw?oc=5",
+   "source": "WhichCar",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-08T21:54:58Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "93a1996b18ee",
    "title": "NHN Cloud breach leads to leak of 6.06 million Payco customer records; hacking that began in Gwangju spreads to Pangyo, compromising Payco personal data",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Wak1ncjlFbU41UG5mQ3dxQTJJeENUdTZ6WS1aTUtmZ2NPQVVZQmt6SmJFMnRTaVhON2dkU29PbUVRcUc4bFlwVE9TbnJGODFPMWJ1Q0FNRC1OdHFXTURFRW1n?oc=5",
@@ -218,43 +396,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "8a802a24863a",
-   "title": "Australia Post cyber breach hits millions",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbl9EN0hEWktjY2k0UnFKQ052MEJTRkQtVVhZd0ZLLXloTWRKVHgzRVNYWkdjUVk3eXd1N1FOU2pLYklqbVdreFNrcWVjWU9rUG5ld29DeFNWTEF4cDNWMjFpM2taR1d5RThtZzQtRWN5N0dxbnpHd3Frd21JaEFtekU5TTlZdWp3LWozYkZqZ0pieWprMGRkczZJZUVBN01LTDU0LWVhNXA3OFZGcFhheExSS3F0RUpCNHJDS1p3MkM2X1lJdlZvQmFQaG5vR3g1WDNTaVI4Nmo4czNUY2ZhOFlNYjlRTVB0T3J2bTlEcXJHanBRdFBPWU9BcmdsQV9CbHhsZkI0a0pELUNG?oc=5",
-   "source": "Toowoomba Chronicle",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-08T21:20:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "CyberSecurityNews",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EMnVzWTlMV3YxeHIzaHprdUY4NnB0S0xHa3F4M0dCMjNuOGZNTTBNQ1RpTm9hWUlxd0I4RExYT2U3NFBrcVd4YnpoTlhGYnNITnZfTGhSa19mZEVqWkVGaWZR0gFnQVVfeXFMT0dFUEFRWm51bmEyUHIyY19BYWZqVUZuT1JhQzdPSWVRR3dXZl9wenNNeWtlekQwS2RkYkxkYzBVa1hiWVMzR0FiM2hEaWREZDlCX0pKa0JHNTB5blZ4dHpTdDB4U3k1OA?oc=5"
-    },
-    {
-     "source": "News24",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV2t0ZThwNEVoZ3pYR1JDNHI4MGpWdFJMd3FNdjJWUlZCdVlDcFRqaXY3U0JfbE5IdFotcW1xbnlaSk9BXzVGRmE1RXA5MkNfQjEybU9UYTgyWXBwOUd0Qk93SWxIeTV4YWI0V0ZEemFkQ2t4YWtENUNPX1c0UlZ4ZnpWc2FLSC0xdm43dzRVTzNMeGk1OE9Dck9IX1diLUNEbEpKdEtWLU9EWVZJM3YxVFlLeTFPSzRWZHBoVWlGZW9pZC1PTU5pYVMtNXdIQzFWcjU2RVZiWHBFRUFpNGNnb09RYWQxZ1RzWHpESzA0RGxUTHcyV1HSAfsBQVVfeXFMTzhWZXBLVUZBdXNWcV95aUZlc0dwQXlwbWpCcTZFYmRyTXpwOVJiNUpZM2o5TkwwYTVTWnBhVEl6MkxRenFPZ05CTldCQXU3ZlJJWWdNSGd1VzVQa0RGYjU5ZGRmUVZnSGxRRHNZT0RVMlRQSFM0RktCOExIVHdEYlktWTJhMlhoSXk3TEJScERyZkpYLTVfU2lqb0Nha1hLX0ZiUzZ1cC1lS1FHQkVlSmlpV2UtXzRqNFo1dEJtMHBRVnNIRjJsRFZaRDNMaTJjaFVHWjVMMUhTMXRRWS1mMXlTbnJZUDFIdklvVWRzT2QzQ0p0SmlDUUpiWjA?oc=5"
-    },
-    {
-     "source": "7NEWS",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTktsaG95WDI3elc0blRDbWdOY2FkcWZ6WlNyVG5yRFJtWUM0TDVvTEdPekhLRUhPZ0d4UkRrNFlBYnQtQUJGUjhfY1lfSi1GLTNiaW9CTFhiMHBIRDRQVUpFdTNwa1YxaVV5dHpvYjY4RUtKNzFMUGNxYUtYZjNUdzlFLUlDbi1YRlFiTEcyaEppVzZWeE5LOV9mVFZFQllJQS1wUVNoaEdnWlpkQ1RoRXdNVUNVNk9OWnFuelBEcllTR3JDTUHSAcsBQVVfeXFMT0pPZUhMY0ZPZXZHb2tWNUs5X1R4V3pzMlE1N2pHemNUdkk1RnhuVk9UVXB3SUhlYlNjTE1ZRGVPd1diSjJ1SVBCaTJBdFZNY0NrLWpDaHdfNGhxd2ZUS05uVERfUzhTdENFR2N2S2lBUDJmeEdxUGRQeGlWT1VVVGZrb05Od2dieWJnelVHbC1UWDJCVDNLMmFia0xvSE9BeXdQeTJqM1ctazdWanRTeko0VkowdEdzV0hIUlp6aE5MLW94SkV0Z00tWlU?oc=5"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
-    }
-   ]
   },
   {
    "id": "fd2e93ce955a",
@@ -378,52 +519,6 @@
      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
     }
    ]
-  },
-  {
-   "id": "e6916d1668e2",
-   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-   "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-08T18:58:50Z",
-   "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
-    }
-   ],
-   "epss": 0.0306
   },
   {
    "id": "7487c4e4811f",
@@ -3007,7 +3102,7 @@
    "id": "a459ad83b24a",
    "title": "Guidelines for cyber security incidents | cyber.gov.au",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaG9EaDJSdEd1QUJDMXlBLUsxY0RuUDJjUHpyV0JwQUxmRXZqWkxLY2I2QzVkT2pBdmNfT0JEb2k5Wjh0d1JKOFRTSVk2enpGN003QjJTdmF5dU81eXNCVjZ1Z0NnZWVNcEhRM3NSUU96NjVRSHpVbDNwcFlyaWdfbGJB?oc=5",
-   "source": "Cyber.gov.au",
+   "source": "cyber.gov",
    "feed": "ACSC (via Google News)",
    "region": "AU",
    "published": "2026-12-04T03:48:43Z",
@@ -7064,83 +7159,6 @@
      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkotY1hIaThlZmJpREIzNnIzQkU1aHI1YTlrYlBkVnZ0bEc3ajRUamtteEZBdExXUXh4eGtTN1I1WWpkWkNseng5UDBBUWl4c2RER18xMmdOZEt2d3lrTzAzLXhoZUxZV1NoM25PUlkxQ0Rkck1jUFo3UmZjZGo4aUtRc3ZZdVVzQXZDWWdWdC1FS0plSWdQa0JTRy1Mb2NnazF5OWM5R1UxV3c?oc=5"
     }
-   ]
-  },
-  {
-   "id": "cb98e5aed91f",
-   "title": "Break or breach? Small organisations need to understand their digital exposure first",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbTVEeG1zdXpBWllraC1KTVhBNTY1bUs3bjhqVnhSZzY3Z3lxQ1RIVFRwbW5kOHFQNndvMlhXejNsS2lZZVB4LUVqTENKU3J3NGdYREMxZHpOWEpUU0VuMDljRjY2eV96UTVqVmRYc1BGT2lkbTQtc0FLaV9PTHh0VVl1Z0swZVFqYlhOQUFRZy1MSkt3QUJ5aU5DUm5YVktYNDkteUFLaWxWSUMzX0xfV042eG9DRXpoTVE?oc=5",
-   "source": "SecurityBrief Australia",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-26T21:45:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "98798961113d",
-   "title": "Standard Chartered's Crypto Unit Suffers Data Breach Just Weeks After Bank Agreed To Take Full Ownership",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXlFSlp5cVlDWWhUcnVqdmZrbzAxbnpMdnptVUZFa3FKQVBXdnlGNFI4QjFGQldoejhGNWJIVkx3Zm5tdEVobDNuM3hQZjAxdjVLVFJ1UndjV29NdGcwcXluSzg1TjdSSDA1UjhDWVpoUlNZaTREZXY0MUZqbTZGcXlKdkdiQzRwU1ZDNDRORWhQd2N6cXVKTnNiNmplV3B5eUhwaXgwSQ?oc=5",
-   "source": "Yahoo Finance",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-26T21:30:39Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "e0bf93ab8a32",
-   "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-26T21:06:22Z",
-   "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "2cde4a64c5de",
-   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-   "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-26T19:39:57Z",
-   "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "95036b9af284",
-   "title": "1Password breach exposed account data, not vaults",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYk84dmxMYXFrWGdhSmRST25DdFQ3ZHdBME9kUFpRVUV4TkIyaFc3YjB2MldLYUZsUVF2MG5nYm5DZ3MxU2ZGQjliT0RyY2Nvb3F3QTM3Zl93VC03aGNRR3lWdXlUdy1aOUhOLUxQT01lM2pHQmpfT3pIWEVrVUpaVDBnc3JaekhwUFpRbERQVF9hZw?oc=5",
-   "source": "Briefs Finance",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-26T18:15:00Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   }
  ]
