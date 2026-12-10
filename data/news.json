@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:07:13Z",
+ "generated": "2026-12-10T07:46:57Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,31 +16,31 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 3,
+   "count": 5,
    "error": null
   },
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 2,
+   "count": 4,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -100,11 +100,177 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 26,
+   "count": 24,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "2ffe0def2e96",
+   "title": "Bunnings data breach exposes 70,000 customer and supplier details",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkVwYmE0WmFyclVqNGZzd083NllmUEhTZHJnaXVoR1l0ZmJjaFl1bkJwaG44bm9NOHZvX3pXY3lPQ0NySWV4Uy1ibndzQ2RyWTVDeXhVOXVLMVpteUw4UzIyMjMxWTBkZXlUUGxKMDcwNXpMeWhpLW04bnBJN1ZKTDFRc1hKT05C?oc=5",
+   "source": "Ticker News",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-10T07:43:55Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e25416299ef7",
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-10T07:35:31Z",
+   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "daeaf8757188",
+   "title": "Assume your data has been breached",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCVktpU19fb1pmOGdUUzQtcUlsYVBnY2I5ZXRjX1NncjNNNlB0ZnZaYnZQMnA2NzBhMjRsOFpGNGdFLWVrdzI5Rnl1d1BJUzBTNWN2WjRVNndrb1BEdjVJTnc1V2tJNG1qV1hzdFhoTHlhRkl4?oc=5",
+   "source": "B2B News",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-10T06:29:26Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "226662514f44",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-10T06:20:08Z",
+   "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS…",
+   "score": 8,
+   "tags": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+    }
+   ]
+  },
+  {
+   "id": "885155971565",
+   "title": "Australian businesses targeted with fake IT support calls",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONmRnNnl2Wk14MEhoQk1IT19maGVENm83NEdaY2xxWk5nb3FzamhuX2czVXFNa0w1dHNKc05ZWDRsUlByWGIzY1NIXzA5QjZFSnMzY1BXQmNncDczcmZ6SFhhckhSeTdUSGNvUUdDYjd1OGJ5SjFVVFZnS2xzcnJYbEEtMFdaSzBSWkRRYWdJeXZTQQ?oc=5",
+   "source": "cyber.gov",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-10T06:19:29Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "3fe968de8788",
+   "title": "Critical vulnerability in Microsoft .NET Framework",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmpLRVIxUHl0WnpDTjZXazdEWGFNeXI1ZnVzbTJKZmpjU0xIcWFzNG5mYjluWGZDVlFYMmlpdk1kUzNoYXpicktmQk1pekpOc3lNZ215WkJPaFJLVUc0SDc4THh2QTR2dkhUMGszVnRqMkIyaDd6akFCbmNPMnJ5UXA2WTN1OFU?oc=5",
+   "source": "cyber.gov",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-10T05:46:28Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Vulnerability",
+    "Australia"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "054fe71189ea",
+   "title": "ASD's ACSC Warns of Fake IT Support Scams on Microsoft Teams Granting Remote Access",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHZYeHJiVk5KZkxzQUpBWkcxWkJFSURYZ0lrSnlIZGNtLUQzLTNqYmJYRExlaUFua3F4bkc4N0Z0LWRWY3lPZDlOclFoLUY5akhWTmJfOEFob2tWVTl0eDRKclVYeVF2M18tdDRqWkw4cDhPY3VVR25Gd244ZTdiU3VOd21LdC1ibVVkQg?oc=5",
+   "source": "Wisevoter",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-10T05:17:00Z",
+   "summary": "",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Microsoft 365"
+   ],
+   "why": [
+    "Australia",
+    "Microsoft 365"
+   ]
+  },
+  {
+   "id": "3fe33f3d370d",
+   "title": "Dream home, fake deal: The TikTok rental scam that spanned multiple states",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUjZYYVRWZjFnTlpaWEZwTm1tM21zbmhrSGVobGJFVTBsS0xXaDFLTmcxNThVLXVUYU16Y0Z5aWgwLXBKQUFSNkVZc1k1cDM2cUFVc21MR3JrQXI4VGxLUUxsNzBvZG9LNklQaXVNM1d6TFNQNXpoUUpSVFllMDlmeGI3aGRaRS1pVzlmMFBOYVdqek9IeGd4bWpjdmIxNlY4dlF1V0laQjdzRE9xY1ZrTnlUUV9CaWFiMHdR0gHDAUFVX3lxTE4tUDZad1k1Rzg5WExMc1lvbDBYMVJzRXlGUXhGdUFSUTRMcUVwNmxrSV9aRVZ6Vmt3NGZ3U0t0T3J3N3lOdDJwNmRJSFdGNzlIc0lMSVNIVUp3R3NhdGt3QTVkR1k1RkZrLW9NZGhmLWZWZUZJNW1zdXlaMTNsX1VxQ01wbDg2TzVtWkVSdTNmTXdXaDA2TU5UVU9nbXBFbWJIMkZvRmk0VDFSUzJTeUxUUjU1WDBtOVlnNHVMZjRBbjdMaw?oc=5",
+   "source": "NBC 5 Chicago",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-10T03:05:54Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "2c3741eacb77",
+   "title": "Aussies turn on big businesses following mass cyber breaches",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRTNiZkxQR2hScTRDYzFrUk1BckM1X0x5V1lPUlhhVGhOUk1LRV9MRGQ5SUNmdGoyTGs4cFhXTExnOXNsdjRoOFBiTk9NTUNqamZRNFBGc3FRM2JZbTI0bnBLTGVlcGJxS3FzcTRQRnczMzNIU2lYTnU0a0UxV2ptaW8zWGV0Ul9MdURtTFNGMjlOcXpvMTJrc1VTS0FxOTktVHNMS2pud0JZUFFyTmxzZFlxOXI1UUNCd1dmQ253NzBoZXRuOURITGNFc2FfdXN3MHVMdS1paFIxbkJZQkpldnp3?oc=5",
+   "source": "The Nightly",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-10T02:13:26Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "40df8952f877",
    "title": "Caught up in a data breach? Here’s what to do now",
@@ -197,7 +363,7 @@
    "source": "Claim Depot",
    "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-12-09T21:41:30Z",
+   "published": "2026-12-09T22:00:59Z",
    "summary": "",
    "score": 7,
    "tags": [
@@ -541,8 +707,7 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
     }
-   ],
-   "epss": 0.0742
+   ]
   },
   {
    "id": "80f8fe46f525",
@@ -596,6 +761,7 @@
     "Edge devices",
     "Vulnerability"
    ],
+   "epss": 0.0918,
    "also": [
     {
      "source": "The Hacker News",
@@ -617,8 +783,7 @@
      "source": "Dark Reading",
      "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
     }
-   ],
-   "epss": 0.0918
+   ]
   },
   {
    "id": "904d25cbadad",
@@ -757,6 +922,23 @@
    ]
   },
   {
+   "id": "d8c0b8198467",
+   "title": "Time Machine: How conveyancers can use AI to their advantage",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2lkdThwNlA5NzBnQWNRSGlNdlRUMkh5ZlFKeF9SUmVHRWpZVFNzdFNRQnF4MWVhQWc0UGh6cjg1c3g4clp4S0hIcWhGbFNPUXBFdEJNRGpyVkJuZmtHNi1JT0FWbFM3WnF3b0gza01LS1VPQzI2OU1kRWRYTl92ajhvbGM0NHE0TV9RcWVsSkVmQzlTUDVkZW9qWFNPLUpJcllTMjNPUjViTW5IRnc?oc=5",
+   "source": "Australian Conveyancer",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-09T04:20:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
    "id": "c7c1e537a888",
    "title": "2027 outlook Archives",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KY3E1ajdSU0VidVlkZmJWNG1ZVDF2Z25Ja2oyVjIxSEQ1dmpMeU5jODEtbkdOVzR1VmRsb0pYNGMzWmlFRXVpcW9FaUNQZ2VSYXc?oc=5",
@@ -818,6 +1000,23 @@
    ],
    "why": [
     "Data breach"
+   ]
+  },
+  {
+   "id": "79f98504cd90",
+   "title": "Riding the roller coaster: Trials, tribulations and conveyancing",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjk1QTdaWkFhTnhWVS1LMVRtYjQ2WkViTU9NNVRpWHVWblAwSWdSX1VPZzdldWtMQ09jb0cwdFlSbGNJZW5UVW5TRTh4bFJ1dmxLV2tnOTRIcUI2M1pJQWN2S1o4MGZJZ0pYdG9JNW8zUXZTaTJtazBTWnZaU0dBaGgwcE9icVpYSVBXakp4amZybFVsUzBiTDh4QUtrckpIR2RhRkt2cVRlRTYtRlhPT25R?oc=5",
+   "source": "Australian Conveyancer",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-09T01:00:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
    ]
   },
   {
@@ -4422,7 +4621,7 @@
    "id": "6d8c5a970951",
    "title": "Acting now on post-quantum cryptography | cyber.gov.au",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45cXdZZE8tczhqNTlKYTVzdzZ0SXUycTFmS1d1ZjFSUm8xZGtQT2RfZnlIZjJaZUZyTzJZcDdaWmhZbXUtaG9nek44blk1VlYtd0o1UjYydHlmcDZ5MmptanBFTVlROFJPNE9MZUJnY1NvNVNxaVVMMw?oc=5",
-   "source": "Cyber.gov.au",
+   "source": "cyber.gov",
    "feed": "ACSC (via Google News)",
    "region": "AU",
    "published": "2026-12-03T12:00:00Z",
@@ -4439,7 +4638,7 @@
    "id": "d01b5d9dce5d",
    "title": "Recent experiences of AI-enabled offensive security tools",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVVnVkZjTE5maHpBblJwNHR4LUhxS1dMd09uRHJVOU82UWZ1bjlWSzFya0R4S0dyNFlsczNxVjNYcWdiR0o1MDVCMUNTdWhJblJJNFNkeGJEU1NGWmx2NU5leTVhQkh5QmZfMUhVMmJCMW9TeHRTZjFtdUxBQjJGenhKMUxuRTdUUVlFUGgtdVptY2phdUE?oc=5",
-   "source": "Cyber.gov.au",
+   "source": "cyber.gov",
    "feed": "ACSC (via Google News)",
    "region": "AU",
    "published": "2026-12-03T12:00:00Z",
@@ -6992,183 +7191,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "dbfb9208ab26",
-   "title": "Wake-Up Call: Unreported Ransomware Is Surging",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3VjMWk5SzRLUW1uQXhGYm9yLWI0VDk1VmM1WDUxR1NYbG1peklobUdmNnNKelBLZUp3ZlNmS0gzRjhaTDhGb1hvYUpzVDFfRlZfNklBNnU3UGpJaEk4RUdTYTItNDFNd0hLb21VaC1xZUdzck1Hdy1mUk1UWDhWNDF4UW1pRjZvaTU2OW1ZalJYeEM1YmVsWTQtRGcwLW9ITEVj?oc=5",
-   "source": "GovTech",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-29T10:02:06Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "c7cbc2a21f73",
-   "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
-   "link": "https://isc.sans.edu/diary/rss/33544",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-29T09:24:12Z",
-   "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here .",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "420db5dbddf4",
-   "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
-   "link": "https://isc.sans.edu/diary/rss/33542",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-29T09:23:32Z",
-   "summary": "YARA-X&#x26;#39&#x26;#x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "f7561e1d6c4e",
-   "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
-   "link": "https://isc.sans.edu/diary/rss/33540",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-29T09:21:14Z",
-   "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "95e9dc177a0c",
-   "title": "Cyber Attack on UK Pension Systems: Services disrupted, repeated breach exposes ageing digital infrastructure in Europe",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMkVYZnBRTTdYNEpQOFZscV9lZ1EyRlZFenRvMHAxNzZzZlJEdE10T0FGWmFKdXhDbUJrZVFzTjEwcElOM2o0ZENBYm1RRU55bGdqb2tHSmV6ckgxeWNTbk53R01Wa2VUSTZnZjBXNkFMUFprdzlpQWVHRE5XSTZqcVhXUF82Ukp2bFpUdlRzNTVMb0JPbzFYc2VQSVhDZVBScFNwaklUT3NEd0Foc0VGSW1NNkJXSmU2Rms5VThXRlcwU2tkZ0plVzlwdThPX3F2R3I2S2lreHF2TjBVUldsYmVXLWxaRHhCRUhPMVVkTXhNWExMbmxHYWxVZHEwLTZrNWfSAYcCQVVfeXFMTTBxRGhlMkFnaE9YOGNYNDREekhqakJOUll2aVZpekNCY1ktb3J6d3NVTmtfMUR5SkhLS3N1WGtwXzNQdzdqX2RoYWpLMXBqbURjcFdKVEp0QS1YaUljbmpMb0tudm45UDFVVzZhcEJrU0VBS2ZhMVBwNVU4ck55SlZsZWZjRkdGTU9wV0FBTzV4cVRJYTNUX0JrZ3B1XzQxX0ZvWWQ4bXVVNDdtX0ZRQ2t5b191dmJadTFxLXZSX2JwazBST1ZKY2llbi1aNC1iVkRBRjZ4WUpuMkRPbWQ0cGp6Y3ByQzBibEZPT3ZKQzFBcmxFaDVWc3hKSDNvS1dxazlyYm9lSGs?oc=5",
-   "source": "Organiser",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-29T09:03:05Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "5ace49ee50fd",
-   "title": "Taekwang Industrial Co: 2030 targets hinge on high-margin growth, new businesses and real estate development",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0FRTUVDUGliVHR1NVNyQ3labm1XOXNOYVMxSG9Dek9aUHFzMVFRWHo3a2V3Qk13SF9mV2FncnZzbjFsZzA3MWptcjFzMjhFNWl1MmFIVTNBSVpIbW1hYmlhT3BBVDFtc3k0d2dLTjFyNkk4SlY3WlFJb0N4VkZRcjR5cEpabUhPZFdlUTNWblYxMlBXVS01VzR5eFo1OXVMVzE5VndESlZja3Z4cnhvQ1pFWTFzS1FCTlptSjk1WFlrN19UaUhnX1Z6Z0E5anZlcVlONE1aSEtDWWpPSlM5WUdDS2tXRUlrWHZhdGVUTzA5M1ZYdzV6N1JKLWJ2enA5UDZMSVBoNHBuanFGXzhrbHlnNEpkSTNn?oc=5",
-   "source": "TradingView",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-28T20:27:21Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "561939b26391",
-   "title": "Real estate stocks jump amid broader market optimism",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3pUWFpBWUNpUmt1TkZmSHpWTnVOcXB4NGJON0RXQXhYcTBhZ0dfWHNsbS1pbU9KSk50dVNfcktJZHJzcDdUbVpCZElMaEdqWVlXSHVYc0RuS1dCVHBtUjBKOWNuM29uQWhUTlU0SHdIZDhXS1NTQThpR2lfbkRINkN0WHhHbE5VdFNaTWt6SmJMWHF0T04xNURVc3B3OHVVUlFfeVJyYTdxc0JzLURVQzdxMXctUQ?oc=5",
-   "source": "TradingView",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-28T17:00:59Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "2607e0272e79",
-   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-28T15:32:49Z",
-   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "86ee2433863f",
-   "title": "Where Does Martin Short Live? Exploring the Comedian’s Real Estate Portfolio",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2VMTzZPRDBwazFndUo1dk9kU2R5bUxJMWlzdkZPdXhkTkdnZFlJYmJZTk9jeW1Wdnk5bVN5QWZOZW54SG5LeEo3aDkyOEwtQTU5ZXFNV1RLWjhrR3E2VmVzc3FRRFdka0VIbk1RMDJhTnRLR3otSnViVFRXd0N3VWxZcjhSeENlb0VuazRwY1RIXzNKRDZZLVFUUzBMcHZ0Q3pDc0ppVnZ2Zw?oc=5",
-   "source": "Yahoo",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-28T13:00:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "b087100af831",
-   "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHZLMzk1bm5IbWlZSFMybUpkdzJnZ0FQSlJOb3dyOU1vN21wd2RqamZzd3NjaXc5SF9qNjBkM1ZBQzgyVHR2b1E0Qjc0VHlET0VRN3ZFazdOY1NqYjNsTE9ZY3hiX2ZXYjY0X2NFeEtfRlN5b2dMN3RrNFJybU1rcEZJMWZYR2JMTThlREFvWVlYclNJdmhBUmp6OFVWazdxYWhsUzBEMTNHTmxicy00Wl9UTUVKVHMwWDdyMNIBwgFBVV95cUxNb3NvN0NSVGVHX0hTNVlBZGlkak5KR0lQSFlpMnVMc1gxVWFZLXFqWlFoRlBhclpEaWVPbWtLaW54eFJvWUU0YjhCaFlHSVpNUUdoc0Q1RndJSFZncUUzaEZORG5QR2JvTWFobnZlX3otR0ZWcmhQcy1UVm85cFNnSTByZjEtQ2E5Y1NlT1pRcjZHWlpjcVhJMGh6R1RjeUNqWXYyNVdra25ESzBsRlcwZjR0VGoxbUc2Q2QtZkZXMXNqQQ?oc=5",
-   "source": "Security Affairs",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-28T12:09:22Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "26d38026dccd",
-   "title": "ED probes senior bureaucrat's links with contractors, real estate developer in Punjab’s food grain scam",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY1BGbjM2Wk5ZUDZKN1JpR0dmS2ZEM0ZCS0xtN3BVeUVVaWZrVkZ0QjUwN2hoeWFic1ZWNWduT3hRcmlDSDBxdFJtZmpmMGdPLUMtTzNuYy1WU191T0kyOVJZb20tcy1TMmVvYlhkb2drdjQtNDg0MWlWRnRDcmx0eXUyRzdIa1pxbF8tZGxGWEhaV2w2dVNqdm05LWdXYkNXdGRaYVRCU0xGOVBlN1d0cEIxOS1yV19WMnc5azVoRVRSNy1Ba2dNZTZhbWZYVVZmUzd4MnR3NGJhV0lqZUVsdzNXMmlJd9IB8wFBVV95cUxQSEZBd1lCWTZ5MXd0Z1ZvdklfRlN6UjdhR3VxMEJHb2xZSm5iYjh0d2JVejNoVE9GR1hwbGNGNFNtLTFTZUpTanhrR2l2YVVRbTZSaDV4b3VrWDZHY2wxNlFvcjhNOWZwUy1LRVEwSkhKMl95bVdHdE1xNkJtdm9SUV84SFhBenF5dUVrcmJTLXljQVRoWWFmeXJvNGFVNXkwMDN6dzFDYWFtcWFvdmRpQXFMUUNiUkVNR1RFcVNFdFB3UnFjMGNkMkxZLW9ZODhmc241ZGFJVTdBdUthT2dJN0txZkZQSF9jV0M2em9xWG1BcDg?oc=5",
-   "source": "The New Indian Express",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-28T11:20:32Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ],
-   "also": [
-    {
-     "source": "The Tribune",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVG52bWNCUWtMVzF2SlRRWlh4UVY4VDJ6a05WVEozbjdaS1pCZW41SmZuRGdtUFVSc09GZ3dta0N0bTF2WWhINGlRbWpYcVY4UlI0eWx6NHY5Q2d1UWFsTTlIMG8wcnZaenhnY0lIMlB6dUpyNVc1amVQLVQ5Y3diVGhaczlfQTRsR2w4N1Utd0E3U2U3cjFfYjVDTndZbG1jbEN4SGo2cm5GOHk0RDN0RXZWenBVYmtKNXhmNS1pZXYxNWpxSi1PZk1FMUZCd0lwcnU00gHXAUFVX3lxTE84QVE4OW5pa1k1WU5UT1JmSFB0UmN6d29VNlRUWTlWRVZBZzh1dHVCY1JmVWxqNC02dmVMcU9tcjRWeGdzNklwX2dkWV9DUUtIc0hzUEZ0RDdzTmNqSS1HNW1BS1FxNFpORnUzRzdxcGkxX2ZiZEZkX2d0bzBVRkQ0eEZTNXczdkE1Wk16TF9EZjVVX2lWdDlSUDFfaXVGV3MxUFFqcWw3eWtpN0dmSzFadGhmd0F1UGYySmlkbHBsT3JHbXVvRm5zOTd4MFkxNHI5cWtBdU1z?oc=5"
-    }
    ]
   }
  ]
