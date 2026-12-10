@@ -1,15 +1,29 @@
 {
- "date": "2026-12-09",
- "generated": "2026-12-09T03:52:28+00:00",
- "title": "Sec-Pulse brief - Wed 09 Dec",
+ "date": "2026-12-10",
+ "generated": "2026-12-10T07:47:36+00:00",
+ "title": "Sec-Pulse brief - Thu 10 Dec",
  "items": [
   {
-   "id": "170696b98b9e",
-   "title": "'Trust breached': Australia Post apologises for hack",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXVoUmVtTHh0enMyVWZCOEtTMTFHV3A5TGdxNWF3dG9WMnlmclRsY0RaNDBuaTFuVEMyT3F1X1pmdWpIQWxhSXdrNUlsZWZORVdHa1NJZTljYzNmT2dJNFRuSGZzbHdWTXNvZnl6TkpKY0l0WnhLeFBiSE9GLTVUMnFiYlZpcUt0YWtGeTNucmo?oc=5",
-   "source": "https://aapnews.aap.com.au/",
+   "id": "054fe71189ea",
+   "title": "ASD's ACSC Warns of Fake IT Support Scams on Microsoft Teams Granting Remote Access",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHZYeHJiVk5KZkxzQUpBWkcxWkJFSURYZ0lrSnlIZGNtLUQzLTNqYmJYRExlaUFua3F4bkc4N0Z0LWRWY3lPZDlOclFoLUY5akhWTmJfOEFob2tWVTl0eDRKclVYeVF2M18tdDRqWkw4cDhPY3VVR25Gd244ZTdiU3VOd21LdC1ibVVkQg?oc=5",
+   "source": "Wisevoter",
    "region": "AU",
-   "published": "2026-12-09T01:48:16Z",
+   "published": "2026-12-10T05:17:00Z",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Microsoft 365"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "d0b271ed108e",
+   "title": "Anxious, exposed and helpless: How Australians feel about the cyber attack wave",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXZnZ2YxTjFrdVRmMkMyb2dwTVVfSUdMWFE4cDNQV2R1QlBGYTFiWE4wX0NvREhKU3N6bVNiWHJqcU43SktHUzFqV1VCaFQwbUx4Ny0wUEd3Qml2UXJXLUhZTkFSWmNPR05KdEdtSk45TEliOERQSG4yS1BaR1pwVXRxVW9RelA3cDJnUi1idnVDcWNX?oc=5",
+   "source": "SBS",
+   "region": "AU",
+   "published": "2026-12-10T01:32:34Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -18,70 +32,53 @@
    "summary": ""
   },
   {
-   "id": "a1a2256693ca",
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "source": "Krebs on Security",
-   "region": "Global",
-   "published": "2026-12-09T00:42:14Z",
-   "score": 11,
+   "id": "47b204f8de61",
+   "title": "One 'distressing' Australia Post data breach detail is causing particular concern",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV19EdXZkM2tQRW5wa3dMc1c3VWJ3V1E2QVRYRU5JbXFjNkFQZ09yM2pIYzRCLUxoaVZpNTZWZHlHbnpUQWw5SE9kOWM1N2tIeVRMRHBIaU5oeU9mMTNTT1F0Uy1sRmlYZGV0bHBPY3JHYWRrNFp5MlNQWXoyczZudDlZVzlBTTdtZml4Rkc3T21mQjVYS25tR2U4MDJGM2MyMnc?oc=5",
+   "source": "SBS",
+   "region": "AU",
+   "published": "2026-12-09T04:54:16Z",
+   "score": 13,
    "tags": [
-    "Actively exploited",
-    "Microsoft 365",
-    "Vulnerability"
+    "Australia",
+    "Data breach"
    ],
-   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from…",
-   "epss": 0.0306
+   "summary": ""
   },
   {
-   "id": "da6cff36c04e",
-   "title": "After months living in hotels a rental scam shattered their dreams",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3NHQ0lkeTRwd01HMzVrN3o5bkZNdkV2UkJlY05FdVNlT0pheGh1MTFzWjhnLXNDaWtqb2hJejZrRW5oZ05XYzZ4RDJ1a3F1MjZLTjBELThRa09RSEQ2WkUtc3RsRjRkd0lhSm1PZXc5WDZaMjBLUEw4Mnp3SmY5SUJUMFJuZi1fWlVxX2N3SlE1aGFGNTBMQg?oc=5",
-   "source": "Daily Mail",
+   "id": "885155971565",
+   "title": "Australian businesses targeted with fake IT support calls",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONmRnNnl2Wk14MEhoQk1IT19maGVENm83NEdaY2xxWk5nb3FzamhuX2czVXFNa0w1dHNKc05ZWDRsUlByWGIzY1NIXzA5QjZFSnMzY1BXQmNncDczcmZ6SFhhckhSeTdUSGNvUUdDYjd1OGJ5SjFVVFZnS2xzcnJYbEEtMFdaSzBSWkRRYWdJeXZTQQ?oc=5",
+   "source": "cyber.gov",
+   "region": "AU",
+   "published": "2026-12-10T06:19:29Z",
+   "score": 10,
+   "tags": [
+    "Australia"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "3fe33f3d370d",
+   "title": "Dream home, fake deal: The TikTok rental scam that spanned multiple states",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUjZYYVRWZjFnTlpaWEZwTm1tM21zbmhrSGVobGJFVTBsS0xXaDFLTmcxNThVLXVUYU16Y0Z5aWgwLXBKQUFSNkVZc1k1cDM2cUFVc21MR3JrQXI4VGxLUUxsNzBvZG9LNklQaXVNM1d6TFNQNXpoUUpSVFllMDlmeGI3aGRaRS1pVzlmMFBOYVdqek9IeGd4bWpjdmIxNlY4dlF1V0laQjdzRE9xY1ZrTnlUUV9CaWFiMHdR0gHDAUFVX3lxTE4tUDZad1k1Rzg5WExMc1lvbDBYMVJzRXlGUXhGdUFSUTRMcUVwNmxrSV9aRVZ6Vmt3NGZ3U0t0T3J3N3lOdDJwNmRJSFdGNzlIc0lMSVNIVUp3R3NhdGt3QTVkR1k1RkZrLW9NZGhmLWZWZUZJNW1zdXlaMTNsX1VxQ01wbDg2TzVtWkVSdTNmTXdXaDA2TU5UVU9nbXBFbWJIMkZvRmk0VDFSUzJTeUxUUjU1WDBtOVlnNHVMZjRBbjdMaw?oc=5",
+   "source": "NBC 5 Chicago",
    "region": "Global",
-   "published": "2026-12-08T13:33:47Z",
+   "published": "2026-12-10T03:05:54Z",
    "score": 10,
    "tags": [
     "Real estate"
    ],
    "summary": ""
-  },
-  {
-   "id": "f708e3c54188",
-   "title": "Megaport’s Latitude.sh suffers security breach",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOenQ5ZUozYk1lU3FXbmY4dVZPVUhFTlFjZWowRTdIR0hzOWVDNTlxYkFDaDdHQU16WXYzeV8wejZEUG1GcEJDdTdSSFRMREk0c3ZUcS1HZTc2cTFCUk1Eckg5U2FTVGczMUNQTFRXR1NZelhTeG5FS3VLbHdpd2pTN0pBZjdlcjktaVF4S3N5MjFKQmFYV2pZ?oc=5",
-   "source": "ARNnet",
-   "region": "AU",
-   "published": "2026-12-08T23:32:36Z",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "Australia"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "8d8cc8f87cd5",
-   "title": "Woolworths Shuts Online Shopping and Rewards Apps After Fresh Cyber Breach, Shares Hit One-Month Low",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nUk9waWh4cmRXeU0zNmVQMGxTSkd4Smc1bmw0OVRaZEN4cF9URnQzUkdXVEdJeTIxck5LbnBwSV85Q0JHemNMQnVYbnd6bU0tcE4xUDJ3SkgyNVJDQ1FPMEg0VXoyVVhCYmtkeTZpMS1PUkNELVE?oc=5",
-   "source": "BigGo Finance",
-   "region": "AU",
-   "published": "2026-12-08T05:05:00Z",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "Australia"
-   ],
-   "summary": ""
   }
  ],
  "stats": {
-  "recent": 59,
-  "au": 4,
+  "recent": 47,
+  "au": 5,
   "kev": 0
  },
  "lesson": {
-  "id": "4.3",
-  "title": "Security metrics and KPIs"
+  "id": "4.4",
+  "title": "Stakeholder communication and escalation"
  }
 }
