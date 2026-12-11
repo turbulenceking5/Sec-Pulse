@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-10T18:18:30Z",
+ "generated": "2026-12-11T09:20:02Z",
  "sources": [
   {
    "name": "ACSC Alerts",
    "ok": false,
    "count": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "ACSC Advisories",
    "ok": false,
    "count": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "ACSC (via Google News)",
-   "ok": true,
-   "count": 2,
-   "error": null
-  },
-  {
-   "name": "ASD / ACSC in the news",
    "ok": true,
    "count": 4,
    "error": null
   },
   {
+   "name": "ASD / ACSC in the news",
+   "ok": true,
+   "count": 1,
+   "error": null
+  },
+  {
    "name": "AU breach news",
    "ok": true,
-   "count": 6,
+   "count": 2,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 7,
+   "count": 10,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -52,7 +52,7 @@
   {
    "name": "CISA KEV",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "error": null
   },
   {
@@ -82,7 +82,7 @@
   {
    "name": "Microsoft Security Blog",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": null
   },
   {
@@ -105,6 +105,682 @@
   }
  ],
  "items": [
+  {
+   "id": "8acc024b0ec9",
+   "title": "Australia data breach: Shares, corporate Australia rocked by horror week of hacks",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYTNTZGNuUVBNc3NmY25tckZTN3MtSkpSNHkxM0JBMnhZUVU3Mjh5eFhKdjRvQm9xMUhtR1d4UllhbGVjby1wTlBSNG50M0prb011VVh0UWM4cmEwdU1aSWlpRjRyQ29hV1N1MjJxdndKWUFIVE45QTJsdk95eV9DaDdLS2xFZzAyclFpVVo5VkdFaHFneThBdFVqYlZscXdHMFZTak5UYW5DNHRZd0F1bnUyTGZLeTZGZXUtbUNPUlJCRlU?oc=5",
+   "source": "The Nightly",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-11T08:56:56Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "432a74b117e6",
+   "title": "Microsoft confirms Windows Hello issues after December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-11T08:23:15Z",
+   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "a10399d12c89",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-11T08:13:21Z",
+   "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "b8d2019336fb",
+   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-11T07:19:57Z",
+   "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "a51ebae2e51f",
+   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-11T07:06:30Z",
+   "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle…",
+   "score": 5,
+   "tags": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Edge devices",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "f905860283a3",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-11T07:04:46Z",
+   "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "7a2c7fe020c7",
+   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-11T06:35:13Z",
+   "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "71838daf4667",
+   "title": "Further critical vulnerabilities in Microsoft web applications",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1U5Qi05UGxnMGNxTlItRWw4dHhtUm81ejlscTl4TERyakRFd2JZYW5UdXZscjIxR2hiV2dEVXUwNlU3a2tPY2RaUlJEdllZTzNCV19aajJYOFktYjY2UU5ndHphclB3MS03RDdYLUNhaUMxUnZnRmF4ZVdTZmZSa2FvRWZHY25jRV9uTW1xWkRhd0t1RzZlYg?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-11T06:33:07Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
+   "why": []
+  },
+  {
+   "id": "df3641b2da6e",
+   "title": "Australians urged to update passwords as wave of cyberattacks sweep the nation",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFVDT2k2VF85bzJENjdqQlFVQS03ZlVFQmFxc09mdjBwcWtnSTgtazFrM2Jpbk9aUnZsWmgtdWlJUUQ3VzF6MkQ3UlNxVEZ4QnA2R3dPZGlLdW9tR1V3M0hrbnJpOXZkbXBqcTBLTkM0dzQzVGEtZDkzY2Q3d1lMVEctemt1aXVUMVhqaWZFRmtFeWNRd3RzUEtBeHRHbm5WY3l5cUVDSS1zN05JMG9tTjdLLWpmNFFTMUxj0gHAAUFVX3lxTE1UWjQ5T25LSFMwMEJJbkdTQnlKU3hGdjlKVUNCMkNXQ3hYWTBWV21YUzEwMWtVYUJOS3ppY1FEYzNqR1VxYmdCemVvTlVsMG5QeEc3TUxKQlVVUmJueE1aRUtHaVZKV3ZuNlo2ZHYwTlF6N1RENzNtTGxHWjI3ak1xWmxxdmZNUGRfSXdCY24tSU1UU1RRTEFrOW5sVTdHb3hzNGtrNHBaOUtMVWNpNWRtQTJXSWtsQzk5WFpOZ1pkcw?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-11T05:55:00Z",
+   "summary": "",
+   "score": 12,
+   "tags": [
+    "Australia",
+    "Identity"
+   ],
+   "why": [
+    "Australia",
+    "Identity"
+   ]
+  },
+  {
+   "id": "da83fda03b14",
+   "title": "Updated joint guidance on careful adoption of agentic AI services",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblRfRDhDRVRWSnI4T053NG16SVYzelVFSzk4cnp3OS1OX1lCcWdyWmczZGlmVmgwYk1kYVY4bGJqd2luSWxjVXlwX3ZsYlNLV2tyRVAzS2h5SUd1TjBpTm9fNVVWVWREZ1ctSkhvY2hFQmtRUmlLSWg0U0dyT3NOY0pVZ3ZpZ3h5TXVibGh1Tk9SeThKQVFLM2NlQQ?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-11T05:22:41Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
+   "why": []
+  },
+  {
+   "id": "9675ffafb6da",
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-11T05:03:54Z",
+   "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path…",
+   "score": 7,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+    }
+   ]
+  },
+  {
+   "id": "72ca50aec0b1",
+   "title": "PREI - PGIM U.S. Real Estate ETF Latest SEC Filings",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rMVdmQ2l0cHpNVmFCOUxoNmE5VlR1SHpuQjdSOHcxbXJ5Y1QzYzdmRF9FNnRhaVoyLURmQml3N0xLOU12RFJhdXBEYTZ0UEZRUUdKUEhpTXFRZw?oc=5",
+   "source": "Finviz",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-11T02:12:58Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "b0b87ecc9179",
+   "title": "PREI - PGIM U.S. Real Estate ETF Stock Price and Quote",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9uTjlMbGVIQ3Bsdy11dENtaFd6WG1tbk9GcUNFWTE1R0ZKOGMzNHprblNRUGJqcVRwMkc0V3BkcUFJMXliREE?oc=5",
+   "source": "Finviz",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-11T02:10:53Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "08837c445b21",
+   "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+   "link": "https://isc.sans.edu/diary/rss/33606",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-11T02:00:03Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "1ccb116e223c",
+   "title": "Attorney-General’s Department Confirms Cyber Breach of Family Dispute Resolution Register",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWdCdkhoNHBhcFJBdUxYU3MzV0NuZXk5TlNwcUxHWDdsMUowN1Q2N0pzMm9neTBOcXRZU2JEdFdZNk1jcEJjRTFkdWl3UlVHWTJxT2ZPRWxNelpLMjFYanl2QkpYbVczbXlxTXNlNVNPLW5KUjdBS1hKVnJMd0dNSUFoVlVUUldvMWZzN0M0bTdPUUJ1Nzc4emtBNlc3WVMtMm9PRG1OdnprdUtOOGRmT3hNVUp6VEJhbTFGWEdmY2tpUDZvTEo3eUN2ZGxFeWg0dFE?oc=5",
+   "source": "Australian Cyber Security Magazine",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-11T01:37:21Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "fe5c9ee59cf6",
+   "title": "College Board CSS Profile Breach Hits Aid Deadlines",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2x3TzJQRFM3UDIyaWxnajUyMmY4bFphZ21TWFpPemRtakJnckVwSlJ2YnUwamIwcFlOM3YtV1B1Tno1elVrYmJ3Mk12YjRTel9hU1NaSkQxcTA3R2gyWVoxaUFCZzRIMXdMQ0ZqWDJldmhUWHkyMl9Yc3F1TTZrSUN2Rl9TVFkyblFKN3BOV3hYUQ?oc=5",
+   "source": "Briefs Finance",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-11T01:06:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "cb3dae09b941",
+   "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+   "link": "https://isc.sans.edu/diary/rss/33604",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-11T00:05:04Z",
+   "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned…",
+   "score": 8,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "epss": 0.5586
+  },
+  {
+   "id": "509bdddb693a",
+   "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+   "link": "https://isc.sans.edu/diary/rss/33602",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-11T00:04:25Z",
+   "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary .",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "1d247ef6f4eb",
+   "title": "Can you sue over a data breach in Australia? Yes, but a class action or OAIC complaint is likelier",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFotVXdWaVo4a1MxMV9nOGZtejFweG9TY2VxaEZRekxTczVkUnVjQWhQSVJXTzR1eGo3aHBRWEhlVWZERVhfRE1OV2F5U1QzSHZnZ2pBWDczOG9ZOUNrUWVlNHRpVDdYdi1UeW1oWDdFWmd3OUY3dXdDYjhadlEybEV5RTl2WlMzYzRWbVBHZDBqb05uTF9wNlFxRFM4TTg1Vnozb0VUa0d1VUVJVU9ybmFSeFhFT0s0cXBOU2RveW1EUQ?oc=5",
+   "source": "Nacionale",
+   "feed": "OAIC / Privacy news",
+   "region": "AU",
+   "published": "2026-12-10T23:37:16Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "0a08f56607a8",
+   "title": "Two U.S. Cyber Command internal networks breached by foreign hackers",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fdXFOaEZqMGl6cERHN3RhRUdPUkduZkJrRjVybWp2dGE0ak52R1NYdlFwTGhaLVVaTDA1aHRhSlBpSmlrOGp5TDJfUXpXMzlaUmhzZFhudUk3MVNpQkc1RGV3?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-10T23:35:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "2a67482d8c89",
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-10T23:15:51Z",
+   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+   "score": 13,
+   "tags": [
+    "Ransomware",
+    "Data breach",
+    "Identity",
+    "Edge devices"
+   ],
+   "why": [
+    "Ransomware",
+    "Data breach",
+    "Identity",
+    "Edge devices"
+   ]
+  },
+  {
+   "id": "75dd2a565ced",
+   "title": "Retailers at the centre of cyber blow exposed",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmcxRnc2Y1RTU3F0bV9ESVdFYkVIeUNBQWFDaW0xZVMzbWpaSGpYZVl3dWhpTm0wY3VFWk00OHA5RXprR1RZV1V3aWVqdGdNNHh5Vkc3QTZlZGdDSTh0OWw5ZzBWblgzWG9MbHhac3BMRnl4SFNnbEcwRzFuX0tzZ0cwTjlod3Z2Z2JaXw?oc=5",
+   "source": "Real Commercial",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-10T22:26:04Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "f0223e80d928",
+   "title": "New fining powers, a cyber framework and an easier route to real estate funds",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTNyOFZmZnE2U3NDWUo5MWhxbXFoamxraER1cERQUFJraE5uVlVqUW5iSlNFcXh3bU1SdVZ1Q1AxTHk0RmtMTk9TNVRXYW0wOW1BM1J1bU1OR2RwNWs5TWxYV3llNTl1NG15UkJVSnMyODRQVjRmbmtwLWdjYmRJREpubGRSdkZfNXJJbUR1azRScHpRMWFMMFJTWUgwNFBoN2dZMG9DcXB2azduczYyOElhdDdlT0dxUUhn?oc=5",
+   "source": "EnterpriseAM",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-10T22:00:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "0588752629ed",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-10T21:43:49Z",
+   "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+   "score": 5,
+   "tags": [
+    "Microsoft 365",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Microsoft 365",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "282560632867",
+   "title": "FBI hack exposed data on agents, judges, White House staff",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUNCUEdpejNPMWJIS3pUdXFKLThWaWlZaW1mMm54OFhMc014Mmc1VURVdnFVZ0RQalpscFJRcXNHX0JDMkRMdUJic1JURms2WTZ1QXYwenpzNE9zemJHZG4wUHpvMXR0RDZhY0xIUnBPRnZWSWlES0dPUVZkSU51ZnNVSVZYRzNWNFhIYmJ6UHl1QlBueVdCa25BZ25PZw?oc=5",
+   "source": "The Spokesman-Review",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-10T20:50:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "7d6af53ad999",
+   "title": "Who Knew DNA Could Secure Data Storage?",
+   "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-10T20:38:29Z",
+   "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "901aa98df3c5",
+   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+   "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+   "source": "Microsoft Security Blog",
+   "feed": "Microsoft Security Blog",
+   "region": "Global",
+   "published": "2026-12-10T20:37:18Z",
+   "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security…",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "b63fc48dd613",
+   "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+   "link": "https://isc.sans.edu/diary/rss/33600",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-10T20:25:34Z",
+   "summary": "UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch *sounds* more like an update to IIS2BLEED than a variation of NemesIIS. BUT... Microsoft states that this issue is already exploited. This is a new vulnerability with new CVE number CVE-2026-105519.",
+   "score": 5,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.9906,
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+    },
+    {
+     "source": "SANS ISC",
+     "url": "https://isc.sans.edu/diary/rss/33592"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+    },
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+    }
+   ]
+  },
+  {
+   "id": "fde1438f7eba",
+   "title": "A rare Staten Island real estate find? This $1.5M home sits on an oversized lot at the end of a cul-de-sac block",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMC1rVVR6XzRQNnd1dGhHZXpmMzg3Nzk1QnJKdmZrNG1aVWF5ek5RSnNzc0NfeGxUOHF5Vk1hcnhtYW54MWgweFY4YkdLa2dZclJneENHOHBEOVFKYUdXa0NnTWZsVUdDZno5SzF4ckxYSzd4eFpRbTdZS0lJalFfT3RwdUgxbDVNSXhMbVZLRHpkSEpKR0hpdUxUZUUzY2V0VVBwdGNROWtvT1BHLXRMVkstaGlxZTNINFNrNGw2X3d0UTg3NVVvQU9TOHVKX3E3QlMxdE1SX2R2SVZZMWhzaF94SmU?oc=5",
+   "source": "SILive.com",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-10T20:21:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "7e311681ef73",
+   "title": "NJ labor department investigates cyber breach affecting 112 individuals",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90Z2dScHJGeV9kdUJvOGdyd1pZT1NhOGdyd2toV2dhb20tcUMxc0pzSFJ2cF9NQk9VaERHWUNiUENIOFBaMkNTNUdfMmJESkoxTnl1OVdRU2NTM2VQM1pCaw?oc=5",
+   "source": "NJBIZ",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-10T20:18:26Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a5106e5cf597",
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-10T19:39:59Z",
+   "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+   "score": 8,
+   "tags": [
+    "Ransomware",
+    "Data breach"
+   ],
+   "why": [
+    "Ransomware",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"
+    }
+   ]
+  },
+  {
+   "id": "ec1a682247b7",
+   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+   "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-10T19:38:50Z",
+   "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+   "score": 2,
+   "tags": [
+    "SaaS / cloud"
+   ],
+   "why": [
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "e05dc292a20c",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-10T18:44:25Z",
+   "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper…",
+   "score": 8,
+   "tags": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "epss": 0.0099,
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+    }
+   ]
+  },
+  {
+   "id": "781c85401a2d",
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-10T18:18:28Z",
+   "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation…",
+   "score": 8,
+   "tags": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "epss": 0.0043,
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+    }
+   ]
+  },
+  {
+   "id": "2871dee3b193",
+   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-10T18:07:02Z",
+   "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "5788999d8be2",
+   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-10T17:43:18Z",
+   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
   {
    "id": "34dab9bee9c4",
    "title": "Threat hunting with Wazuh: Finding threats that evade detection",
@@ -313,19 +989,6 @@
    "why": []
   },
   {
-   "id": "d398c690e39d",
-   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
-   "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-10T12:14:25Z",
-   "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
    "id": "3fe968de8788",
    "title": "Critical vulnerability in Microsoft .NET Framework",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmpLRVIxUHl0WnpDTjZXazdEWGFNeXI1ZnVzbTJKZmpjU0xIcWFzNG5mYjluWGZDVlFYMmlpdk1kUzNoYXpicktmQk1pekpOc3lNZ215WkJPaFJLVUc0SDc4THh2QTR2dkhUMGszVnRqMkIyaDd6akFCbmNPMnJ5UXA2WTN1OFU?oc=5",
@@ -346,32 +1009,6 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
-    }
-   ]
-  },
-  {
-   "id": "1522cb50efcf",
-   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-   "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-10T11:32:54Z",
-   "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
-   "score": 5,
-   "tags": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "epss": 0.0099,
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
     }
    ]
   },
@@ -765,6 +1402,16 @@
    ],
    "why": [
     "Real estate"
+   ],
+   "also": [
+    {
+     "source": "Daily Mail",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3NHQ0lkeTRwd01HMzVrN3o5bkZNdkV2UkJlY05FdVNlT0pheGh1MTFzWjhnLXNDaWtqb2hJejZrRW5oZ05XYzZ4RDJ1a3F1MjZLTjBELThRa09RSEQ2WkUtc3RsRjRkd0lhSm1PZXc5WDZaMjBLUEw4Mnp3SmY5SUJUMFJuZi1fWlVxX2N3SlE1aGFGNTBMQg?oc=5"
+    },
+    {
+     "source": "hudsonvalleycountry.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ac0Y5bUR5dmVDZW1ZWk1XTW1tc0dONEsxcWlzOVl3aHNyaHhTb19YajFvUmNXVDlIYVBneW44X01OZTNVclM4RVpRMmliSUZUbTB2aXlTWjNtODBGRWZmSGlzNjYtWXE3VmtlcFBDNHctSlBvMVE?oc=5"
+    }
    ]
   },
   {
@@ -883,6 +1530,25 @@
     "Vulnerability"
    ],
    "epss": 0.0166
+  },
+  {
+   "id": "8b5bcb8e86fa",
+   "title": "CVE-2026-105519: Microsoft Windows — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-10T00:00:00Z",
+   "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use… CISA remediation due 2026-12-13.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
   },
   {
    "id": "74106d7b090b",
@@ -1008,6 +1674,23 @@
    "why": []
   },
   {
+   "id": "f968ecd8c70f",
+   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+   "link": "https://isc.sans.edu/diary/rss/33592",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-09T18:20:17Z",
+   "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW .",
+   "score": 3,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
    "id": "f3923ece83c8",
    "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
    "link": "https://isc.sans.edu/diary/rss/33594",
@@ -1119,6 +1802,16 @@
    ],
    "why": [
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
+    }
    ]
   },
   {
@@ -1192,52 +1885,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "738d16ee7a81",
-   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-09T11:26:24Z",
-   "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting…",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "epss": 0.9906,
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
-    },
-    {
-     "source": "SANS ISC",
-     "url": "https://isc.sans.edu/diary/rss/33592"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
-    }
-   ]
   },
   {
    "id": "7e6ccdf136b1",
@@ -1344,6 +1991,23 @@
    "region": "Global",
    "published": "2026-12-09T08:25:38Z",
    "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "6348a63569da",
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-09T07:04:21Z",
+   "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys,…",
    "score": 2,
    "tags": [
     "Vulnerability"
@@ -1621,6 +2285,28 @@
    ]
   },
   {
+   "id": "96ef5712670e",
+   "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-09T00:00:00Z",
+   "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. CISA remediation due 2026-12-12. Known ransomware use.",
+   "score": 7,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Ransomware",
+    "Vulnerability"
+   ],
+   "why": [
+    "Ransomware",
+    "Vulnerability"
+   ],
+   "epss": 0.9906
+  },
+  {
    "id": "1069bca95b93",
    "title": "CVE-2026-131530: Cisco Secure Email Gateway — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
@@ -1681,26 +2367,6 @@
     "Vulnerability"
    ],
    "epss": 0.0041
-  },
-  {
-   "id": "96ef5712670e",
-   "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-09T00:00:00Z",
-   "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. CISA remediation due 2026-12-12.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.9906
   },
   {
    "id": "871b42cefa77",
@@ -2160,23 +2826,6 @@
    "why": [
     "Actively exploited",
     "Vulnerability"
-   ]
-  },
-  {
-   "id": "da6cff36c04e",
-   "title": "After months living in hotels a rental scam shattered their dreams",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3NHQ0lkeTRwd01HMzVrN3o5bkZNdkV2UkJlY05FdVNlT0pheGh1MTFzWjhnLXNDaWtqb2hJejZrRW5oZ05XYzZ4RDJ1a3F1MjZLTjBELThRa09RSEQ2WkUtc3RsRjRkd0lhSm1PZXc5WDZaMjBLUEw4Mnp3SmY5SUJUMFJuZi1fWlVxX2N3SlE1aGFGNTBMQg?oc=5",
-   "source": "Daily Mail",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-08T13:33:47Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
    ]
   },
   {
@@ -2785,23 +3434,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "12d8152d3837",
-   "title": "Monroe Police Issue Warning About Fake Rental Listings on TikTok",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ac0Y5bUR5dmVDZW1ZWk1XTW1tc0dONEsxcWlzOVl3aHNyaHhTb19YajFvUmNXVDlIYVBneW44X01OZTNVclM4RVpRMmliSUZUbTB2aXlTWjNtODBGRWZmSGlzNjYtWXE3VmtlcFBDNHctSlBvMVE?oc=5",
-   "source": "hudsonvalleycountry.com",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-07T14:23:55Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
   },
   {
    "id": "138887a2efe2",
@@ -6678,584 +7310,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "29a693f72c66",
-   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-01T11:22:16Z",
-   "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ],
-   "also": [
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
-    }
-   ]
-  },
-  {
-   "id": "6c6175be1a8d",
-   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-   "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-01T11:11:46Z",
-   "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "2f2c25cf8928",
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-01T10:23:27Z",
-   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "73a48b4594df",
-   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-01T09:37:01Z",
-   "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "a9d6daf829dc",
-   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-01T07:38:25Z",
-   "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "f39a9aa894ea",
-   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-01T07:00:00Z",
-   "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
-   "score": 3,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
-   ]
-  },
-  {
-   "id": "788cf6f110d4",
-   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-   "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-01T06:56:20Z",
-   "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "daf667d4ae51",
-   "title": "FIFA confirm cyber attack resulting in data breach",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd1Q5eXk3TUgxVzgzSFVjYkRHZGhmb2VZZ0ZzcmFvcnhFRmZuREw0TVZuWGU1eHBuX1UzZUdNX0Q5VTByRWVFZXJBNlV4bnVvcXByQ0dMN3Zuc3BCbGJyUm9sYkpvOUpHLV9Hemh2a1JLcVlJeV9UWVRyY19CNVBES3ZQVzhzX0h0a2c?oc=5",
-   "source": "Soccerscene",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-01T05:16:06Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "a514f13b09a4",
-   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-01T05:10:24Z",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500…",
-   "score": 5,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "epss": 0.5532
-  },
-  {
-   "id": "8af704020689",
-   "title": "RansomwareRadar — Real-Time Ransomware Tracker & Threat Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YNFJ1aWhUNmVnUjRkM2pyZ3FmOHhQS1NiNzAwRENXaGgxRnlfNG84bGhrcUNqZWwxdGU2U2o5WDVVS1RlbVd3WlBmWnYtZURUUlFKV0kwZkJNakI2amttV1ZyRnY?oc=5",
-   "source": "SOCRadar",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-01T04:25:14Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "2f015bd83c61",
-   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-01T02:29:47Z",
-   "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "a6f559f9db78",
-   "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
-   "link": "https://isc.sans.edu/diary/rss/33560",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-01T02:00:02Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "4d81f06194fc",
-   "title": "Commvault links Microsoft Defender alerts to backup scans",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYjFZcUxwZFJER3Q2STBCUi1FNUJZWFlNQjg5OS1qMmJnbUMwSDJLNWUwYUt3X0ViS0dTbmNVOExfRnVYUzBxcXROamZJMXVtMEdWdmtyWWEzN0dQUlR4VDZnXzlMb1RxSFJwOHZSMEhfVEtTSGh6a3RMTU8td0w5NzdYUjZFeTJTVnJ5WjNTUll0ektfWjEw?oc=5",
-   "source": "SecurityBrief Australia",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-01T01:01:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Microsoft 365"
-   ],
-   "why": [
-    "Microsoft 365"
-   ]
-  },
-  {
-   "id": "7b40ebdd8420",
-   "title": "Kendra Wilkinson Shares Why She's Happier After Leaving Reality TV for Real Estate",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUZ4YXF4aDRYQjlaT3JieUFHel9qeEdUYk0tWmlLeUh2TVZLTkg2NldkSW9CcEhnRFBUWmZyS0thZWtZMURJajcxQkhNSDZPbW9vbWRSby1zZ3RpdEw0TnVlV2RaNmhYX2VjaVFDTVZyU3RMUU1GS0xPNEdfOS1saWM3bW00QUFjTG4tOG9ER0FJRUJobFBvT2xrdEtCV0VON21TYmZfcnA4Z0pyYjJfUlhtMA?oc=5",
-   "source": "Yahoo",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-01T00:20:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "37322781b198",
-   "title": "​Man Arrested in Chhattisgarh for Rs 45 Crore Forex and Real Estate Fraud",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFRvaXdZamhib19hSElGNkotTzRhejM2WGxCeVlDY0xONXpreHdwb2tGRkx3U0lnR2xTMG8yblVlWlJ3VUlOOGY3WmxJYUVwYlZsb1J5aWVnaG9IQVhOQmI4eDNIQU9VQlEwUXVOYUxYeWYyNVhIcTZ2OHBhQ1hkTE9rYTFUNUltdk5wZ083cUJKTUdla3c?oc=5",
-   "source": "The420",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-01T00:05:08Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "cdfa4e86dec1",
-   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-30T23:16:29Z",
-   "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "baac7fb13ae4",
-   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-30T23:02:20Z",
-   "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "20a4663b755e",
-   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-   "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-30T22:09:52Z",
-   "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
-    }
-   ]
-  },
-  {
-   "id": "9942e1b810c0",
-   "title": "Property flipper's complaint about real estate agent fails",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmw0MWo3aHQ3ZHpHeHg1QkEwR1lkdk4tRXBTdlhvb09SbGZSVXREamtERVplZ3ZHVkJPenBua01rRngyai1EZUJkVjYtZ2hBX29tV3ZwSjNwcnRpaUhORUd2VmVVRjFwem1MUHhqa250VzJZZWk1R3NYNl9XVVo2U3RoeUszR3NzZ3FJOXVyRF9lOEgzOVExUjkyN3NrcVlRaURkcQ?oc=5",
-   "source": "RNZ",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-30T22:02:22Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "b38eb23ba893",
-   "title": "PMB Real Estate Services and PMB LLC Data Breach",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaEFuWFhMd0hoN2MxOGY4S1lLTEFKNHZUR2RmTWFCeFVyN240aU1XTGw3X2dRdGtkcFFhckNaYUk4Y29US1I4QUJTSjhmNEZGSnVycU0zNWszVjdQYVU5SURkaU0zN21YVDE1Y2ZvdkRRUUZEUGRyNFduUFl2VlFIWDhyUmE0NXFNWFE?oc=5",
-   "source": "Federman & Sherwood",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-30T21:33:19Z",
-   "summary": "",
-   "score": 14,
-   "tags": [
-    "Real estate",
-    "Data breach"
-   ],
-   "why": [
-    "Real estate",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "3499b594ddbb",
-   "title": "Korea Real Estate Marketing Association, Hanyang Cyber University Sign Industry-Commissioned Education Agreement",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tOVhqNFdOVTZxeDQxclZUZzFHRlJIYXRRUDNiamNTM0lULXJRYXJXR0tUUUxwVFZjTUkzb3p0YjRYZWpNN1pLTGItcV9IdzVZSUljYVJidEFpcVhMQXNsUFQ5RzA?oc=5",
-   "source": "아시아경제",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-30T21:30:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "54d68ac6d42f",
-   "title": "Turnitin confirms student data exposed in education platform breach",
-   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-30T21:26:26Z",
-   "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "5b29f335800f",
-   "title": "The CISO's Evolving Role: From Risk to Resilience",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-30T20:48:18Z",
-   "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "673003d00dda",
-   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-30T20:18:59Z",
-   "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "38a82187e218",
-   "title": "Wolters Kluwer investigating ‘potential’ cyber incident following ransomware claims",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU1pLTkJrU2U4akZnOHByMXhtR1JyRmZEM3BkM0MtdGE0Mnpfa0s5anNBQ2pFUll4bmJBd2V6QkdOOXB6RFJCbFBHeFV4b053d2s3WmxkQXRCX1BmcFczRExadmZvUmRGdkV2MGFYSC12aklEVTN0NEhMOXhZUDFURnRNY2gtS3g5RHZKSGJuVmtvUC1QdlVqMDRsV0pmb1dNeXpNa25WcGVjOFBHUFlPbW9kZ3dQb0IwSDhxNWNhMTVYbFJYV3NBamRJcG05Ujg?oc=5",
-   "source": "Accountants Daily",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-11-30T19:51:22Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ],
-   "also": [
-    {
-     "source": "Cyber Daily",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRldPQlozVDB5TGlYbmF5cExaMENIanloUkszTWVLeF9PN3JoT19sMU8xeDFrblJXMXNPZlJtWW5ZcDIzOTJvRzVJYi1aODM3ZG9NU1B2VEN3YTVkalJpb1MtNWs0ZjNpYXdvUmFiSlhrSnJtNWVuUG1acmZSY19TR3pvRTItSF9SbUVfQUE4QTFTR0hPbmxKV0E5czFFS0hvc29PU0NlMzB5dHNydnpkMEpHWU1jZ1ZpU2RpUnVsUDNQS0pTQ1pwa09qTjM?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "7ff1590fc720",
-   "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
-   "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-11-30T19:15:23Z",
-   "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "fe5e955290a4",
-   "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-30T18:38:45Z",
-   "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "7813c8af0ad2",
-   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-11-30T18:27:07Z",
-   "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "Identity"
-   ],
-   "why": [
-    "Data breach",
-    "Identity"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
-    },
-    {
-     "source": "The Standard | Warrnambool, VIC",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNy0zQmtSVE9ocnBLR1pMTXBGcXFhSjN4VEVSZU9XcVdCOTBkNi1rWjlXaXpJVHZsQkJMeWI3eklSOGhlbkc4RnpvLUc4ZGl0QXJHa2NsVW44VWZZM3FjYXhFRXRrWUVwMjRYSThLZVhOVkxlaG5DV3NST0htdEh1dS16SFlWUDJxN29kbEU5QVdMRXQ3ejZZ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "b4b4304da442",
-   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-30T17:53:41Z",
-   "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "b289b084b405",
-   "title": "Any Dexus breach of APAC deed can’t be sheeted home to REST, court told",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX01YbzFrZWZlNklqU3d1WVF3cUlRSzRtT3NnMmpfQ3dsLTlHZ0NfbEIzRUJsX3htMWhMRGJQakhOc2U2U244NF9DUmxCMnVIYWtpdzhwcHlEZ0tYdW50TVlTMnBPZnUteWpOczZsR2ZfanY1SGhOalhHN3VENjdfZWRDV3RpYUVRbXYzY09La3lLcXc3NHZTU2U0M0pNOEk?oc=5",
-   "source": "Lawyerly",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-11-30T17:49:10Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "b1fc74a6628a",
-   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-30T16:38:52Z",
-   "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "29b054e24c46",
-   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-   "link": "https://isc.sans.edu/diary/rss/33556",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-11-30T16:34:34Z",
-   "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code:…",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "852a324e96ef",
-   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-11-30T16:20:14Z",
-   "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-   "score": 5,
-   "tags": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "why": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "epss": 0.4722,
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
-    }
-   ]
-  },
-  {
-   "id": "caa96ee1b481",
-   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-11-30T16:02:56Z",
-   "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same…",
-   "score": 10,
-   "tags": [
-    "Data breach",
-    "Identity",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "Identity",
-    "SaaS / cloud"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
-    }
-   ]
   }
  ]
 }
