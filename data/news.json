@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-11T09:20:02Z",
+ "generated": "2026-12-11T10:54:56Z",
  "sources": [
   {
    "name": "ACSC Alerts",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "name": "ACSC Advisories",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "name": "ACSC (via Google News)",
@@ -28,19 +28,19 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -100,11 +100,96 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "5d221824c4b5",
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-11T09:34:17Z",
+   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+   "score": 6,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+    }
+   ],
+   "epss": 0.0249
+  },
+  {
+   "id": "b002b83678ac",
+   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-11T09:33:14Z",
+   "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
+   "score": 6,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "71838daf4667",
+   "title": "Further critical vulnerabilities in Microsoft web applications",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1U5Qi05UGxnMGNxTlItRWw4dHhtUm81ejlscTl4TERyakRFd2JZYW5UdXZscjIxR2hiV2dEVXUwNlU3a2tPY2RaUlJEdllZTzNCV19aajJYOFktYjY2UU5ndHphclB3MS03RDdYLUNhaUMxUnZnRmF4ZVdTZmZSa2FvRWZHY25jRV9uTW1xWkRhd0t1RzZlYg?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-11T09:25:16Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
+   "why": []
+  },
+  {
+   "id": "1108d4cb65c7",
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-11T09:19:37Z",
+   "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG)…",
+   "score": 14,
+   "tags": [
+    "Actively exploited",
+    "Microsoft 365",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Microsoft 365",
+    "Edge devices",
+    "Vulnerability"
+   ]
+  },
   {
    "id": "8acc024b0ec9",
    "title": "Australia data breach: Shares, corporate Australia rocked by horror week of hacks",
@@ -204,6 +289,27 @@
    ]
   },
   {
+   "id": "772b5ec84aa8",
+   "title": "CI-ISAC warns of escalating cyberattacks on Australian critical infrastructure as AI tools boost breaches, ransomware threats",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNDlUMnhUYW5qSjgyNVRqWXczNjduWnN3MjdFakNaRVc1clFZZUptbzdzaWk0ei14VWJ5c3VGTHEzWVVVUFJyak9mUlRjZlFzcWRWdEFNcUdSQXhONklpWEVXel9pMER3a2g4N0lBcXpBT0JCYjhIc19kMVlpcnEtdS01aTFGVjNWOUdua2g2UDVhaFVDYURDSE5EaWg4TFg1ZmhrUUxhME8wc2IxYWFYbThNUXdpSlFpQ2dBX2pQNERJX1ZDZXdPb1VSUktnRWo2RXJ3TnN5dFo3ZS1SY29KVERQckZXdVF1QWY2UndiejcyUlkzZWhVT3ZrZk9feHZPaG92dXNQMA?oc=5",
+   "source": "Industrial Cyber",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-11T06:39:34Z",
+   "summary": "",
+   "score": 17,
+   "tags": [
+    "Australia",
+    "Ransomware",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Ransomware",
+    "Data breach"
+   ]
+  },
+  {
    "id": "7a2c7fe020c7",
    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
    "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
@@ -214,21 +320,6 @@
    "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes…",
    "score": 0,
    "tags": [],
-   "why": []
-  },
-  {
-   "id": "71838daf4667",
-   "title": "Further critical vulnerabilities in Microsoft web applications",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1U5Qi05UGxnMGNxTlItRWw4dHhtUm81ejlscTl4TERyakRFd2JZYW5UdXZscjIxR2hiV2dEVXUwNlU3a2tPY2RaUlJEdllZTzNCV19aajJYOFktYjY2UU5ndHphclB3MS03RDdYLUNhaUMxUnZnRmF4ZVdTZmZSa2FvRWZHY25jRV9uTW1xWkRhd0t1RzZlYg?oc=5",
-   "source": "Cyber.gov.au",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-11T06:33:07Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "Australia"
-   ],
    "why": []
   },
   {
@@ -356,6 +447,12 @@
    ],
    "why": [
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbW1zWlUzZnpGa1hNQnNKaFJIQXBCWThUd3ZkbnJhTmVzMjlldjlCRDlkY1dPU0JKZmlHV2FJWWxyaWVyLWhPQkJsRUVYSHQxYVBUWHF6T2V3OWllQk1DVk9lcDVkMW9NMDFVcG1zbWJwMktkQVNJWXpjZHV0bHBLUlZFMC1NS2NJSV9BQmJLUDc1dHE4QkZudm1vSmJrS0xUbGxlRUdSUzY1UVE2OU11NjUxMTFfb0I5WUdLemROaW1saWZh?oc=5"
+    }
    ]
   },
   {
@@ -748,6 +845,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
     }
    ]
   },
@@ -1362,32 +1463,6 @@
    ]
   },
   {
-   "id": "d9556e38583a",
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-10T06:25:53Z",
-   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI…",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "epss": 0.0249,
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
-    }
-   ]
-  },
-  {
    "id": "3fe33f3d370d",
    "title": "Dream home, fake deal: The TikTok rental scam that spanned multiple states",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUjZYYVRWZjFnTlpaWEZwTm1tM21zbmhrSGVobGJFVTBsS0xXaDFLTmcxNThVLXVUYU16Y0Z5aWgwLXBKQUFSNkVZc1k1cDM2cUFVc21MR3JrQXI4VGxLUUxsNzBvZG9LNklQaXVNM1d6TFNQNXpoUUpSVFllMDlmeGI3aGRaRS1pVzlmMFBOYVdqek9IeGd4bWpjdmIxNlY4dlF1V0laQjdzRE9xY1ZrTnlUUV9CaWFiMHdR0gHDAUFVX3lxTE4tUDZad1k1Rzg5WExMc1lvbDBYMVJzRXlGUXhGdUFSUTRMcUVwNmxrSV9aRVZ6Vmt3NGZ3U0t0T3J3N3lOdDJwNmRJSFdGNzlIc0lMSVNIVUp3R3NhdGt3QTVkR1k1RkZrLW9NZGhmLWZWZUZJNW1zdXlaMTNsX1VxQ01wbDg2TzVtWkVSdTNmTXdXaDA2TU5UVU9nbXBFbWJIMkZvRmk0VDFSUzJTeUxUUjU1WDBtOVlnNHVMZjRBbjdMaw?oc=5",
@@ -1756,6 +1831,19 @@
      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
     }
    ]
+  },
+  {
+   "id": "39a3bbac228d",
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-09T15:41:45Z",
+   "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+   "score": 0,
+   "tags": [],
+   "why": []
   },
   {
    "id": "3d7622148349",
@@ -7220,94 +7308,6 @@
    "published": "2026-12-01T13:13:06Z",
    "summary": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries throughout December, in addition to the usual diaries dealing with…",
    "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "574375ba0b11",
-   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-01T13:08:08Z",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
-    }
-   ]
-  },
-  {
-   "id": "31d74a7dcc44",
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-01T12:36:27Z",
-   "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today…",
-   "score": 8,
-   "tags": [
-    "Phishing",
-    "Identity",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Phishing",
-    "Identity",
-    "SaaS / cloud"
-   ],
-   "also": [
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
-    }
-   ]
-  },
-  {
-   "id": "bb161343e765",
-   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-01T11:56:28Z",
-   "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-   "score": 7,
-   "tags": [
-    "Microsoft 365",
-    "Identity"
-   ],
-   "why": [
-    "Microsoft 365",
-    "Identity"
-   ]
-  },
-  {
-   "id": "ed5681c5ccc0",
-   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-01T11:33:30Z",
-   "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining…",
-   "score": 0,
    "tags": [],
    "why": []
   }
