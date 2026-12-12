@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:50:36Z",
+ "generated": "2026-12-12T22:14:57Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,19 +22,19 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
@@ -45,9 +45,9 @@
   },
   {
    "name": "iTnews Security",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "CISA KEV",
@@ -105,6 +105,256 @@
   }
  ],
  "items": [
+  {
+   "id": "b79af1151ed4",
+   "title": "UK Atomic Energy Authority Hack: Can a Public Body Rely on National Security to Withhold a Breach Notice, and What Can You Claim",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTItVWVaRUs3d2E3U2QzZmhHZldLdzFQMGJBdmRzOHlkdHowNDZURTd3TkhhUHlrN1NMM25GcXFobDhwV0g3NjlBSmRXbWF3UXJ6NDhvN0toYTBlWGVfRU1BSEJjMkRoT2lxRE1RaWdISVhCaVMzUThIcFFiYUtBNjAwQlZWWVhCX2lGcXhLMV9oRWNlN3Bfd094NkRMQVBDUERYSmpiQUpmcFF5MWk4?oc=5",
+   "source": "Hassan KOHEN",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-12T19:34:06Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e1bab10cd0be",
+   "title": "Could Australia learn from Korea's approach to commercial data breaches?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2lCb1RQcVNhZWoySUFsVUpRMGtsMHNvQTllVV9aOHktbklYR05iN2VYSVV6XzFkeERxbG9iSjlla2dQYV9LSVhkSWR1N1hBcE1xRllpdzhfQ29VVk51VWU2dThsdnRPRnFnUFE5Y0RVOUVBdUxYMDFFMGNjcnhoa1diWWRnS1lmMmFjNE52T3VGS2RqTWZudg?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-12T18:53:28Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "d39a5d4bbfae",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-12T17:50:56Z",
+   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "eb2a7f886e20",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-12T15:16:54Z",
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "score": 2,
+   "tags": [
+    "SaaS / cloud"
+   ],
+   "why": [
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "45b7d51f5c3c",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-12T14:10:19Z",
+   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+   "score": 2,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "e19495af75e2",
+   "title": "Woongjin ThinkBig suffers data breach, 5,294 AI Speaking accounts confirmed affected",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HREFLalZzVXdlV2RVNnhzYkJVWlJsbXJ3eUZjcUpnQnJUWnJnQklZcjBQRV9sakpYRUdkdklReUZXNE1jODlFb2RwRXpfdFNiMTNqTTd1WVZlV1U0ajRoNklR?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-12T12:00:06Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "eb9f99f2e292",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-12T11:48:35Z",
+   "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "33d827a64531",
+   "title": "Pulmuone suffers data breach of 570,000 users… 390,000 are dormant accounts",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ia1Q3RXIxTWF4WHhFdEJ0NWRybTl6NlhNNzFHVUlIMDFHTGVuMlJkbVlVOFNjam1ZOWhaZC0xR0xHdWxfVnlMbDM0cnpRVUwwVEtUX21UUm5CX2pXNjV3Q3RB?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-12T11:40:04Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "c0ec1decfe6b",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
+   "source": "BBC",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-12T11:14:55Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    }
+   ]
+  },
+  {
+   "id": "7cf7f70e9591",
+   "title": "Pulmuone data breach affects 570,000 customers, including apartment entrance codes",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lOTU4UENYRmp2bEtIY3JSaTZuNXVuQmpHOURKc2txZDV2X2hjblBOSzVHZ0VVaWRtV3FrT2NKWWgteldZYU1WWXczZ2pGeGJXUmxhUENHc2xUQ21tREVScW13?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-12T11:10:04Z",
+   "summary": "",
+   "score": 11,
+   "tags": [
+    "Microsoft 365",
+    "Data breach"
+   ],
+   "why": [
+    "Microsoft 365",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "9fa454409913",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-12T10:53:27Z",
+   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported…",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    }
+   ]
+  },
+  {
+   "id": "a998381d83f7",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-12T10:10:06Z",
+   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the…",
+   "score": 4,
+   "tags": [
+    "Identity",
+    "Vulnerability"
+   ],
+   "why": [
+    "Identity",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+    }
+   ]
+  },
+  {
+   "id": "0bfc6bbd4394",
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-12T10:06:50Z",
+   "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "d304b035c868",
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-12T09:44:28Z",
+   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
   {
    "id": "95c5db7e4091",
    "title": "Wizz Air confirms customer data breach following cyberattack",
@@ -176,29 +426,6 @@
    ]
   },
   {
-   "id": "c0ec1decfe6b",
-   "title": "Ryanair reports data breach affecting 500,000 passengers",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
-   "source": "BBC",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-12T00:28:04Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
-    }
-   ]
-  },
-  {
    "id": "ef59e3cc8c3b",
    "title": "Microsoft Patches Second Critical IIS Zero-Day in Days as NemesIIS Exploitation Surges",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGxPODJSbDVwT1lCMkRta1JiNEdCWlBDY29uOHF4bHE0VUF5LVplWTVxSFBOTEk0Q3o0UnE5bUdlbXF5VVk4UFNITlNmbjExcjFUNUNNNUNQQUhQalNDald5czNWd3J4bjBKWDJDRDV1Nm1DemxEOGRUYmJIN0VVdEVHeFJVRUgwNVNENnE5YWo3V0FfVXBnSHZFQmFYU2JkQ0xfNm5fZmNuemtoMUQ2SWU5TnZ1Zw?oc=5",
@@ -216,68 +443,6 @@
    "why": [
     "Actively exploited",
     "Vulnerability"
-   ]
-  },
-  {
-   "id": "da14fd789519",
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-   "source": "Microsoft Security Blog",
-   "feed": "Microsoft Security Blog",
-   "region": "Global",
-   "published": "2026-12-11T21:40:18Z",
-   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and…",
-   "score": 7,
-   "tags": [
-    "Microsoft 365",
-    "Vulnerability"
-   ],
-   "why": [
-    "Microsoft 365",
-    "Vulnerability"
-   ],
-   "epss": 0.9999,
-   "also": [
-    {
-     "source": "ACSC Alerts",
-     "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework"
-    },
-    {
-     "source": "Cyber.gov.au",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmpLRVIxUHl0WnpDTjZXazdEWGFNeXI1ZnVzbTJKZmpjU0xIcWFzNG5mYjluWGZDVlFYMmlpdk1kUzNoYXpicktmQk1pekpOc3lNZ215WkJPaFJLVUc0SDc4THh2QTR2dkhUMGszVnRqMkIyaDd6akFCbmNPMnJ5UXA2WTN1OFU?oc=5"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
-    },
-    {
-     "source": "SANS ISC",
-     "url": "https://isc.sans.edu/diary/rss/33600"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
-    }
    ]
   },
   {
@@ -332,6 +497,23 @@
    ]
   },
   {
+   "id": "2c1a53c93ceb",
+   "title": "Huntington investigates claim that hackers breached systems",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeElZdXFLMU5QLXN4Wk84MFgxcW10cTVqajh5enFyVTJsUWRNN2tMQUlyVDBHeXUzMmJWNU5yNi1VMTFRTXREX0dpMVA1OHJWampUVlJHbVZPU01XUi1vS29yVVZPTGZMMFZQaDBjTUtDUnNtYVdOekFTY2RkS1RTNnB1eXdUZ3FTZXNack9TbzlYR0ZrN1N2UGxNdEtnU3NQU0NQWDcwTERNMG9iTDJ3?oc=5",
+   "source": "Yahoo Finance",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-11T19:22:09Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "b639bf07d008",
    "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
    "link": "https://isc.sans.edu/diary/rss/33616",
@@ -343,23 +525,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "cd1b6540d11a",
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-11T18:26:41Z",
-   "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
   },
   {
    "id": "9a083be75ede",
@@ -1002,6 +1167,68 @@
    "why": []
   },
   {
+   "id": "9675ffafb6da",
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-11T05:03:54Z",
+   "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path…",
+   "score": 9,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "epss": 0.9999,
+   "also": [
+    {
+     "source": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+    },
+    {
+     "source": "ACSC Alerts",
+     "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework"
+    },
+    {
+     "source": "Cyber.gov.au",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmpLRVIxUHl0WnpDTjZXazdEWGFNeXI1ZnVzbTJKZmpjU0xIcWFzNG5mYjluWGZDVlFYMmlpdk1kUzNoYXpicktmQk1pekpOc3lNZ215WkJPaFJLVUc0SDc4THh2QTR2dkhUMGszVnRqMkIyaDd6akFCbmNPMnJ5UXA2WTN1OFU?oc=5"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+    },
+    {
+     "source": "SANS ISC",
+     "url": "https://isc.sans.edu/diary/rss/33600"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+    }
+   ]
+  },
+  {
    "id": "72ca50aec0b1",
    "title": "PREI - PGIM U.S. Real Estate ETF Latest SEC Filings",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rMVdmQ2l0cHpNVmFCOUxoNmE5VlR1SHpuQjdSOHcxbXJ5Y1QzYzdmRF9FNnRhaVoyLURmQml3N0xLOU12RFJhdXBEYTZ0UEZRUUdKUEhpTXFRZw?oc=5",
@@ -1157,7 +1384,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0233
+   "epss": 0.0462
   },
   {
    "id": "1d247ef6f4eb",
@@ -1176,6 +1403,12 @@
    "why": [
     "Australia",
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Hawkesbury Gazette",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0Y1QTlvcXBVd0VSUm9JT2xjSEd5REpXVnlDN1RhY3JLemJNYVp1QzJxV1Y3WU9aS18xM3N4cW5tcWNCSWtmVElWcUFQTGpFdWpLNjNMZTJWZ3NrZ0h1dFFMc1VlS2lOLTJnS21ycmluaUZuUUFBdXNrdnhrTXZ1TXBEWDhkR0k3UXdXZkwxUFFzSlZEaEtFOUVWdHVOb1Z2Tnc?oc=5"
+    }
    ]
   },
   {
@@ -1621,7 +1854,7 @@
     "Vulnerability",
     "AI threats"
    ],
-   "epss": 0.0036
+   "epss": 0.0066
   },
   {
    "id": "9c18d4527532",
@@ -1823,8 +2056,7 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
     }
-   ],
-   "epss": 0.0997
+   ]
   },
   {
    "id": "3a36a5cec09b",
@@ -2191,7 +2423,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0948
+   "epss": 0.5547
   },
   {
    "id": "74106d7b090b",
@@ -2208,25 +2440,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "022dcbb71982",
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-09T23:05:10Z",
-   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
    ]
   },
   {
@@ -2985,7 +3198,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0036
+   "epss": 0.0066
   },
   {
    "id": "871b42cefa77",
@@ -7139,204 +7352,6 @@
     "Vulnerability"
    ],
    "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "67fd707758cd",
-   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-   "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-02T14:40:38Z",
-   "summary": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "75e691120ae1",
-   "title": "Mumbai Cyber Fraud: 70-Year-Old Charkop Real Estate Consultant Duped Of ₹9.65 Lakh By Fake ATS Officials",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcG5OZDhiYTFFVGl0cVItd0t1RWEzRVBQeGFrbDluSGt3QVg5ZlhFYUtDaExpUm1IOVBmNUtLN2pPaTBYZVotN2NGZmJycFVYVVBIelQxeW1sZWpUYW5QLUVwWVdfdzdfcENDbVc5QkNacERCWF9aZ0UxMjdrTDBITHBNYkJQRm9ZV1F4YVNYdGtLczZrZDFISWx0NkkzdjRJaUpJb0hJMDEwejd4ZzR2Sk9RU1hnWFVLR1BlYnFieWNNLVdDazU4blRBUzRVcmgybEVyUC1ETDJ5ZHJu0gHcAUFVX3lxTE1wbk5kOGJhMUVUaXRxUi13S3VFYTNFUFB4YWtsOW5Ia3dBWDlmWEVhS0NoTGlSbUg5UGY1S0s3ak9pMFhlWi03Y0ZmYnJwVVhVUEh6VDF5bWxlalRhblAtRXBZV193N19wQ0NtVzlCQ1pwREJYX1pnRTEyN2tMMEhMcE1iQlBGb1lXUXhhU1h0a0tzNmtkMUhJbHQ2STN2NElpSklvSEkwMTB6N3hnNHZKT1FTWGdYVUtHUGVicWJ5Y00tV0NrNThuVEFTNFVyaDJsRXJQLURMMnlkcm4?oc=5",
-   "source": "Free Press Journal",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-02T14:28:59Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "2b5083e27f04",
-   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-   "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-02T14:24:38Z",
-   "summary": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "0a4af33cd424",
-   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
-   "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-02T14:00:00Z",
-   "summary": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "a04bb0b61fc4",
-   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
-   "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-02T13:59:24Z",
-   "summary": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "fd9d3b0cf7e4",
-   "title": "T'order suffers customer data breach: store names, table numbers, and visit times leaked along with phone numbers and usage duration",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tTXdJY0M0OVRlZjdYNTdqWXNfZUc1eVNwb1o3U0Q4aTl3RXplcjZrX0ViUWJFVHlGWEZBcjF5T0hGQ1FKSDNYR3g2N29HQmdJWTlQSXFVOWxJMmpvSW81YXVn?oc=5",
-   "source": "재경일보",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-02T13:35:03Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "c0a83b342145",
-   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-   "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-02T13:11:38Z",
-   "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "40686c8f4e18",
-   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-   "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-02T13:05:42Z",
-   "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
-    }
-   ]
-  },
-  {
-   "id": "300cf7f6aedd",
-   "title": "8 Best Cities and Towns in the U.S. for Baby Boomers to Live, According to Real Estate Pros",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEQyb0lydnpKX19PUTZIYmFHZUgyOUN2RDIxQ1dlYUZnVl9aUkhLSFRtWGdZTXVqeHlKRGdwcUNnVUx4TTVHUXJNOVIxc19rN2doVUJIN3RSMUUxWVFPVVA3SUZXNGRYOUZGUVdKWVBFWDJycnUyRjM2VEpQNm9UVTh3YVc?oc=5",
-   "source": "Travel + Leisure",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-02T12:05:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "3180034d6b60",
-   "title": "AI and the future of cryptography",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RNE5LQW13TjJpbXQ0dl9SY0s4anRzVktlNnpTeUZRVi1CRE1qVzBKYjlkM3d5RWRIQnZoU0hGTlBsM3NEdHNROGVrc1dlbnJrQW1keU83VnA1UThabjZDc2pzQTM1djF5cTdkUzlmck0?oc=5",
-   "source": "cyber.gov",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-02T12:00:00Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "Australia"
-   ],
-   "why": []
-  },
-  {
-   "id": "7aac28617850",
-   "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-   "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-02T11:33:56Z",
-   "summary": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
-   "score": 3,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "f7c4262e9548",
-   "title": "HPE warns of hardcoded credentials in Networking COP platform",
-   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-02T11:31:04Z",
-   "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
-   "score": 4,
-   "tags": [
-    "Identity",
-    "Vulnerability"
-   ],
-   "why": [
-    "Identity",
     "Vulnerability"
    ]
   }
