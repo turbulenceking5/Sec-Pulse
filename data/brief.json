@@ -1,15 +1,30 @@
 {
- "date": "2026-12-11",
- "generated": "2026-12-11T09:20:14+00:00",
- "title": "Sec-Pulse brief - Fri 11 Dec",
+ "date": "2026-12-12",
+ "generated": "2026-12-12T09:50:46+00:00",
+ "title": "Sec-Pulse brief - Sat 12 Dec",
  "items": [
   {
-   "id": "8acc024b0ec9",
-   "title": "Australia data breach: Shares, corporate Australia rocked by horror week of hacks",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYTNTZGNuUVBNc3NmY25tckZTN3MtSkpSNHkxM0JBMnhZUVU3Mjh5eFhKdjRvQm9xMUhtR1d4UllhbGVjby1wTlBSNG50M0prb011VVh0UWM4cmEwdU1aSWlpRjRyQ29hV1N1MjJxdndKWUFIVE45QTJsdk95eV9DaDdLS2xFZzAyclFpVVo5VkdFaHFneThBdFVqYlZscXdHMFZTak5UYW5DNHRZd0F1bnUyTGZLeTZGZXUtbUNPUlJCRlU?oc=5",
-   "source": "The Nightly",
+   "id": "772b5ec84aa8",
+   "title": "CI-ISAC warns of escalating cyberattacks on Australian critical infrastructure as AI tools boost breaches, ransomware threats",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNDlUMnhUYW5qSjgyNVRqWXczNjduWnN3MjdFakNaRVc1clFZZUptbzdzaWk0ei14VWJ5c3VGTHEzWVVVUFJyak9mUlRjZlFzcWRWdEFNcUdSQXhONklpWEVXel9pMER3a2g4N0lBcXpBT0JCYjhIc19kMVlpcnEtdS01aTFGVjNWOUdua2g2UDVhaFVDYURDSE5EaWg4TFg1ZmhrUUxhME8wc2IxYWFYbThNUXdpSlFpQ2dBX2pQNERJX1ZDZXdPb1VSUktnRWo2RXJ3TnN5dFo3ZS1SY29KVERQckZXdVF1QWY2UndiejcyUlkzZWhVT3ZrZk9feHZPaG92dXNQMA?oc=5",
+   "source": "Industrial Cyber",
    "region": "AU",
-   "published": "2026-12-11T08:56:56Z",
+   "published": "2026-12-11T06:39:34Z",
+   "score": 17,
+   "tags": [
+    "Australia",
+    "Ransomware",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "0cfc15d52669",
+   "title": "Cyber attacks cause mass disruption worldwide as more Australian companies breached",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb2R2R1d3am9kbjNUdy1hWUN3ZThvaWxpajlFMjlXdXFBTkdEbXRIU0R5Q3VCdUxhTzU3eGJYYkpxN2lIcHptbG9iVUU1V0t1LTBUckV3RUhyS1NJVkgwZkI4ekpfUXlZNVhKNEx6Vk84VUw0djZNY0Fkd1VqcE5fVkwwTDFEZmpxSGJMekJYN1k5VFE0OVhaMFA3VlY1VmE5MGlHeFUzVnJqQTVoSEdjMGt4emRncjdCcUtPS2V4d01FZXJFeG5QWQ?oc=5",
+   "source": "SBS",
+   "region": "AU",
+   "published": "2026-12-12T02:32:12Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -18,71 +33,58 @@
    "summary": ""
   },
   {
-   "id": "6583208de90d",
-   "title": "Australian Businesses Targeted by Fake Microsoft Teams IT Support Calls · cyber.hendryadrian.com",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1PY0FMSnJWN2N6VjFiM3pnOWtpY2pCSHVSZGtfSENvbXBYRzN2aXVPV3V1MDdHTGFZMG1v?oc=5",
-   "source": "Howl.Link",
-   "region": "AU",
-   "published": "2026-12-10T14:43:21Z",
+   "id": "1108d4cb65c7",
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "source": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-11T09:19:37Z",
    "score": 14,
    "tags": [
-    "Australia",
-    "Microsoft 365"
+    "Actively exploited",
+    "Microsoft 365",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG)…"
+  },
+  {
+   "id": "ef59e3cc8c3b",
+   "title": "Microsoft Patches Second Critical IIS Zero-Day in Days as NemesIIS Exploitation Surges",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGxPODJSbDVwT1lCMkRta1JiNEdCWlBDY29uOHF4bHE0VUF5LVplWTVxSFBOTEk0Q3o0UnE5bUdlbXF5VVk4UFNITlNmbjExcjFUNUNNNUNQQUhQalNDald5czNWd3J4bjBKWDJDRDV1Nm1DemxEOGRUYmJIN0VVdEVHeFJVRUgwNVNENnE5YWo3V0FfVXBnSHZFQmFYU2JkQ0xfNm5fZmNuemtoMUQ2SWU5TnZ1Zw?oc=5",
+   "source": "news.lavx.hu",
+   "region": "AU",
+   "published": "2026-12-12T00:07:57Z",
+   "score": 12,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability",
+    "Australia"
    ],
    "summary": ""
   },
   {
-   "id": "1d247ef6f4eb",
-   "title": "Can you sue over a data breach in Australia? Yes, but a class action or OAIC complaint is likelier",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFotVXdWaVo4a1MxMV9nOGZtejFweG9TY2VxaEZRekxTczVkUnVjQWhQSVJXTzR1eGo3aHBRWEhlVWZERVhfRE1OV2F5U1QzSHZnZ2pBWDczOG9ZOUNrUWVlNHRpVDdYdi1UeW1oWDdFWmd3OUY3dXdDYjhadlEybEV5RTl2WlMzYzRWbVBHZDBqb05uTF9wNlFxRFM4TTg1Vnozb0VUa0d1VUVJVU9ybmFSeFhFT0s0cXBOU2RveW1EUQ?oc=5",
-   "source": "Nacionale",
+   "id": "9196394e2bec",
+   "title": "Thai ‘suitcase murder’ trial begins; Woolworths cyber attack; Australia Post data breach",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUkl3OUV2YTNQaENhYlREZnlKTklPcmtRanhaWU9CUU9JNHVTTnlMZmUtanB1YWU1UnVzMmR0eWVkY25kd3ZSQjVJRlpnc05ydWRWMGt4Qmktc0xJLUI5WUpyRmpBemNWRUktOUZGR0owSjVRQTdvVFBMZGxuWnk0Z3UxRTEwVFUwaURYM0R2SVFnNUhrWm1MTENiQ2dseWlJZTNIN1NGa21HU2VyTGxMdklxbEdGYjREU3NKVURpNENCNzVmOUF0bUNSZXo4dw?oc=5",
+   "source": "7NEWS",
    "region": "AU",
-   "published": "2026-12-10T23:37:16Z",
+   "published": "2026-12-11T09:18:09Z",
    "score": 13,
    "tags": [
     "Australia",
     "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "2a67482d8c89",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "source": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-10T23:15:51Z",
-   "score": 13,
-   "tags": [
-    "Ransomware",
-    "Data breach",
-    "Identity",
-    "Edge devices"
-   ],
-   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]"
-  },
-  {
-   "id": "df3641b2da6e",
-   "title": "Australians urged to update passwords as wave of cyberattacks sweep the nation",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFVDT2k2VF85bzJENjdqQlFVQS03ZlVFQmFxc09mdjBwcWtnSTgtazFrM2Jpbk9aUnZsWmgtdWlJUUQ3VzF6MkQ3UlNxVEZ4QnA2R3dPZGlLdW9tR1V3M0hrbnJpOXZkbXBqcTBLTkM0dzQzVGEtZDkzY2Q3d1lMVEctemt1aXVUMVhqaWZFRmtFeWNRd3RzUEtBeHRHbm5WY3l5cUVDSS1zN05JMG9tTjdLLWpmNFFTMUxj0gHAAUFVX3lxTE1UWjQ5T25LSFMwMEJJbkdTQnlKU3hGdjlKVUNCMkNXQ3hYWTBWV21YUzEwMWtVYUJOS3ppY1FEYzNqR1VxYmdCemVvTlVsMG5QeEc3TUxKQlVVUmJueE1aRUtHaVZKV3ZuNlo2ZHYwTlF6N1RENzNtTGxHWjI3ak1xWmxxdmZNUGRfSXdCY24tSU1UU1RRTEFrOW5sVTdHb3hzNGtrNHBaOUtMVWNpNWRtQTJXSWtsQzk5WFpOZ1pkcw?oc=5",
-   "source": "7NEWS",
-   "region": "AU",
-   "published": "2026-12-11T05:55:00Z",
-   "score": 12,
-   "tags": [
-    "Australia",
-    "Identity"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 69,
-  "au": 11,
+  "recent": 49,
+  "au": 8,
   "kev": 0
  },
  "lesson": {
-  "id": "4.5",
-  "title": "Writing an incident report"
+  "id": "1.1",
+  "title": "Architecture concepts for analysts"
  }
 }
