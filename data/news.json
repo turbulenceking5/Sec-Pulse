@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T05:53:49Z",
+ "generated": "2026-12-12T09:50:36Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,19 +22,19 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": null
   },
   {
@@ -100,11 +100,28 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 27,
+   "count": 26,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "95c5db7e4091",
+   "title": "Wizz Air confirms customer data breach following cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGxwLXBrN0pnajZuRGR5TDBTZWN6cnZtNThjeDhMelJwbVN4T0FyN05OR1hKdnMtYWRNcVNuZUN2ZWxlNDkzTENBYWlwNGlwbW9Gd0RjeExZbnY5MkJxX2hWYXNGRGNQZ21VY2VVSVZ3b2h0OGdXQTJ3eWRjVV9GNWY5cmhkSmJxV0x2R0pQSkk3SnNyMW9kd21ncl9udWVGTmdlZjZjOEFTUlJNX19xVA?oc=5",
+   "source": "Arabian Business",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-12T08:38:39Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "48aed1f145d6",
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
@@ -142,23 +159,6 @@
    ]
   },
   {
-   "id": "530c061ea597",
-   "title": "U.K. investigates alleged breach of public figures’ passport data",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWRJcER2MjlqQUlOZTYxN2pXcFp1QzdaLWktOEdFX1VJUWl0MUJvOG01YXBMT2Jwbm9YMERzd0gwNDdfTHpEWllnWXo1cGR5N2RGUzY1am1ZMzlHMkwyNFVzQlVQNTFlemotM1Y2clVWaXBJbS0wamxfdDNwTE5NTjJKdFpFVzhoaERXWnl1M1BGSmd6ODlzQ2dtZ0pwQQ?oc=5",
-   "source": "The Spokesman-Review",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-12T01:19:57Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
    "id": "1604cc3ea5b8",
    "title": "Cyber security expert warns Aussies about dark web data leaks",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVmF5VWJDZlRWNGVMSXNmRjM2emtWX2Y2c3ZwbzlfclM0RkxlRlNsUlYzT21veC1fd1M3UWZHd1FRc3V4eE1LaWFjUUFzdlh2amRVLUs4RE5TMTdxMWl4YmFReHJxdmx2eEJnU0I5SU94T0NQbmJsWGlKV0UtOGRaa0J5VldRSGFHazdCYg?oc=5",
@@ -177,7 +177,7 @@
   },
   {
    "id": "c0ec1decfe6b",
-   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "title": "Ryanair reports data breach affecting 500,000 passengers",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
    "source": "BBC",
    "feed": "AU breach news",
@@ -295,6 +295,23 @@
    ],
    "why": [
     "Ransomware"
+   ]
+  },
+  {
+   "id": "530c061ea597",
+   "title": "U.K. investigates alleged breach of public figures’ passport data",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWRJcER2MjlqQUlOZTYxN2pXcFp1QzdaLWktOEdFX1VJUWl0MUJvOG01YXBMT2Jwbm9YMERzd0gwNDdfTHpEWllnWXo1cGR5N2RGUzY1am1ZMzlHMkwyNFVzQlVQNTFlemotM1Y2clVWaXBJbS0wamxfdDNwTE5NTjJKdFpFVzhoaERXWnl1M1BGSmd6ODlzQ2dtZ0pwQQ?oc=5",
+   "source": "The Spokesman-Review",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-11T20:59:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -7322,19 +7339,6 @@
     "Identity",
     "Vulnerability"
    ]
-  },
-  {
-   "id": "8448104dc2b8",
-   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-   "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-02T11:30:00Z",
-   "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams…",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
