@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:14:57Z",
+ "generated": "2026-12-13T07:39:48Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,19 +22,19 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null
   },
   {
@@ -45,9 +45,9 @@
   },
   {
    "name": "iTnews Security",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "name": "CISA KEV",
@@ -105,6 +105,92 @@
   }
  ],
  "items": [
+  {
+   "id": "56a924eb7a65",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-13T06:14:43Z",
+   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as…",
+   "score": 4,
+   "tags": [
+    "Phishing"
+   ],
+   "why": [
+    "Phishing"
+   ]
+  },
+  {
+   "id": "30e41c3660af",
+   "title": "Consumer Alert Issued After Smishing Scam Leads to 2.7 Million Won Loss",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUHNHZXZQTWltS1hNV1ZZc0Q1aDhEZ0l6NkdRMnN0eWpKMTM4OXBGS3Y0RnZseGE0RUlIRE94RUdEU3BWMkVZaU9BMnRzQlpkdW5NU0hQSklqQ2o2Mk1JUE1B?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-13T05:50:03Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Phishing"
+   ],
+   "why": [
+    "Phishing"
+   ]
+  },
+  {
+   "id": "9749d0405259",
+   "title": "Patch, unplug and report: Can business do what the government asks?",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSHVxeUdMSDM0bWJRVHlEYzBVenBzNjBITXYxZVJveDVEOUVaMFhYTEtQYldjWUN3a0llekc3U2ZVdjJNLTNHMkNVdTRkR0JhNnJ3TGlNRlhYWVBGZDlYMEE1SVExSkQtTldVckxLQ19Ma1UzOVE1ZEd6bHBxaXZYYUthMFd2MUpQMmJTc3ZERHh2UHhOWkFyNDRSOVFncm5NTHlYTXJMM00wdUdOdnppZmZEYXMzRE84Z1VV?oc=5",
+   "source": "SMH.com.au",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-13T02:30:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Vulnerability",
+    "Australia"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "c7134003d0d4",
+   "title": "DHL Contains Cyber Breach After Two Employee Accounts Hacked",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjQ2TlB5V3hzRkJlbXBDaEh2LXlveDM5VjFkeldyaUNGQXNPY3U5ODVBVnE5YkNmNThLcWZvTGRMQU5TYlRRVmJyeHRLT0taLTZUZ3FZRjU3bmxOVHJseG1KVGRpcUNONkI2RzZXQnRrR0QyTXlQSlFjaUpSQ3VTMzI3cUJDYmxKeDNjN2FGeWl1TUF3S3NOVnM4OTBCcTJjTFpKWDF3?oc=5",
+   "source": "Dosya Haber",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-12T22:52:43Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "eed8d83a49d6",
+   "title": "Deloitte Payroll Data Breach Exposed Staff Records",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XUVFzM1ZwTzdxZW1jTUFRZHNYbmN2ZWszMWZaSXJUTkNIMTdETmluZ1IxRkMtVzBHNWlfaUJnZGZfSEVTZG5aRVR1TVZzVkdqSEhUVXVtWDJESHZ4ZXZqMVlGU2FqNzk3dXgyQW5YOGotV3Y4OVRDOW1GVS1GZw?oc=5",
+   "source": "Briefs Finance",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-12T21:16:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "b79af1151ed4",
    "title": "UK Atomic Energy Authority Hack: Can a Public Body Rely on National Security to Withhold a Breach Notice, and What Can You Claim",
@@ -898,8 +984,7 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
     }
-   ],
-   "epss": 0.0249
+   ]
   },
   {
    "id": "b002b83678ac",
@@ -7251,109 +7336,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "eec77e5451bc",
-   "title": "pCloud confirms hackers accessed encrypted password vaults",
-   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-02T16:06:23Z",
-   "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "Identity"
-   ],
-   "why": [
-    "Data breach",
-    "Identity"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
-    }
-   ]
-  },
-  {
-   "id": "a3ec891cb2cd",
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-02T15:30:43Z",
-   "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "e304ac8342f5",
-   "title": "Supreme Court: A Lender Holding A Mortgage Over Landowners' Land Is Not A Trustee, And Cannot Be Prosecuted For Criminal Breach Of Trust",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPdnktRXJkV2RkWjRCeGRQVi1CQkVmZVI1ZmFIaXlBek81LVBGZTNLNVphVlFpaFc1QVAtTDJqZnctcUl6NUJuUExYVDM0MHZVMk5xRDBsUl9OMDBYZUg2SVJ5ZDhDeVlKdUY5Z0RHUUZDTjNLd1N1dXRibTgxQUJ2RUtNUzJzUWg0d0pqMzR2cXllcGlfS1ZZeUdsNXNZY3FzdTVuR2tCbjVPSUE3S2ZyLUpzM1ZQN05QVHdHRGU1MDlCN2N2VmEzRVZ2YzNzWHlfYmJRZmVRMUdwcHpOT1FPQnRXZ0FVWFVlb204aERadGpSSkh4alI1WDktNEpjWnRxV19JRHNqWHFUUlgzNzFWMmF2REc4TXFIekV2ZUotRklrVnAwTnE5bHUxMDhESmc?oc=5",
-   "source": "Legal 500",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-02T15:24:38Z",
-   "summary": "",
-   "score": 14,
-   "tags": [
-    "Real estate",
-    "Data breach"
-   ],
-   "why": [
-    "Real estate",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "90ac76e5f96e",
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "source": "Krebs on Security",
-   "feed": "Krebs on Security",
-   "region": "Global",
-   "published": "2026-12-02T15:17:48Z",
-   "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada.…",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "be34730964e6",
-   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-02T14:46:10Z",
-   "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
   }
  ]
 }
