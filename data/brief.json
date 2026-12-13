@@ -1,19 +1,18 @@
 {
- "date": "2026-12-12",
- "generated": "2026-12-12T09:50:46+00:00",
- "title": "Sec-Pulse brief - Sat 12 Dec",
+ "date": "2026-12-13",
+ "generated": "2026-12-13T07:39:56+00:00",
+ "title": "Sec-Pulse brief - Sun 13 Dec",
  "items": [
   {
-   "id": "772b5ec84aa8",
-   "title": "CI-ISAC warns of escalating cyberattacks on Australian critical infrastructure as AI tools boost breaches, ransomware threats",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNDlUMnhUYW5qSjgyNVRqWXczNjduWnN3MjdFakNaRVc1clFZZUptbzdzaWk0ei14VWJ5c3VGTHEzWVVVUFJyak9mUlRjZlFzcWRWdEFNcUdSQXhONklpWEVXel9pMER3a2g4N0lBcXpBT0JCYjhIc19kMVlpcnEtdS01aTFGVjNWOUdua2g2UDVhaFVDYURDSE5EaWg4TFg1ZmhrUUxhME8wc2IxYWFYbThNUXdpSlFpQ2dBX2pQNERJX1ZDZXdPb1VSUktnRWo2RXJ3TnN5dFo3ZS1SY29KVERQckZXdVF1QWY2UndiejcyUlkzZWhVT3ZrZk9feHZPaG92dXNQMA?oc=5",
-   "source": "Industrial Cyber",
+   "id": "e1bab10cd0be",
+   "title": "Could Australia learn from Korea's approach to commercial data breaches?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2lCb1RQcVNhZWoySUFsVUpRMGtsMHNvQTllVV9aOHktbklYR05iN2VYSVV6XzFkeERxbG9iSjlla2dQYV9LSVhkSWR1N1hBcE1xRllpdzhfQ29VVk51VWU2dThsdnRPRnFnUFE5Y0RVOUVBdUxYMDFFMGNjcnhoa1diWWRnS1lmMmFjNE52T3VGS2RqTWZudg?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "region": "AU",
-   "published": "2026-12-11T06:39:34Z",
-   "score": 17,
+   "published": "2026-12-12T18:53:28Z",
+   "score": 13,
    "tags": [
     "Australia",
-    "Ransomware",
     "Data breach"
    ],
    "summary": ""
@@ -33,58 +32,54 @@
    "summary": ""
   },
   {
-   "id": "1108d4cb65c7",
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "source": "The Hacker News",
+   "id": "7cf7f70e9591",
+   "title": "Pulmuone data breach affects 570,000 customers, including apartment entrance codes",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lOTU4UENYRmp2bEtIY3JSaTZuNXVuQmpHOURKc2txZDV2X2hjblBOSzVHZ0VVaWRtV3FrT2NKWWgteldZYU1WWXczZ2pGeGJXUmxhUENHc2xUQ21tREVScW13?oc=5",
+   "source": "재경일보",
    "region": "Global",
-   "published": "2026-12-11T09:19:37Z",
-   "score": 14,
+   "published": "2026-12-12T11:10:04Z",
+   "score": 11,
    "tags": [
-    "Actively exploited",
     "Microsoft 365",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG)…"
-  },
-  {
-   "id": "ef59e3cc8c3b",
-   "title": "Microsoft Patches Second Critical IIS Zero-Day in Days as NemesIIS Exploitation Surges",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGxPODJSbDVwT1lCMkRta1JiNEdCWlBDY29uOHF4bHE0VUF5LVplWTVxSFBOTEk0Q3o0UnE5bUdlbXF5VVk4UFNITlNmbjExcjFUNUNNNUNQQUhQalNDald5czNWd3J4bjBKWDJDRDV1Nm1DemxEOGRUYmJIN0VVdEVHeFJVRUgwNVNENnE5YWo3V0FfVXBnSHZFQmFYU2JkQ0xfNm5fZmNuemtoMUQ2SWU5TnZ1Zw?oc=5",
-   "source": "news.lavx.hu",
-   "region": "AU",
-   "published": "2026-12-12T00:07:57Z",
-   "score": 12,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability",
-    "Australia"
+    "Data breach"
    ],
    "summary": ""
   },
   {
-   "id": "9196394e2bec",
-   "title": "Thai ‘suitcase murder’ trial begins; Woolworths cyber attack; Australia Post data breach",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUkl3OUV2YTNQaENhYlREZnlKTklPcmtRanhaWU9CUU9JNHVTTnlMZmUtanB1YWU1UnVzMmR0eWVkY25kd3ZSQjVJRlpnc05ydWRWMGt4Qmktc0xJLUI5WUpyRmpBemNWRUktOUZGR0owSjVRQTdvVFBMZGxuWnk0Z3UxRTEwVFUwaURYM0R2SVFnNUhrWm1MTENiQ2dseWlJZTNIN1NGa21HU2VyTGxMdklxbEdGYjREU3NKVURpNENCNzVmOUF0bUNSZXo4dw?oc=5",
-   "source": "7NEWS",
-   "region": "AU",
-   "published": "2026-12-11T09:18:09Z",
-   "score": 13,
+   "id": "30e41c3660af",
+   "title": "Consumer Alert Issued After Smishing Scam Leads to 2.7 Million Won Loss",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUHNHZXZQTWltS1hNV1ZZc0Q1aDhEZ0l6NkdRMnN0eWpKMTM4OXBGS3Y0RnZseGE0RUlIRE94RUdEU3BWMkVZaU9BMnRzQlpkdW5NU0hQSklqQ2o2Mk1JUE1B?oc=5",
+   "source": "재경일보",
+   "region": "Global",
+   "published": "2026-12-13T05:50:03Z",
+   "score": 7,
    "tags": [
-    "Australia",
-    "Data breach"
+    "Phishing"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "9749d0405259",
+   "title": "Patch, unplug and report: Can business do what the government asks?",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSHVxeUdMSDM0bWJRVHlEYzBVenBzNjBITXYxZVJveDVEOUVaMFhYTEtQYldjWUN3a0llekc3U2ZVdjJNLTNHMkNVdTRkR0JhNnJ3TGlNRlhYWVBGZDlYMEE1SVExSkQtTldVckxLQ19Ma1UzOVE1ZEd6bHBxaXZYYUthMFd2MUpQMmJTc3ZERHh2UHhOWkFyNDRSOVFncm5NTHlYTXJMM00wdUdOdnppZmZEYXMzRE84Z1VV?oc=5",
+   "source": "SMH.com.au",
+   "region": "AU",
+   "published": "2026-12-13T02:30:00Z",
+   "score": 7,
+   "tags": [
+    "Vulnerability",
+    "Australia"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 49,
-  "au": 8,
+  "recent": 22,
+  "au": 3,
   "kev": 0
  },
  "lesson": {
-  "id": "1.1",
-  "title": "Architecture concepts for analysts"
+  "id": "1.2",
+  "title": "Indicators of malicious activity: network"
  }
 }
