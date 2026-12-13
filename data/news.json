@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:30:34Z",
+ "generated": "2026-12-13T23:22:01Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,19 +28,19 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": null
   },
   {
@@ -105,6 +105,49 @@
   }
  ],
  "items": [
+  {
+   "id": "ce04af6a4ac3",
+   "title": "Tompkins County real estate: See all residential properties sold, Nov. 30-Dec. 6",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd1Zqd0gxZXJ0cV9jMVFVcmFwVGpFSXNjb0ZaRG90bGRkSkdlcEVUeWFhTF81WXdBZXQzbUp6Rlk2cHEzb1NzUlJtQlVhdFpzTzdqTjliWUxiQzVlOThLNktKZUVIY1FUT2N6akJGRjQ3dWlVRi11RjhNMTRRMEw5dWxMaWtnWWI3amVfWlVBYzBjelBCR0tqYWlaemVjUExyRFUyeTNHN2o3dFMwR0hUZXBQYWJaUUczdUdSZ1JVbTh4T0NPemlSRlpB?oc=5",
+   "source": "Syracuse.com",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-13T18:36:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "ee9febba20f1",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-13T15:26:13Z",
+   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "32293f17b78a",
+   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "link": "https://isc.sans.edu/diary/rss/33618",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-13T15:02:32Z",
+   "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach…",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
   {
    "id": "56a924eb7a65",
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
@@ -620,7 +663,7 @@
    "feed": "Dark Reading",
    "region": "Global",
    "published": "2026-12-11T18:24:17Z",
-   "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "score": 0,
    "tags": [],
    "why": []
@@ -786,14 +829,14 @@
    "region": "Global",
    "published": "2026-12-11T13:37:18Z",
    "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a…",
-   "score": 1,
+   "score": 3,
    "tags": [
     "Vulnerability"
    ],
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.1293,
+   "epss": 0.7398,
    "also": [
     {
      "source": "BleepingComputer",
@@ -939,6 +982,21 @@
      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
     }
    ]
+  },
+  {
+   "id": "da83fda03b14",
+   "title": "Updated joint guidance on careful adoption of agentic AI services",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblRfRDhDRVRWSnI4T053NG16SVYzelVFSzk4cnp3OS1OX1lCcWdyWmczZGlmVmgwYk1kYVY4bGJqd2luSWxjVXlwX3ZsYlNLV2tyRVAzS2h5SUd1TjBpTm9fNVVWVWREZ1ctSkhvY2hFQmtRUmlLSWg0U0dyT3NOY0pVZ3ZpZ3h5TXVibGh1Tk9SeThKQVFLM2NlQQ?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-11T12:00:00Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
+   "why": []
   },
   {
    "id": "4939b7216228",
@@ -1237,21 +1295,6 @@
    ]
   },
   {
-   "id": "da83fda03b14",
-   "title": "Updated joint guidance on careful adoption of agentic AI services",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblRfRDhDRVRWSnI4T053NG16SVYzelVFSzk4cnp3OS1OX1lCcWdyWmczZGlmVmgwYk1kYVY4bGJqd2luSWxjVXlwX3ZsYlNLV2tyRVAzS2h5SUd1TjBpTm9fNVVWVWREZ1ctSkhvY2hFQmtRUmlLSWg0U0dyT3NOY0pVZ3ZpZ3h5TXVibGh1Tk9SeThKQVFLM2NlQQ?oc=5",
-   "source": "Cyber.gov.au",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-11T05:22:41Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "Australia"
-   ],
-   "why": []
-  },
-  {
    "id": "9675ffafb6da",
    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
@@ -1469,7 +1512,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0462
+   "epss": 0.0426
   },
   {
    "id": "1d247ef6f4eb",
@@ -7287,55 +7330,6 @@
    "why": [
     "Data breach"
    ]
-  },
-  {
-   "id": "3ae6987f192e",
-   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-   "link": "https://isc.sans.edu/diary/rss/33562",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-02T19:03:55Z",
-   "summary": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for vulnerabilities…",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "2c697d03d91a",
-   "title": "Miami Ex-Con Is Accused of Posing as Real Estate Broker and Promising Housing for Gift Cards",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkduT1VwT0cwU3h0NnZuNmRMZ2RqZVJtVTZlN2J4bnZwQkNiTmFNMXZ6c2liTmVLTG5ibmRNRGRqZi11dW1pTVVtVmFSV1ZrUWhQbGpIanY3QTBfRVZLRzJpZFllWllNWEM1MEZEeWxWWjZJZmstZ0JHY3NpckR0bnNDaTJqQm9xRDRsNWVR?oc=5",
-   "source": "Realtor.com",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-02T17:49:34Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ],
-   "also": [
-    {
-     "source": "WPLG Local 10",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeDUwZVNWZk5aYnVkWEdfa2VqUXN1eWZxczY4TUNBR3ZsRkVFVThLZVZCLWVmalNmSlMyR3VWVUJiNWR3bDc3UktMdjYxLWZEQjN3YXJyWlVPV2ZSRVk1Z2kzUS1RMDNVeExzTHVhQkFVUDJEaUc2c3NuUWEwdWlGWnRULS1PeFRzVGZkYktYUkpiWDhoQm90bV9rWlN1M014NF9RZTVDWEdlbGxta09jdW9sTlp5bWJIMkdjZWFXZ1VTUmkxclhJ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "9527c27fd7ec",
-   "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-02T17:18:56Z",
-   "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
