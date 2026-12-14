@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T05:41:25Z",
+ "generated": "2026-12-14T08:06:24Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -21,20 +21,20 @@
   },
   {
    "name": "ASD / ACSC in the news",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4,
+   "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": null
   },
   {
@@ -106,30 +106,50 @@
  ],
  "items": [
   {
+   "id": "06a85b7f2192",
+   "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+   "link": "https://isc.sans.edu/diary/rss/33622",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-14T06:30:32Z",
+   "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
+   "score": 7,
+   "tags": [
+    "Phishing",
+    "Identity"
+   ],
+   "why": [
+    "Phishing",
+    "Identity"
+   ]
+  },
+  {
+   "id": "f8f7e0177c41",
+   "title": "ASD warns of fake IT support scams on Microsoft Teams as Microsoft rushes fix for exploited IIS flaw",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbkxjcWlIcU9PYnJXdWVtMC1XM0p3UVpVeTBkVGF3a2YzczJwaWhkalZubGk5NG83RDZLX3ctTnlzM2hQSmZrN05PaHdnZ2c4NGpBUVpGelF2MFY2SW1yMnRXODFWa3ZjektuV0t2OUhaTTZkTk1lMWtMZTJ1RHJRem9WSDdEY3NVaU9N?oc=5",
+   "source": "Greek City Times",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-14T04:56:45Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Microsoft 365",
+    "Australia"
+   ],
+   "why": [
+    "Microsoft 365"
+   ]
+  },
+  {
    "id": "3f19b8a636ec",
    "title": "Bunnings discovers further data breach affecting customer information in cyberattack",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEp5ek8wTDAyX3FOTTRDZGVrSFV5OUpXVWtoTW5FM243bDg1SFc1Qk1aaTJfd01wVnZjTGlTc0YzVGd5eWNmWGdTVFhuai1hQkx4TUF6OVN4Q0tMN1hFRmtSeGlwUXJWbUQydFZEZVlJc2dOVTY0VXo5c2hqZDZFOUEtdVNSYVZGTnc1b3FPd1VWRWgyODBsSG9sM0l6MFltLUtkRE1tazBpZUJKMWJWc0RwRnJvU3NOSk8wQkJtUk8tR056T08zSDVQVzUyU2vSAdQBQVVfeXFMTXhlU1IyMEQtVkVFR3lrVGhEcjdqNmQ1M0ZWTGptVTFZZGl4SjlFa2wxNEMxNVAtZC1jcnJTekFpYTBMd0dSeXd6ajVUNDhNUEdqT2Jkc21oNHhBNFRNX0M4Skp2Q0EtUmdpeTdwUmNOTk1Ma1NxVDNVQlk5Vkw4V0RuczJ4UXNMZXJPQWlJS1AyRjE0aG5icTlqY3E2TG80WVEtbXk2SFRKeUU0R2twWlBKaTlLNUpfVEdtU3NScFpQOHF5dFFCSXc2ejZ4UEVXN0JTVFA?oc=5",
    "source": "7NEWS",
    "feed": "AU breach news",
    "region": "Global",
-   "published": "2026-12-14T03:53:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "5f5d173fe4b4",
-   "title": "Energy giant hit by second data breach",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOFotN09zRHdIUkZIVlA3ZkY5Ty1xdGl5bzBEYTczSHBTS3NIWVY0WmF2dGRTbDZLWlFRUTZjZHgtUjQtSVhrc2hJTUliaXBjQkgzSHZsU2VZTHJpWU1HNmo1Y3NFOEpPaDU2dkFyWC0xT0RuYVJEa3lKNUktYk1OakRFOFVVM1MwZEh0WXBIQmY2VnFzdFVrNkhWeDhuRTNrMmdxRm4xSzhuV0VjQl9JMVY5NkxueFNJRHRqMUoyaGNHN21uOWpBa3lkeHRFdWxGR256UU1ham5scElqNXV2X215aXo1bUJHREM4Z1VWdl9naHJ4WjF0eNIB_gFBVV95cUxNQzlxckttSmVsdEJiSTVnamw4NTlKUVlRSFE0aGxVMnFWWlk4d1dMVFg3VnJEVFc3VFJWQjBTMEtIWm1EemJMZU1RX2RjNWljU3FaT0hxV3ZhdHFtZ2U5T211TjlpRnljLVBxbWRXdFZ5SGFPaV9LS0NTbVdHTFE5cWxkc3RLTFgzRVEwSnV3M3V2RVdDSkpBVmJXYkxKdWRXbk44TmVRQlFCTW1sT3ZOUmk5Q05wenBpdGsyQmYybUhOajAxcTRCemJRZmJ3WmtNRVhkTF9vWnBlaXFIenBVMnlEbzkxZWhJSGhoaC1IdnBDaV9sNFJCVFc1QW1CUQ?oc=5",
-   "source": "News.com.au",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-14T03:36:55Z",
+   "published": "2026-12-14T04:01:00Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -159,6 +179,29 @@
    ]
   },
   {
+   "id": "4b8b65c8b022",
+   "title": "Energy giant hit by second data breach",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVkJURWtJZFU1aUNzYURRdUxCLVlva3piTXdKdFpNWkVMLTYxUXM5V1ExaUxWOE5oOUpXQXBBUDEwUUdaZFE1bmlXZW5HTkxaVUxiWmVnVXdSeXd6TkVBX0hmYUtXeVBlMFdnREgxNHdKZkwzelBYamRFcWNBZHVvVktHUFN3dkpLM2ZHT3UyQnlWODNhcGZqTk1KWThXOTNId1hlQTI3ZjRndjdvVHo5Y29rVzBhM2x4QjY2ckw3b0t2VGpQNHRhRjl6ek5aWFF2amNZT25sSWFNbVRlSkp3Y0RB0gHnAUFVX3lxTE1XajAzWExudVYyWkRpNWV2OE9tSUZhN3czVlA1bHVoNmhKYm1lTFR4RVNhOXNlVFFEQnBTSE01UEV0RURrMzNScjhpdFJhMGY4bnJzZVU0ZWxhNGZLUG5XNnYxa2FPTzY4QVY0Z3F3SjFQSG40bFlQdlo3bUxBWG1KY0JWTVBndjhjVFNuTGwzUGtlTkhwdndRZ01jMTVVS2FmbEJlZXUtWS1uWHZuOEtBd1B2Nk9NYVZWMXdZTXMyVXZIVlIwQndBTlJoQXY0bVNDVDVMdm4xNmJYWmVRa0JXTjJQb2RUdw?oc=5",
+   "source": "News24",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-14T03:10:45Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "News.com.au",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOFotN09zRHdIUkZIVlA3ZkY5Ty1xdGl5bzBEYTczSHBTS3NIWVY0WmF2dGRTbDZLWlFRUTZjZHgtUjQtSVhrc2hJTUliaXBjQkgzSHZsU2VZTHJpWU1HNmo1Y3NFOEpPaDU2dkFyWC0xT0RuYVJEa3lKNUktYk1OakRFOFVVM1MwZEh0WXBIQmY2VnFzdFVrNkhWeDhuRTNrMmdxRm4xSzhuV0VjQl9JMVY5NkxueFNJRHRqMUoyaGNHN21uOWpBa3lkeHRFdWxGR256UU1ham5scElqNXV2X215aXo1bUJHREM4Z1VWdl9naHJ4WjF0eNIB_gFBVV95cUxNQzlxckttSmVsdEJiSTVnamw4NTlKUVlRSFE0aGxVMnFWWlk4d1dMVFg3VnJEVFc3VFJWQjBTMEtIWm1EemJMZU1RX2RjNWljU3FaT0hxV3ZhdHFtZ2U5T211TjlpRnljLVBxbWRXdFZ5SGFPaV9LS0NTbVdHTFE5cWxkc3RLTFgzRVEwSnV3M3V2RVdDSkpBVmJXYkxKdWRXbk44TmVRQlFCTW1sT3ZOUmk5Q05wenBpdGsyQmYybUhOajAxcTRCemJRZmJ3WmtNRVhkTF9vWnBlaXFIenBVMnlEbzkxZWhJSGhoaC1IdnBDaV9sNFJCVFc1QW1CUQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "e4f0da115e23",
    "title": "Mortgage aggregator confirms cyber breach",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnM2US1McjZmVS1UcE15ejcwempuM0xjTUhDOGp2SFJNcXVOMTNHTHIxOFhibGVqaVJNQmZWdk84LTlhcktob1ZwWUpwYjFIaV9VV2VBa2x1RkFmT1FpU29IeFprSVljR0FSNnZSX01SU0c1aGd0YTg1ckRUQXJ1V0xiZ3RpQklxZS16Ui1mdmU?oc=5",
@@ -178,9 +221,9 @@
    ]
   },
   {
-   "id": "0482cf8bca16",
-   "title": "Bunnings hack worsens as more consumer data exposed",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3FkeW9ESWstS2ktVjZ3XzBTTDczTkRaM21hTGlkMkwxSERGOEZ0V1hhMkJOQUFrSjhUOHZ3YVRlcWNzOW9oNEFxUjFCRGhLWW9IODk2OWtNaEY3cXotUU9pekJqaTNIOEEza2JlcndYcnFRQW9WQTVaU0JZc2tDTFFHNGJxbE5EemFNMko4VDJxZTVqMVFGNkQ5Vm5LLUUxRXc?oc=5",
+   "id": "7cea962f59f8",
+   "title": "Bunnings hack worsens as more consumer data exposed: ‘We’ve let you down’",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29xVFAydHptVHRFYWM1VURJVllGVWt6cUtKc0dOcng2aWtGTG5Nb0M0MXBnX0RWR1g3ZHU1bnd0WTlHbTQ5dTlLYU1pWEdRVEswUHVMM0Vpd0JFVGptd180allQWkM5NGhvLW80UFF6c254X2djME82MEJQZmQ1dlcwdzJaYUo5SnNSWjNhWnh3QlpMLUQ0SXNNMjBIOHppWEpxYkdUSUp2Q3pWdlNIVnNwZmNnOU1tVWc?oc=5",
    "source": "Yahoo Finance Australia",
    "feed": "AU breach news",
    "region": "Global",
@@ -195,9 +238,9 @@
    ]
   },
   {
-   "id": "7cea962f59f8",
-   "title": "Bunnings hack worsens as more consumer data exposed: ‘We’ve let you down’",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29xVFAydHptVHRFYWM1VURJVllGVWt6cUtKc0dOcng2aWtGTG5Nb0M0MXBnX0RWR1g3ZHU1bnd0WTlHbTQ5dTlLYU1pWEdRVEswUHVMM0Vpd0JFVGptd180allQWkM5NGhvLW80UFF6c254X2djME82MEJQZmQ1dlcwdzJaYUo5SnNSWjNhWnh3QlpMLUQ0SXNNMjBIOHppWEpxYkdUSUp2Q3pWdlNIVnNwZmNnOU1tVWc?oc=5",
+   "id": "0482cf8bca16",
+   "title": "Bunnings hack worsens as more consumer data exposed",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3FkeW9ESWstS2ktVjZ3XzBTTDczTkRaM21hTGlkMkwxSERGOEZ0V1hhMkJOQUFrSjhUOHZ3YVRlcWNzOW9oNEFxUjFCRGhLWW9IODk2OWtNaEY3cXotUU9pekJqaTNIOEEza2JlcndYcnFRQW9WQTVaU0JZc2tDTFFHNGJxbE5EemFNMko4VDJxZTVqMVFGNkQ5Vm5LLUUxRXc?oc=5",
    "source": "Yahoo Finance Australia",
    "feed": "AU breach news",
    "region": "Global",
@@ -289,6 +332,24 @@
    "score": 6,
    "tags": [
     "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "20accbe41b49",
+   "title": "Origin Energy's 1Bill unit takes systems offline after a cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXNpN3hKNnExczcyYjRNR0RCWllDekJMamlKNFdtcDNwTllkMVJxWloxVmVRVFF6S3Q3aERoLVZHRkVNY2FwMXZGY3Z4c0kyemF1N0xrbkM0czhvOXdOYlBlWTByTndlbFFtOEQ4YUp1bjNHaXVqMXIwb1JCZXRabXlTU0RqakpWeG1aLW0zaF9lb00?oc=5",
+   "source": "MLQ.ai",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-13T23:22:38Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "Australia"
    ],
    "why": [
     "Data breach"
@@ -2902,6 +2963,19 @@
    "region": "Global",
    "published": "2026-12-09T16:58:35Z",
    "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "39a3bbac228d",
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-09T15:41:45Z",
+   "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
    "score": 0,
    "tags": [],
    "why": []
@@ -7241,80 +7315,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "3bb196f72f4d",
-   "title": "Troubled fertility chain hit with data breach",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTU5oTnhwWjA5WjJrQXlwekMxaHo5aTlySGtHTjY4a00xN25vZ1lBbEVBMU1VaF91UzZ1cXJfYWtlb0F5eE9iY3JYRnR0cWhKT0tjWDZwSjVPYUZMVmhXdEtzaVdEbDFvSXFqalVDTmNmVmdHU1NreTVoV3hiRTMwWVNMS3RPNXRDUDFqUVdWTVgzMTZR?oc=5",
-   "source": "The Courier | Ballarat, VIC",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-03T02:18:31Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Great Lakes Advocate",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWJUcWZiak41N2RNRlpMbExFbXUzT2h4ZmRIRzhBSjZnUGFfZFVVNjRWTlpYeVVpU0lGTlB4VGtHVk4zZWRfN01zTGxXTWNPRTR6Q2pCLWdSYUpBeTAtZ3BKZDBnSTNyaWJ6YjNLRXlMczNpakQyOU1LYnBlZlV6b2x2YWNTbE9hZFVlYmdGcU0wbjB1XzR4R3c5dnBJakE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "476df3175fa0",
-   "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33572",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-03T02:00:03Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "a3a46c0d4ff6",
-   "title": "Why AI phishing is changing cyber insurance risk",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3ljNzhhbnRoLWtCTjN1bVVvbFhuQlZvX29nc0UwQmhuN0JxRHNsbFozV2lpLWFmTzRUaVUtQ0MxcUcydUtpbW1DYktrb1NQZEcyb2dtaHl6QmNibEtEWkNiblRTbktwYnlUU3hnQlR4Z29NUmVGVGxuMUlXckJvSEJPM2xrZC0waUNv?oc=5",
-   "source": "SecurityBrief Australia",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-03T01:27:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
-   ]
-  },
-  {
-   "id": "70ef5fd43949",
-   "title": "Recent experiences of AI-enabled offensive security tools",
-   "link": "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools",
-   "source": "ACSC Advisories",
-   "feed": "ACSC Advisories",
-   "region": "AU",
-   "published": "2026-12-03T00:58:48Z",
-   "summary": "Understand how AI-enabled offensive security tools are accelerating cyber intrusions and learn practical actions to strengthen your organisation's defences.",
-   "score": 6,
-   "tags": [
-    "Australia"
-   ],
-   "why": [],
-   "also": [
-    {
-     "source": "cyber.gov",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVVnVkZjTE5maHpBblJwNHR4LUhxS1dMd09uRHJVOU82UWZ1bjlWSzFya0R4S0dyNFlsczNxVjNYcWdiR0o1MDVCMUNTdWhJblJJNFNkeGJEU1NGWmx2NU5leTVhQkh5QmZfMUhVMmJCMW9TeHRTZjFtdUxBQjJGenhKMUxuRTdUUVlFUGgtdVptY2phdUE?oc=5"
-    }
-   ]
   }
  ]
 }
