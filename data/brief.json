@@ -1,15 +1,15 @@
 {
- "date": "2026-12-13",
- "generated": "2026-12-13T07:39:56+00:00",
- "title": "Sec-Pulse brief - Sun 13 Dec",
+ "date": "2026-12-14",
+ "generated": "2026-12-14T08:06:34+00:00",
+ "title": "Sec-Pulse brief - Mon 14 Dec",
  "items": [
   {
-   "id": "e1bab10cd0be",
-   "title": "Could Australia learn from Korea's approach to commercial data breaches?",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2lCb1RQcVNhZWoySUFsVUpRMGtsMHNvQTllVV9aOHktbklYR05iN2VYSVV6XzFkeERxbG9iSjlla2dQYV9LSVhkSWR1N1hBcE1xRllpdzhfQ29VVk51VWU2dThsdnRPRnFnUFE5Y0RVOUVBdUxYMDFFMGNjcnhoa1diWWRnS1lmMmFjNE52T3VGS2RqTWZudg?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "id": "1ef18e1196a9",
+   "title": "Exclusive: Hacker behind Woolworths breach offers Australia Post data for sale on hacking forum",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeHlvdnMzbTd5MG5DMDVpb1c1ck9ZTEN3YUlqcWVaYnN2cmQzQktHMGhQalVPUGE1Y0ZnN215S1VGemJVTWdKRkpWYldXZmFwMzhrbEw4RWI3RE52OUU1bE96V05yd2tsQkNMck54d2puaXkwcmstX1ZfOWYxVGczYnFYbEc5blJKZFFXNEZoRnRORGFHakNEOW1oa2UxQjRIbDR2UXBuRWhPd1VvTlRXTExtdHBLZ3FrTG4zQko0WWdWM2lYV3BvZnJwa0Q3MHB2?oc=5",
+   "source": "Cyber Daily",
    "region": "AU",
-   "published": "2026-12-12T18:53:28Z",
+   "published": "2026-12-14T03:23:02Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -18,12 +18,26 @@
    "summary": ""
   },
   {
-   "id": "0cfc15d52669",
-   "title": "Cyber attacks cause mass disruption worldwide as more Australian companies breached",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb2R2R1d3am9kbjNUdy1hWUN3ZThvaWxpajlFMjlXdXFBTkdEbXRIU0R5Q3VCdUxhTzU3eGJYYkpxN2lIcHptbG9iVUU1V0t1LTBUckV3RUhyS1NJVkgwZkI4ekpfUXlZNVhKNEx6Vk84VUw0djZNY0Fkd1VqcE5fVkwwTDFEZmpxSGJMekJYN1k5VFE0OVhaMFA3VlY1VmE5MGlHeFUzVnJqQTVoSEdjMGt4emRncjdCcUtPS2V4d01FZXJFeG5QWQ?oc=5",
-   "source": "SBS",
+   "id": "e4f0da115e23",
+   "title": "Mortgage aggregator confirms cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnM2US1McjZmVS1UcE15ejcwempuM0xjTUhDOGp2SFJNcXVOMTNHTHIxOFhibGVqaVJNQmZWdk84LTlhcktob1ZwWUpwYjFIaV9VV2VBa2x1RkFmT1FpU29IeFprSVljR0FSNnZSX01SU0c1aGd0YTg1ckRUQXJ1V0xiZ3RpQklxZS16Ui1mdmU?oc=5",
+   "source": "Mortgage Professional America",
+   "region": "Global",
+   "published": "2026-12-14T02:40:56Z",
+   "score": 13,
+   "tags": [
+    "Real estate",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "47ae42f68a9d",
+   "title": "Australia Moves to Boost Cyber Resilience Amid String of Data Breaches Across Sectors",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGt0NUM0U01feXdvaTRKNktza3AyRHVhU0NHLXE3eVVrelEyQ2VPd3lEYzd1THFxOTVXY0puZzVZRXpXOHdNd1h6WjhVSldTRlJPSDM2dGV4UXJRWGs3cXhhSks0d0FtdEN0d0x1cDNCSkFiTUw0Z0E5bWxBRHhCR3QzcTUycldxRmducXJ3THc?oc=5",
+   "source": "Yahoo Finance Australia",
    "region": "AU",
-   "published": "2026-12-12T02:32:12Z",
+   "published": "2026-12-14T02:11:00Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -32,54 +46,39 @@
    "summary": ""
   },
   {
-   "id": "7cf7f70e9591",
-   "title": "Pulmuone data breach affects 570,000 customers, including apartment entrance codes",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lOTU4UENYRmp2bEtIY3JSaTZuNXVuQmpHOURKc2txZDV2X2hjblBOSzVHZ0VVaWRtV3FrT2NKWWgteldZYU1WWXczZ2pGeGJXUmxhUENHc2xUQ21tREVScW13?oc=5",
-   "source": "재경일보",
+   "id": "487909499dd1",
+   "title": "Warning over TikTok real estate scams",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEUkJ0OWlPNWlScXlLT3VpV2VtVURMZDJDMFZ2d3pObFZrRnhZR3JXWm1ScXA4cXRWZGxmanFiWmpLM3BCZ1dVaE1CcENxaVdUbk9RSDNzQ0VFQkhlczlTeTRKdXRib0RjWUpxd1ljM1ZybmlJSzZIWkxnV2NYQQ?oc=5",
+   "source": "Real Estate",
    "region": "Global",
-   "published": "2026-12-12T11:10:04Z",
-   "score": 11,
+   "published": "2026-12-13T23:30:05Z",
+   "score": 10,
    "tags": [
-    "Microsoft 365",
-    "Data breach"
+    "Real estate"
    ],
    "summary": ""
   },
   {
-   "id": "30e41c3660af",
-   "title": "Consumer Alert Issued After Smishing Scam Leads to 2.7 Million Won Loss",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUHNHZXZQTWltS1hNV1ZZc0Q1aDhEZ0l6NkdRMnN0eWpKMTM4OXBGS3Y0RnZseGE0RUlIRE94RUdEU3BWMkVZaU9BMnRzQlpkdW5NU0hQSklqQ2o2Mk1JUE1B?oc=5",
-   "source": "재경일보",
+   "id": "ce04af6a4ac3",
+   "title": "Tompkins County real estate: See all residential properties sold, Nov. 30-Dec. 6",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd1Zqd0gxZXJ0cV9jMVFVcmFwVGpFSXNjb0ZaRG90bGRkSkdlcEVUeWFhTF81WXdBZXQzbUp6Rlk2cHEzb1NzUlJtQlVhdFpzTzdqTjliWUxiQzVlOThLNktKZUVIY1FUT2N6akJGRjQ3dWlVRi11RjhNMTRRMEw5dWxMaWtnWWI3amVfWlVBYzBjelBCR0tqYWlaemVjUExyRFUyeTNHN2o3dFMwR0hUZXBQYWJaUUczdUdSZ1JVbTh4T0NPemlSRlpB?oc=5",
+   "source": "Syracuse.com",
    "region": "Global",
-   "published": "2026-12-13T05:50:03Z",
-   "score": 7,
+   "published": "2026-12-13T18:36:00Z",
+   "score": 10,
    "tags": [
-    "Phishing"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "9749d0405259",
-   "title": "Patch, unplug and report: Can business do what the government asks?",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSHVxeUdMSDM0bWJRVHlEYzBVenBzNjBITXYxZVJveDVEOUVaMFhYTEtQYldjWUN3a0llekc3U2ZVdjJNLTNHMkNVdTRkR0JhNnJ3TGlNRlhYWVBGZDlYMEE1SVExSkQtTldVckxLQ19Ma1UzOVE1ZEd6bHBxaXZYYUthMFd2MUpQMmJTc3ZERHh2UHhOWkFyNDRSOVFncm5NTHlYTXJMM00wdUdOdnppZmZEYXMzRE84Z1VV?oc=5",
-   "source": "SMH.com.au",
-   "region": "AU",
-   "published": "2026-12-13T02:30:00Z",
-   "score": 7,
-   "tags": [
-    "Vulnerability",
-    "Australia"
+    "Real estate"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 22,
-  "au": 3,
+  "recent": 20,
+  "au": 5,
   "kev": 0
  },
  "lesson": {
-  "id": "1.2",
-  "title": "Indicators of malicious activity: network"
+  "id": "1.3",
+  "title": "Indicators of malicious activity: host and application"
  }
 }
