@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T23:22:01Z",
+ "generated": "2026-12-14T05:41:25Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -21,20 +21,20 @@
   },
   {
    "name": "ASD / ACSC in the news",
-   "ok": true,
-   "count": 3,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 2,
+   "count": 9,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 7,
+   "count": 10,
    "error": null
   },
   {
@@ -105,6 +105,195 @@
   }
  ],
  "items": [
+  {
+   "id": "3f19b8a636ec",
+   "title": "Bunnings discovers further data breach affecting customer information in cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEp5ek8wTDAyX3FOTTRDZGVrSFV5OUpXVWtoTW5FM243bDg1SFc1Qk1aaTJfd01wVnZjTGlTc0YzVGd5eWNmWGdTVFhuai1hQkx4TUF6OVN4Q0tMN1hFRmtSeGlwUXJWbUQydFZEZVlJc2dOVTY0VXo5c2hqZDZFOUEtdVNSYVZGTnc1b3FPd1VWRWgyODBsSG9sM0l6MFltLUtkRE1tazBpZUJKMWJWc0RwRnJvU3NOSk8wQkJtUk8tR056T08zSDVQVzUyU2vSAdQBQVVfeXFMTXhlU1IyMEQtVkVFR3lrVGhEcjdqNmQ1M0ZWTGptVTFZZGl4SjlFa2wxNEMxNVAtZC1jcnJTekFpYTBMd0dSeXd6ajVUNDhNUEdqT2Jkc21oNHhBNFRNX0M4Skp2Q0EtUmdpeTdwUmNOTk1Ma1NxVDNVQlk5Vkw4V0RuczJ4UXNMZXJPQWlJS1AyRjE0aG5icTlqY3E2TG80WVEtbXk2SFRKeUU0R2twWlBKaTlLNUpfVEdtU3NScFpQOHF5dFFCSXc2ejZ4UEVXN0JTVFA?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-14T03:53:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "5f5d173fe4b4",
+   "title": "Energy giant hit by second data breach",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOFotN09zRHdIUkZIVlA3ZkY5Ty1xdGl5bzBEYTczSHBTS3NIWVY0WmF2dGRTbDZLWlFRUTZjZHgtUjQtSVhrc2hJTUliaXBjQkgzSHZsU2VZTHJpWU1HNmo1Y3NFOEpPaDU2dkFyWC0xT0RuYVJEa3lKNUktYk1OakRFOFVVM1MwZEh0WXBIQmY2VnFzdFVrNkhWeDhuRTNrMmdxRm4xSzhuV0VjQl9JMVY5NkxueFNJRHRqMUoyaGNHN21uOWpBa3lkeHRFdWxGR256UU1ham5scElqNXV2X215aXo1bUJHREM4Z1VWdl9naHJ4WjF0eNIB_gFBVV95cUxNQzlxckttSmVsdEJiSTVnamw4NTlKUVlRSFE0aGxVMnFWWlk4d1dMVFg3VnJEVFc3VFJWQjBTMEtIWm1EemJMZU1RX2RjNWljU3FaT0hxV3ZhdHFtZ2U5T211TjlpRnljLVBxbWRXdFZ5SGFPaV9LS0NTbVdHTFE5cWxkc3RLTFgzRVEwSnV3M3V2RVdDSkpBVmJXYkxKdWRXbk44TmVRQlFCTW1sT3ZOUmk5Q05wenBpdGsyQmYybUhOajAxcTRCemJRZmJ3WmtNRVhkTF9vWnBlaXFIenBVMnlEbzkxZWhJSGhoaC1IdnBDaV9sNFJCVFc1QW1CUQ?oc=5",
+   "source": "News.com.au",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-14T03:36:55Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "1ef18e1196a9",
+   "title": "Exclusive: Hacker behind Woolworths breach offers Australia Post data for sale on hacking forum",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeHlvdnMzbTd5MG5DMDVpb1c1ck9ZTEN3YUlqcWVaYnN2cmQzQktHMGhQalVPUGE1Y0ZnN215S1VGemJVTWdKRkpWYldXZmFwMzhrbEw4RWI3RE52OUU1bE96V05yd2tsQkNMck54d2puaXkwcmstX1ZfOWYxVGczYnFYbEc5blJKZFFXNEZoRnRORGFHakNEOW1oa2UxQjRIbDR2UXBuRWhPd1VvTlRXTExtdHBLZ3FrTG4zQko0WWdWM2lYV3BvZnJwa0Q3MHB2?oc=5",
+   "source": "Cyber Daily",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-14T03:23:02Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e4f0da115e23",
+   "title": "Mortgage aggregator confirms cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnM2US1McjZmVS1UcE15ejcwempuM0xjTUhDOGp2SFJNcXVOMTNHTHIxOFhibGVqaVJNQmZWdk84LTlhcktob1ZwWUpwYjFIaV9VV2VBa2x1RkFmT1FpU29IeFprSVljR0FSNnZSX01SU0c1aGd0YTg1ckRUQXJ1V0xiZ3RpQklxZS16Ui1mdmU?oc=5",
+   "source": "Mortgage Professional America",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-14T02:40:56Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Real estate",
+    "Data breach"
+   ],
+   "why": [
+    "Real estate",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "0482cf8bca16",
+   "title": "Bunnings hack worsens as more consumer data exposed",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3FkeW9ESWstS2ktVjZ3XzBTTDczTkRaM21hTGlkMkwxSERGOEZ0V1hhMkJOQUFrSjhUOHZ3YVRlcWNzOW9oNEFxUjFCRGhLWW9IODk2OWtNaEY3cXotUU9pekJqaTNIOEEza2JlcndYcnFRQW9WQTVaU0JZc2tDTFFHNGJxbE5EemFNMko4VDJxZTVqMVFGNkQ5Vm5LLUUxRXc?oc=5",
+   "source": "Yahoo Finance Australia",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-14T02:33:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "7cea962f59f8",
+   "title": "Bunnings hack worsens as more consumer data exposed: ‘We’ve let you down’",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29xVFAydHptVHRFYWM1VURJVllGVWt6cUtKc0dOcng2aWtGTG5Nb0M0MXBnX0RWR1g3ZHU1bnd0WTlHbTQ5dTlLYU1pWEdRVEswUHVMM0Vpd0JFVGptd180allQWkM5NGhvLW80UFF6c254X2djME82MEJQZmQ1dlcwdzJaYUo5SnNSWjNhWnh3QlpMLUQ0SXNNMjBIOHppWEpxYkdUSUp2Q3pWdlNIVnNwZmNnOU1tVWc?oc=5",
+   "source": "Yahoo Finance Australia",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-14T02:33:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "47ae42f68a9d",
+   "title": "Australia Moves to Boost Cyber Resilience Amid String of Data Breaches Across Sectors",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGt0NUM0U01feXdvaTRKNktza3AyRHVhU0NHLXE3eVVrelEyQ2VPd3lEYzd1THFxOTVXY0puZzVZRXpXOHdNd1h6WjhVSldTRlJPSDM2dGV4UXJRWGs3cXhhSks0d0FtdEN0d0x1cDNCSkFiTUw0Z0E5bWxBRHhCR3QzcTUycldxRmducXJ3THc?oc=5",
+   "source": "Yahoo Finance Australia",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-14T02:11:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "fd2d0c0242a9",
+   "title": "MLA Kailas Patil to move breach of privilege notice against minister Chandrakant Patil | Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM1FhNV9RejVxa3RaYzNCVXZoQ1dvMkJ3SjBuLWRYY2FuQlhjLTJWTUdrZlY0N0JDejJxTDZJeHhTQmVfQVFFVDJyQTI3SktsSHJJcTVOVWhYMkFtb0poX3VGX2VQbmtHSWtJU2hzeGRCZFdiZ0dCYnJ0eHpPQWFESndmYTVDN2l4OEFQdkZxaXkwT1NDTDNVdUxBZ00yLVZUWkVYMzBlR0dkenpsU1JhTUgxblRTalkxdVlpMElmWHI5MjNSWDlVMVNCS182bktIanRRT2ZCbmNBcjJzcHZESFpkRGNFa3phMEIwS21wTnLSAfABQVVfeXFMUDNRYTVfUXo1cWt0WmMzQlV2aENXbzJCd0owbi1kWGNhbkJYYy0yVk1Ha2ZWNDdCQ3oycUw2SXh4U0JlX0FRRVQyckEyN0pLbEhySXE1TlVoWDJBbW9KaF91Rl9lUG5rR0lrSVNoc3hkQmRXYmdHQmJydHh6T0FhREp3ZmE1QzdpeDhBUHZGcWl5ME9TQ0wzVXVMQWdNMi1WVFpFWDMwZUdHZHp6bFNSYU1IMW5UU2pZMXVZaTBJZlhyOTIzUlg5VTFTQktfNm5LSGp0UU9mQm5jQXIyc3B2REhaZERjRWt6YTBCMEttcE5y?oc=5",
+   "source": "Hindustan Times",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-14T02:08:40Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "12d89a5bb6f3",
+   "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+   "link": "https://isc.sans.edu/diary/rss/33620",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-14T02:00:02Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "487909499dd1",
+   "title": "Warning over TikTok real estate scams",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEUkJ0OWlPNWlScXlLT3VpV2VtVURMZDJDMFZ2d3pObFZrRnhZR3JXWm1ScXA4cXRWZGxmanFiWmpLM3BCZ1dVaE1CcENxaVdUbk9RSDNzQ0VFQkhlczlTeTRKdXRib0RjWUpxd1ljM1ZybmlJSzZIWkxnV2NYQQ?oc=5",
+   "source": "Real Estate",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-13T23:30:05Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "037e85e07a49",
+   "title": "LIVE UPDATE on cybersecurity incidents and breaches on December 14",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRTJNR0NZYmtWTUJGNHdzSGdmSV9hOUJCR0cyQ0hOb2Q5ZzRCMTdaZm5jaVRzdTg4elZrcGFwYUJ4WVlhNFZza0hIaVN0ZEtqUVM3bzFhNEljbmg5bmU2QXd1UEpOZ0wwbEZweEhqQk5KbjJleXFGVVNObWtoa0xaSFc4RXR4VlVoRGZRX1BOWHZSTFRGejBXNF9YbjZXUQ?oc=5",
+   "source": "SmartCompany",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-13T23:29:19Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "ce04af6a4ac3",
    "title": "Tompkins County real estate: See all residential properties sold, Nov. 30-Dec. 6",
@@ -7125,210 +7314,6 @@
      "source": "cyber.gov",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVVnVkZjTE5maHpBblJwNHR4LUhxS1dMd09uRHJVOU82UWZ1bjlWSzFya0R4S0dyNFlsczNxVjNYcWdiR0o1MDVCMUNTdWhJblJJNFNkeGJEU1NGWmx2NU5leTVhQkh5QmZfMUhVMmJCMW9TeHRTZjFtdUxBQjJGenhKMUxuRTdUUVlFUGgtdVptY2phdUE?oc=5"
     }
-   ]
-  },
-  {
-   "id": "07619ea68809",
-   "title": "CVE-2026-87887: Acronis Acronis Backup — Acronis Acronis Backup Incorrect Authorization Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-03T00:00:00Z",
-   "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure. CISA remediation due 2026-12-17.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0483
-  },
-  {
-   "id": "dc01f27c2e3f",
-   "title": "FS Credit Real Estate Income Trust Authorizes Repurchases In Excess Of 2% Monthly Limit For November 2026",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQ0h1bU9BNmc4NjY2QzBYZ2EyT3VKWFVMN2FxY3M3aVU5cUQwUExESXJzUy13MU1pSFBRV3M0WFUwVUFRYnhvVkpqSThEdkpkLThqQVYyeGc5VjA3c28wTVNRbFRsNUVSQkJaUjIzWURFX255MHVRMmJMNVR6UDRNazRuR0pWNVRGaVMyMXNjdVZpUC1hQlUwUldrd01tRXl6cG9hdUJGWTBuNlhlVktMdEo4eVpEYnJoX3plaDgxUHNnaHN5LVB3eTNkMktiQUtLQ2ZpS0E5cDZISHlzUXhLMWxDSWtLRGVrUG5tYWpROVBIV1pSMmRlZUlaU1Nrei1LNjFrNQ?oc=5",
-   "source": "TradingView",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-02T23:29:25Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "d58264d2ddc0",
-   "title": "Guardz integrates Palo Alto security for browser control",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSUdmTUFSLVdyU1d6MmUtREdiQlJWNXFFTzBodE9mU0VjTGp1X0JBZ2ptYTVQZGZEM2lKSnFCSi1mRVJxaVZ2ZVI5VzBLamhMZ2VCSGlER0dCVjJtdWc5cDFYcEI5azN6TGlzRnYwT25adTZRTTUzRnZzWlk3U0c1TnpMX216S1ZRNU9ULWdHUWFscHFlOEFOdXNvTExIRUNmVjlmcTh3?oc=5",
-   "source": "ARNnet",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-02T22:37:14Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "Edge devices"
-   ],
-   "why": [
-    "Edge devices"
-   ]
-  },
-  {
-   "id": "2ac7b8431027",
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-02T22:32:39Z",
-   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
-    }
-   ]
-  },
-  {
-   "id": "7505260436ac",
-   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-02T21:06:22Z",
-   "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "6ac03b793036",
-   "title": "New TZRat Android malware silently livestreams victims’ screens",
-   "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-02T20:57:23Z",
-   "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
-    }
-   ]
-  },
-  {
-   "id": "2b66ce5fd055",
-   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-02T20:53:15Z",
-   "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-   "score": 3,
-   "tags": [
-    "Microsoft 365"
-   ],
-   "why": [
-    "Microsoft 365"
-   ]
-  },
-  {
-   "id": "cb83bb2e8091",
-   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-   "link": "https://isc.sans.edu/diary/rss/33570",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-02T20:15:39Z",
-   "summary": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than before.",
-   "score": 4,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "7d37329bbf7f",
-   "title": "Foxconn hit by data breach as hackers demand $15 million ransom, threaten to leak stolen files on December 19 | Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYUtKLW5TNnhHZzIwZWJ5VDFFNDRhNnRIdE9IU0hJSV9nOG0wWVdiWUNTb201TGQwWDB5S1FLMnBfdEZCM1FUcDlRczZiWDRUNTFxekQ5b0YzMGR6XzBmbWZYR3h2V2ZWUGlsaFBKYjFJRkpvcVhkMFkyaVdHblk5QXZ5N1RVTEJ5aVcwcEJhZGFVWVFCNzE1aVNfNThvVlpyTTJzOEVteGpGREVOa0k4UzV1bEdRaTBhU0NqOWFZaU5UdXNrSHJIbllnN3FFdmpudDBJRDB1N00wRkxtaGh3V1JJVzN5RHlGSmtYWnI3QkxWOS0ya1gzVWp4ejUtTEJNdEpjUTNkQVJIUdIBjwJBVV95cUxOVXJ6Z1lra212VDdRMW1tYldHU2VaWlFZTFA0WWZxSm40dVVsMTVaaWZGeTN6VENXVk1qLWRvenI5LTB1NmFNaW5mUzhoSGczWmlhcGpzTVhldnJPT1BRWjVfdmpmeXpOZy1fWHhIQnRMRnYwelZuYlpiT3I1U0IwZWkwdzlrVUxiS1ppbEN4SlpUV3lBMFNBcGd6TnZ2U1FIejlBTFE2UDNUV2xoVDBkOFcyMzNZbnBYYXN2WjJQS1I1YXoxRFJ3RS1YcTFPVlpEUTVaVHUwSTRSQjk1Zjhyb2pDd2gzdXV4dUctZjdJaGtHUlFZRnpVQ1huQ2I3eDlMVXNJY1Z0UWtsYzNxckNN?oc=5",
-   "source": "Hindustan Times",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-02T20:07:34Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
-    }
-   ]
-  },
-  {
-   "id": "d32fda713043",
-   "title": "Bayou Title Data Breach Lawsuit Investigation",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdTlRdm5nbmtQZnVHcUtGTEtXcDk1N2FMUENrS3lBdmw2ZkNmTmctRUI2ZmhScmtkYWRDNzZIWEdXVzNrY25zeUM0ZGxrZ2ZLU0NoTkFWX0FHVm45cTBVdTFEZEk0d1lxTWxaenRkcUl2dkxOcUhFS1RB?oc=5",
-   "source": "Claim Depot",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-02T19:45:15Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "a496ac4bfbd0",
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-02T19:30:57Z",
-   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   }
  ]
