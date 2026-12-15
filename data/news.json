@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:15:31Z",
+ "generated": "2026-12-15T23:12:22Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -34,13 +34,13 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
@@ -52,7 +52,7 @@
   {
    "name": "CISA KEV",
    "ok": true,
-   "count": 16,
+   "count": 18,
    "error": null
   },
   {
@@ -100,11 +100,295 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 23,
+   "count": 25,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "8909b3729689",
+   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-15T22:27:20Z",
+   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+   "score": 3,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "0197306210e4",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-15T22:06:45Z",
+   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+   "score": 5,
+   "tags": [
+    "Identity",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Identity",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "3f511570b672",
+   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-15T21:06:58Z",
+   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+   "score": 6,
+   "tags": [
+    "Microsoft 365",
+    "Edge devices"
+   ],
+   "why": [
+    "Microsoft 365",
+    "Edge devices"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    }
+   ]
+  },
+  {
+   "id": "6ffc6b38cf17",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-15T20:53:52Z",
+   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "1ed6b8847318",
+   "title": "Real estate scam costs victims $225K, Middleton police say",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYTc3YWYwTGJjYWI5aFlyaElKQUUtdHBvTU51ekd3b2dsMEgzVUI4WGpzQllMNVdzeGl1ZV9aUEREQmEyOXpfZDZ2RmY1WXdwUXdBbHlZakxXWmRFOGlHN19temllNGpzWGc0ek13dzhva1pmWWpJR0puSFRXN0czNVNUQXFOSlB2clNsOGtjVkRYcEZZNlZfVFptUW9hc3dLcVlnaFNuRTlXSElLenJHSGhQdEEwWnZWWUZFX1hpTDVtN3Rjb1NRUHlMUDFRbFJoVW9obzhqNUFfZGNE?oc=5",
+   "source": "WKOW",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-15T20:49:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "44d51d4265d8",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-15T20:00:03Z",
+   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+   "score": 3,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "6c61da19378c",
+   "title": "‘No plan B’: Cyber attack exposes food supply chain fragilities",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFFJZTMxX2JIRU14NzFyU2Y1aW9vc0pNYnBQeFNEaDRLdmhhOWJhdkRZcENNa3gwV0FEeDVMNkpXeXZRYnpNdFZRWVpnT0FOWlJDckswd0RrNmJCMDU5bnM4bURtRjdMUDZhWXBLemFzdU1ZMlMwbDFYU2k5TFdUekhtWGYzTEdpc29hY3FNQ1FLakZhaXZIVVo0Yi03UUlWQ1BjaW5WeDNuajhtVUpsRllSQmk0b2dqazVmN2xVQjVuYmI3LU9pbElLVmZ5dnJwOWJUbWl3anpERGt4V19GcTE4MEFpM2xJQmZva0l4S3dOZDNoWHFwaWgtSQ?oc=5",
+   "source": "The Weekly Times",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-15T18:02:42Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "SaaS / cloud"
+   ],
+   "why": [
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "7a0e6cce6bf1",
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-15T17:26:33Z",
+   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+   "score": 3,
+   "tags": [
+    "Phishing"
+   ],
+   "why": [
+    "Phishing"
+   ]
+  },
+  {
+   "id": "5e88928fac88",
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-15T16:32:56Z",
+   "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "9381a719dcc6",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-15T16:22:43Z",
+   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and…",
+   "score": 5,
+   "tags": [
+    "Identity",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Identity",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "5ba57fb4012e",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-15T16:18:25Z",
+   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "score": 8,
+   "tags": [
+    "Phishing",
+    "Microsoft 365"
+   ],
+   "why": [
+    "Phishing",
+    "Microsoft 365"
+   ]
+  },
+  {
+   "id": "5276f906dc4f",
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-15T16:10:25Z",
+   "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "af19ba0e8c96",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-15T16:00:30Z",
+   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "score": 7,
+   "tags": [
+    "Data breach",
+    "Identity",
+    "Vulnerability"
+   ],
+   "why": [
+    "Data breach",
+    "Identity",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "b5ee0d0d921d",
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-15T15:01:11Z",
+   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships.…",
+   "score": 3,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "16cdedc1bf5d",
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-15T14:27:17Z",
+   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "a4359fabca1b",
+   "title": "Australia is suffering a massive wave of cybersecurity breaches. Here are some of the most significant.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeGVQVzd2TzYta3JHN0RvQ3JobG5VQlBXRnVXOW5TNEdta1dJMDVmT0ZOSS1LaEl2ZURPV0RHWkI4aHVtR2tseG9JM3BhMncyZ1NIdU1wMUhmYnFfRVZVUzJIOFc3NmRfaUcwU20wWTRVQ3lqV3NUaDN2UFpOMl8zS2luMUZZSjM0Qmg0ZDdFZExJYWM?oc=5",
+   "source": "Mashable",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-15T14:11:52Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
   {
    "id": "690619d9124c",
    "title": "Apple Patches December 2026, (Tue, Dec 15th)",
@@ -353,6 +637,10 @@
     {
      "source": "Dark Reading",
      "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+    },
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
     }
    ]
   },
@@ -368,25 +656,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "a4359fabca1b",
-   "title": "Australia is suffering a massive wave of cybersecurity breaches. Here are some of the most significant.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeGVQVzd2TzYta3JHN0RvQ3JobG5VQlBXRnVXOW5TNEdta1dJMDVmT0ZOSS1LaEl2ZURPV0RHWkI4aHVtR2tseG9JM3BhMncyZ1NIdU1wMUhmYnFfRVZVUzJIOFc3NmRfaUcwU20wWTRVQ3lqV3NUaDN2UFpOMl8zS2luMUZZSjM0Qmg0ZDdFZExJYWM?oc=5",
-   "source": "Mashable",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-15T08:46:55Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
   },
   {
    "id": "c3ab90fb3a92",
@@ -551,6 +820,46 @@
     "Real estate",
     "Australia"
    ]
+  },
+  {
+   "id": "f5158196084b",
+   "title": "CVE-2026-142119: ONLYOFFICE Workspace — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote… CISA remediation due 2026-12-18.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.0586
+  },
+  {
+   "id": "135baa98ecaf",
+   "title": "CVE-2026-123903: Broadcom VMware vCenter Server — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged… CISA remediation due 2026-12-18.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.2071
   },
   {
    "id": "c7754dc74a77",
@@ -896,31 +1205,6 @@
    "why": []
   },
   {
-   "id": "866887b8bf38",
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-14T14:04:56Z",
-   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-   "score": 8,
-   "tags": [
-    "Phishing",
-    "Microsoft 365"
-   ],
-   "why": [
-    "Phishing",
-    "Microsoft 365"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
-    }
-   ]
-  },
-  {
    "id": "31e7110cd77f",
    "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
    "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
@@ -936,7 +1220,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0426
+   "epss": 0.0478
   },
   {
    "id": "44d4ce5377d1",
@@ -1304,15 +1588,16 @@
    "id": "e4f0da115e23",
    "title": "Mortgage aggregator confirms cyber breach",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnM2US1McjZmVS1UcE15ejcwempuM0xjTUhDOGp2SFJNcXVOMTNHTHIxOFhibGVqaVJNQmZWdk84LTlhcktob1ZwWUpwYjFIaV9VV2VBa2x1RkFmT1FpU29IeFprSVljR0FSNnZSX01SU0c1aGd0YTg1ckRUQXJ1V0xiZ3RpQklxZS16Ui1mdmU?oc=5",
-   "source": "Mortgage Professional America",
-   "feed": "AU breach news",
-   "region": "Global",
+   "source": "mpamag.com",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
    "published": "2026-12-14T02:40:56Z",
    "summary": "",
-   "score": 13,
+   "score": 16,
    "tags": [
     "Real estate",
-    "Data breach"
+    "Data breach",
+    "Australia"
    ],
    "why": [
     "Real estate",
@@ -2157,7 +2442,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.7398,
+   "epss": 0.729,
    "also": [
     {
      "source": "BleepingComputer",
@@ -2633,7 +2918,7 @@
     "Actively exploited",
     "Vulnerability"
    ],
-   "epss": 0.5547,
+   "epss": 0.8794,
    "also": [
     {
      "source": "Microsoft Security Blog",
@@ -2833,7 +3118,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0426
+   "epss": 0.0478
   },
   {
    "id": "1d247ef6f4eb",
@@ -3382,6 +3667,25 @@
    "why": []
   },
   {
+   "id": "3fe968de8788",
+   "title": "Critical vulnerability in Microsoft .NET Framework | cyber.gov.au",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmpLRVIxUHl0WnpDTjZXazdEWGFNeXI1ZnVzbTJKZmpjU0xIcWFzNG5mYjluWGZDVlFYMmlpdk1kUzNoYXpicktmQk1pekpOc3lNZ215WkJPaFJLVUc0SDc4THh2QTR2dkhUMGszVnRqMkIyaDd6akFCbmNPMnJ5UXA2WTN1OFU?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-10T12:00:00Z",
+   "summary": "",
+   "score": 12,
+   "tags": [
+    "Australia",
+    "Vulnerability"
+   ],
+   "why": [
+    "Australia",
+    "Vulnerability"
+   ]
+  },
+  {
    "id": "4d0f115b6452",
    "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
    "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
@@ -3852,7 +4156,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.1079
+   "epss": 0.685
   },
   {
    "id": "8b5bcb8e86fa",
@@ -3872,7 +4176,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.5547
+   "epss": 0.8794
   },
   {
    "id": "74106d7b090b",
@@ -4640,7 +4944,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0159
+   "epss": 0.0266
   },
   {
    "id": "e332fd43c5e4",
@@ -4700,7 +5004,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0249
+   "epss": 0.051
   },
   {
    "id": "f708e3c54188",
@@ -5934,7 +6238,7 @@
     "Vulnerability",
     "SaaS / cloud"
    ],
-   "epss": 0.0973,
+   "epss": 0.1168,
    "also": [
     {
      "source": "SecurityWeek",
@@ -6695,7 +6999,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.633
+   "epss": 0.7254
   },
   {
    "id": "4b3aec135898",
@@ -6946,7 +7250,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.1079,
+   "epss": 0.685,
    "also": [
     {
      "source": "The Hacker News",
@@ -6956,381 +7260,6 @@
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
     }
-   ]
-  },
-  {
-   "id": "05b2285dfdce",
-   "title": "Hackers now exploiting critical Veeam flaws patched in August",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-04T10:50:25Z",
-   "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "766acd3d5706",
-   "title": "KDB investigates potential customer data breach; financial authorities to conduct on-site inspection on the 5th",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iOXdZdzZ6bVAzd191TUF0TzdmdVJaUS10UVBSYTMtTlR1R1NGLWFXamdELTlrUklZTXVqRnZaQlNWZy1pbTg4cUUxOFgtWXRFQ25BdkVyeFBPNTdwZUMwTkF3?oc=5",
-   "source": "재경일보",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-04T10:50:04Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "6e430d660a7a",
-   "title": "UK Advances Targeted Ransomware Payment Ban",
-   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-04T10:42:06Z",
-   "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
-    }
-   ]
-  },
-  {
-   "id": "f1026d54089f",
-   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-   "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-04T09:44:22Z",
-   "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "7485b1cfc812",
-   "title": "Woolworths says 14 million Australian customers’ data exposed in cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1ZUaDdrSU9LbFlBU1NLQlF3YU5zYUpBRkpyVV9RUmpER2lWN1lobV9iS2gwY1EzTWwtazd3dE05c1VuSUVqU1Rmd0FmSnZTc1VHc1R6QTVaVkZManR3cmtfeGREV3c3SUk4SGZ3akFoZHBpakRnWkJuMkotT3hDaW5tRXoyQU4ySkh0bnJvcGNYTFBnbHc1MXdnRGhtVHJUS3JxSWsxRkxuaWM?oc=5",
-   "source": "WTVB",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-04T09:19:44Z",
-   "summary": "",
-   "score": 14,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5"
-    },
-    {
-     "source": "AOL.co.uk",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDRyNmk4N1ZtVGMtdzlVQUczNHdNUkMtN2VDVWh0SU9pZEp6MTl4S3k0UEo5LUFqckZac0VlOUpwREd2MWJ0azJMa1V1RVJVWmx1anRFWFEzS1hpTjZIbnk2T2h0UU8zSzZuYlVVNWJsbmRMM1lQY253SFlxeVRmMzNVT1hQd2lkRkxjbg?oc=5"
-    },
-    {
-     "source": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ2FENl9xR0gxWU1sdGozNm00WnFsSjMzVmFoQmFMQk1HSVlPYkdKZ1lQdXdLd0x0dnp1NVpSRldEdVdZZWw0NFN4ckxTQnNaRldiWmVUZnBZSUVwWl9LWS1Pd01zbjVteWdzVzJRWWxpdEZlcllBV2RUZmc4SXFXdVlsaDVqM2RRQXc?oc=5"
-    },
-    {
-     "source": "NTD News",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0VrQzdiSW5RbF9ocnRCUVJwd0RKaFhWRkloejAzNmdVUi1qWjgwSWJaajdNajhmN0szaklkeDJqLU9aNnl2Y20zZTkyOGM2bGRoSDNneXJycHloVWVUSXdsN0F4WmlzSFZHb0daVHNzNnlGWmFLMHN2WDBoMWJJbTNkeWNIdml6RjZGNEVaTXR6UXotZ0VDeFUzQUFPRGxyOHpxWVFQUWZvWlJRdWc?oc=5"
-    },
-    {
-     "source": "Insurance Journal",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WNzI4dTM0MmxCUWE2R0xFeUJKc3c2MUI5d25POXFUWUZhRTV5SWNMQTNmVFE4WlViYzVRdFVUUFdRc1ExZDcyYmp0UDN4WUpRVG1zb254MnlUV01MdGVtMUNJRWNocjVISmc4SFVHZ19CTFlVZzJWRnNvUUMtZw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c4cfaccd3412",
-   "title": "Australia's Woolworths Says Up To 14 Million Customer Records Exposed In Cyber Attack",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmgydDFCbW9wdmpxRFEyVWxLTjlPTVZrYk9aQWtIOGJwQ3NKZzNGa21jc3JJa2xraUEzNm9qTGgxZy1NaHNhZFJpNDhqTmpyalc4UlVwZGxlMWx2WUFhV2FtaXAzUW15dFQ5amRkVGczeWFodElrZEVfNTdPUEhfbU9obUQ1VkluM1NoWnZldE9JVTVwNjRodjFzZG5vSDZPLWJCYWV4b0dpZU9NRkxjTGtudTc?oc=5",
-   "source": "Mena FN",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T09:16:08Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "3aae7f73c268",
-   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-04T08:54:17Z",
-   "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "838a9eeee592",
-   "title": "Woolworths discloses data breach affecting 14 million Australians",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1U2Qjl5cVR6bnM3UjZoMGFRS3ZrcldXa3daX2hKTmFWWTVNVjlwUGZGV016T1hxeGMyd3paM1BGR0JoNGVoZ1FEWW16Ujc1V1JvSV9JUDRvTW91U2ViNGpwamthaW5KczlBV0hfaHFBcFhTYVlYTUNMcjI3VXBxVWtBdzFKLXNKVTRPbGFDUjJMeFZPREI5Q2ZIWDhBT05rZ1NwaVhVR1BSMGtPNmVjX0xqVmJqSDVz0gG4AUFVX3lxTFBTVTZCOXlxVHpuczdSNmgwYVFLdmtyV1drd1pfaEpOYVZZNU1WOXBQZkZXTXpPWHF4YzJ3elozUEZHQmg0ZWhnUURZbXpSNzVXUm9JX0lQNG9Nb3VTZWI0anBqa2FpbkpzOUFXSF9ocUFwWFNhWVhNQ0xyMjdVcHFVa0F3MUotc0pVNE9sYUNSMkx4Vk9EQjlDZkhYOEFPTmtnU3BpWFVHUFIwa082ZWNfTGpWYmpINXM?oc=5",
-   "source": "BleepingComputer",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-04T08:38:40Z",
-   "summary": "",
-   "score": 14,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "e4c28b463b9e",
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-04T08:38:40Z",
-   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-   "score": 9,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "271a70b72162",
-   "title": "McKissock Promo Codes for Real Estate: Save 15% [Verified Discounts]",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42TjBTQlJrbmtycFM4ejRMMll4RkJjM2VMUWg2ZVVkWF9yc2lZaTJ6QXg3SUxhZ194UzlJODFaU2lfbWg3SVEwd0owVks1YV9jM09SdUVOSDlhX1RsYTZsR0htalRtd1k2cEkzbjdCR3BBTEV2NEE?oc=5",
-   "source": "Miami Herald",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-04T08:26:31Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "be138bf98864",
-   "title": "DXC’s Xchanging Subsidiary Falls Prey to Ransomware Attack",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNS3RzQUhseGVlT2U3TEc4dnVOS3VaMXVqMVVjRUVlYUlMdUV0YUY0S3ZybHYtS0JEUG9KMVk0MS04c05DVkdfY0RqRmRwRnpVVllMZjhVTHRUWXdTU1g5MWl30gFiQVVfeXFMUE1LdHNBSGx4ZWVPZTdMRzh2dU5LdVoxdWoxVWNFRWVhSUx1RXRhRjRLdnJsdi1LQkRQb0oxWTQxLThzTkNWR19jRGpGZHBGelVWWUxmOFVMdFRZd1NTWDkxaXc?oc=5",
-   "source": "CISO Mag",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-04T08:10:30Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "1d49726d722f",
-   "title": "Woolworths hit by massive cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUXlxd1IzVENqM0FVZG5uSlRLc0N6SUdUaEFld0xDQUZlODZrLTRYV1RNNkw2cHlULWhhR1F4MnBFS1ZRVWpaRjVqMVFrcUVUaTlTQ2tTekdzY2w2U1Q4MDlFMXFKTTU4bC1ZQk9UcWZXc3lmT1BXMlBfcFFlbkZpcU1wenU4enBkdXphRUZCdG91TmlVelZKLWhvNHNpcWJIcUMtUHNDQmRTMEM5VXlheUtkaWJQb0xicExpUEV1OU8yeEVYNzg1VlNrR3gtMnNCSVBqSmpRYmV6bWxCeGVTamlFY0ZDQ254a3fSAe8BQVVfeXFMTWFnYURCSkxaOHd2VktIcGdoWlNLWkVZcGw3aVNTLWJvUzZ1dG9tNVlXOG56aW1YVFRvVHRxNFBXWUVPbGRENHQ5dDJLZ011YUkzd3Nha1owNnFCaFpSNEpCM2dGWV9aQ1R0ZGZSdkJOSXRLbklzN3ZqVW44STgzV3FrMmFCYzZ4bWtXOUJESk5tVHlwQXpwTlFGV0UxdjFzd296QUctUUsweFdNUTcycTE0R0hzZWNWdWUybFlWQUxPSFdtdVhfMGtfeWZvNDV6aE01WmNqaTQtWlh3ZE1pWEhCREpXNDFWdlpPUkVlZjA?oc=5",
-   "source": "News.com.au",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-04T08:04:23Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "ee8940b711aa",
-   "title": "Australia’s Woolworths says millions of customer records exposed in cyber attack",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVBlMVBKWkUxYjN2SnliVmhsbHYxSjFHdy1SQkYxRkMwdGhVZ1JNcW1VMDJsRUtZcGt2ellUeDJKMDUwQ3gwQ2FnLUhoUlFVeDhTQ0xOSl9SWHVzRUFMNWFteXFtSzFKYml5MzlPc01yWTZteXBYc0dwWnpNRVd3Zy0yZUg2a3p1eEUtRDZjYnZuWXZIQkJzaXY4SFdHOUQxeEMxNUYzTXN2TE9TWHphS1VJMERzZlJhZzcteDhBTGFiSHR5UldseFJsVkRlV0Q1MGdublFJMmtzZTQ?oc=5",
-   "source": "Free Malaysia Today",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T07:53:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "thenational.co.za",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzZMQVR4RWVFSG12YnhtV3Q2YVo5Y2d2cENIWU9ZS1BrbUprbWJ2djd1cFNrNFFRM3NWU3N3c2E0WjcyQ01UMS1YaVNWN3k4cWc0S01sTE1PRnhFdEExaU1iUFNYQ2cxQlhHbk9vTmxKZS1rMEJpTTNIS0lpU080aGdHOVJGVFc5TEJsa0xrMnJEQW8xRTNmTkZEWF9jd0RMZlE1OGxOekNObGRKYlFVRnNUZy1hQXVQNXlQV3VZcw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "924e41f241bd",
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-04T07:37:14Z",
-   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-    }
-   ]
-  },
-  {
-   "id": "bb0e8d1a1403",
-   "title": "Watch 9News Melbourne - Season 2026 - Monash IVF data breach",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0gxdjhLalNTdVhlUVFMV0lQeHdmOWotTHMxYlpOc1hGdzNIN290cG93YVU4MnRIQ290R2V2WTYtQXNmUW42a2tfS0xMdE8xWXd6Nmw5M1JSc0tac204RDFuOWFMWWptWUVmdU1uVW9OSkNHRTdLOHlNd21sdC1UcFZsaUJHVzduVHc?oc=5",
-   "source": "9Now",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T07:28:05Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOURfOGRhb0xCcGExNXd5UURpMkFqb25fNkctZm1ENGlNbHBIcGM0d3JxLTlRUC1jUjVIRG02TlFsSHBMOGpBZzlrbzhKRVBNOHNkOF85NTlHMXVxWC04ZDNLOGROb2JZVXZ5SnhUSm9Yc3lkUEtMSHpvOWpaNGltSEZVUVV1OWJYQmZLdklNOHp1Q2VSZnl4bmQ2Mlg0dFZRUlE?oc=5"
-    },
-    {
-     "source": "www.suaralandak.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdE9CR1dqREtXbTM2bkRmXzVOS0pJVG1DQm9QeGhHZ0VvT1J5Q2xrTGF4SnpSN0VJNzBBRXhESjZlVWNfTUtRY3BpODdMU3VaeDNtTGl6alZpbzl0dk84cFdBbC1NQQ?oc=5"
-    },
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnFhMTdZc00yVWVNcTdyblpwOTgtNmN3dTFFV1JSSFhaemJZUU9mXzhBMjd5V1JrNG9jQmN6UnFvSXFpNWcyclNUdHhWcFI3LU5JaktUaExRZ3h1aWFyNDZXejJXdnBGbXV6YjU2VVBsUWtSTjgwRmRzdnhiempqWnROYw?oc=5"
-    },
-    {
-     "source": "SMH.com.au",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEZ3cGVWNDBjd1o4U19YUVdNVVUzM3Z3OFA5dGMwb19Nemg1UUVSM0Z0bFdzU2VyZWpJcUlmR1Z1bUtGU3NvTW9vS0tGX3JWcC1TWU1tWlNSdlMzZzBMcnQ1THl6OTZSZFlRSE9kQzZKUndDeUpGVDBDQ1lLV1ZwOXVQMnNSdVFmRzNJMmI1dmd5b3JoWFB0VmRybjl4cDRoSS1lT0hMRGExSHM?oc=5"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
-    },
-    {
-     "source": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd2xfNjRubVhFX2JNaFdQUDNqY1FSOTBWaU9WSWhBTFIxSS1SeFpuY0RtbUFjaTg5eW5SYnFIcjhCejk0enlEb21tZTYxNnAzUnp2THdkcjdHejJucmQxT2lrYm9fYnlmUExZWDM5a0UxWlh5b0VyY2RaMXhPVk1vTnNjaVg3cnpjLUVGSUxCT3dwVm1lcmo5V3FTR2ZZYnpNN2szOWE1S21TZ1M4bjlVVGUycF9tckY3Tmk5TTBNaEpkS1hTLUVpZi1zNUgxcHJIUzNlTkkyOFpTMGM?oc=5"
-    },
-    {
-     "source": "Insurance Business",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTm1LU1otX1IxMGtyXzl6S214bElXbjRxb3FPVjVrY01uTWczWExib1RzWG5QY0pld192LTNQWDNJUDQySnRfQUF0S1Y2d1k2dmY5UlU5Zml6eE9LV09ETlZsdl9MUGFINWtJdU1lUW95UmJhQUd2Skh2YlFfYzAzLUZtLUFWZjRzSF9ra1VwZ0JNZGpiamx1TDBWLWRRa2UxMEdyMktUVFpoSThaWklUU2lwaHNyZ0RhdWVkQXVZc3B1cU9BbFlEUVBwUl82VWVzeG9kMTBwYko?oc=5"
-    },
-    {
-     "source": "Ticker News",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMEZNU0laTDJMUWhPRUNWN2dzdWwxZGZZYTBPbUxUS3hjUkR6SnBPSjhIYkVkc1JGdTFYYjlPaEh2NEtDXzJBaGIwdHN1a0hCeENhUW8tNkZXTG9HM0p0cVhLWEFUSnVCcWR6SHJ6Ujk4a0JIRW1ta3p1RWtsbERqTVRCT3FYQnc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "d90d73473f8a",
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-04T07:26:58Z",
-   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five…",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "f826bc33c8c8",
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-04T07:08:57Z",
-   "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be…",
-   "score": 4,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
    ]
   }
  ]
