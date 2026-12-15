@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:51:25Z",
+ "generated": "2026-12-15T14:15:31Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,13 +22,13 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": null
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -100,25 +100,436 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "error": null
   }
  ],
  "items": [
   {
-   "id": "1b776928d35f",
-   "title": "Spokane Colleges take systems offline following Monday morning breach",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnJXWkpNZVVSdlpjdC1seXRIOGlzYTdnYW5odUtyV2NrX212QkZOdzZXaWp1Vl9lRUFxaGh2eVYtQ280SmMxVTQxb2tmRE9tNVlpNFB2eHNOTlpNYjVFUVBaUUQyeE5UTXM4YjBZaGJxbTlCd0x5S3lRSHlYc1E5aFNGRC1Pb2tfVXZCWDVFSDlqaU4weC13M28tWDlsdw?oc=5",
-   "source": "The Spokesman-Review",
-   "feed": "Real estate cyber news",
+   "id": "690619d9124c",
+   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+   "link": "https://isc.sans.edu/diary/rss/33626",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
    "region": "Global",
-   "published": "2026-12-15T00:26:42Z",
-   "summary": "",
+   "published": "2026-12-15T13:33:19Z",
+   "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
+   "score": 3,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "7b41a388b859",
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+   "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-15T13:24:51Z",
+   "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .",
+   "score": 8,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "5ace6f632b7e",
+   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-15T13:19:29Z",
+   "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "d1fe99877d8e",
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-15T12:40:00Z",
+   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an…",
+   "score": 5,
+   "tags": [
+    "Phishing",
+    "Identity"
+   ],
+   "why": [
+    "Phishing",
+    "Identity"
+   ]
+  },
+  {
+   "id": "62d3a9ee5217",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-15T12:35:00Z",
+   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication…",
+   "score": 4,
+   "tags": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "epss": 0.0078
+  },
+  {
+   "id": "fa5dc94dd95b",
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-15T12:28:46Z",
+   "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "0775052771dd",
+   "title": "Webinar Today: Testing and Verifying AI Agents",
+   "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-15T12:00:00Z",
+   "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "22aca5320f7e",
+   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+   "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-15T11:37:57Z",
+   "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+   "score": 5,
+   "tags": [
+    "Actively exploited"
+   ],
+   "why": [
+    "Actively exploited"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+    }
+   ]
+  },
+  {
+   "id": "986159cb2074",
+   "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+   "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-15T11:29:22Z",
+   "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+   "score": 4,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "c6540ec126c0",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-15T11:14:19Z",
+   "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+   "score": 4,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "62a49de440a9",
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-15T11:00:00Z",
+   "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone…",
+   "score": 3,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "8a136bc71d88",
+   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-15T09:54:27Z",
+   "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "97523fa24044",
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-15T09:27:30Z",
+   "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated…",
    "score": 7,
+   "tags": [
+    "Data breach",
+    "Vulnerability"
+   ],
+   "why": [
+    "Data breach",
+    "Vulnerability"
+   ],
+   "epss": 0.9999,
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    },
+    {
+     "source": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+    },
+    {
+     "source": "ACSC Alerts",
+     "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework"
+    },
+    {
+     "source": "Cyber.gov.au",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmpLRVIxUHl0WnpDTjZXazdEWGFNeXI1ZnVzbTJKZmpjU0xIcWFzNG5mYjluWGZDVlFYMmlpdk1kUzNoYXpicktmQk1pekpOc3lNZ215WkJPaFJLVUc0SDc4THh2QTR2dkhUMGszVnRqMkIyaDd6akFCbmNPMnJ5UXA2WTN1OFU?oc=5"
+    },
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+    }
+   ]
+  },
+  {
+   "id": "b45df9eb9880",
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-15T08:47:51Z",
+   "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "a4359fabca1b",
+   "title": "Australia is suffering a massive wave of cybersecurity breaches. Here are some of the most significant.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeGVQVzd2TzYta3JHN0RvQ3JobG5VQlBXRnVXOW5TNEdta1dJMDVmT0ZOSS1LaEl2ZURPV0RHWkI4aHVtR2tseG9JM3BhMncyZ1NIdU1wMUhmYnFfRVZVUzJIOFc3NmRfaUcwU20wWTRVQ3lqV3NUaDN2UFpOMl8zS2luMUZZSjM0Qmg0ZDdFZExJYWM?oc=5",
+   "source": "Mashable",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-15T08:46:55Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "c3ab90fb3a92",
+   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-15T08:46:42Z",
+   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them,…",
+   "score": 3,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "0d9b87f7da1c",
+   "title": "‘Major incident’: NSW Police and Legal Aid confirm data breaches on websites",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaFFuRWJlRnBTVUhyQUdyUV9IZGFjbzEyZEZpb3Z5VUY3b3BKcUhHUzFjN2k1ZHJmdnhpV21lNmN4SEpoMERSUTJyTHp3OFNHUlp3QUVyUFBTbE1xV0hyc256c29LTUVYRkxwX3JGZ3lYWWt0dDdENVJUaTVvb1ZtVVk3RS16WXJmMlp0cTdRdHBtcy1WSUFHaWR6VmNYRk9IMXVpeW5oN0FSYjQ5T3NsWFcxSTVSSnBZN193aUhrLTJJM3hpYjdlZk1Eb0dZd2EtaTcxRVBsVnhWeWRiZ2hDc2x2c0RkZm9sOEdpZW5jYm9IWWF6VWdj0gH8AUFVX3lxTE1XSkJtNE8xQVZpWFVhT01aVzFaV2hUV2EwWmx5VzN6MVItVFZfTDV2X3ktb3F6XzcwZV9QN21kRTRKOHhKRW1SbDg4YldmejRweGhfT0Q4Y3J5SnNhYjRzYkFZMmV3OEZDbjVKYmlCN0NxMk04UVlYb3hILTNvdHpjXzA2TFh0UnVjUlNGT2ctSEJLRkFWRU5CYWZFU2VOX0d5YXdrbGdPUndrZGR3M3p3MjB6dnhXOFF1T3FZbjRMYmJacEp4LXZNS0lvWC1aVm9kRUtBLWpHZ0RITlJfX2xHUjViaktjYm1GTWZjSnNQWEdPSzQtazZYY0JGSg?oc=5",
+   "source": "News24",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-15T08:00:26Z",
+   "summary": "",
+   "score": 6,
    "tags": [
     "Data breach"
    ],
    "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "c5bd04e3d0a0",
+   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+   "link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-15T07:56:38Z",
+   "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "088208b1e502",
+   "title": "NSW Police confirms data breach on force’s website",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSkwwa1c5d01rWDdDOTdaeUZrS1R1QXRreS1NU2lyU2hRMjdPX19mSklIc0VNYmtuTV9OblVFbjJQYmQwMjItOEpINnRTN2hZNlM3WWpreHVEZDR4OHhhMGhMR0hDQm5neUx1MzBTaThGXzIwZ05IQ0dzSkk5SEFxRDNwZGVTc08yamxzRFYzVXNvSVpHU1hxU3RuWUhxUDlHdkFuUU81ckhvajRmMjh0Nm5pbS1VR1FGel93SHZyVmJPZ9IBxwFBVV95cUxQbHlsb21OWUhSQVNhcDNUMUpWQzdaODVtOEdQa1JnRUdfOUp2U2tfM2gyVU5KQ0JIOWowcnVzTHFoNkFKaVFxbnFXUTdGSHZCUU85NEtRRVdVeDEzS3Yza0gyNzFpRFFTc1pDb0FCLXRBSFlXV0JndWZ0OVlLMFA5RU53aUNXdWVYWWJqdFBpcl9uNDBUem5HY0Y5M3U1OG5yTC1hbC1ael9pell1Sm9wNXFzU3Jnbjk1YXFwb2NnQWRMTDRsVUM0?oc=5",
+   "source": "News24",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-15T07:33:11Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "4941ee6ec476",
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-15T07:29:12Z",
+   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "78bc1e7ac4a6",
+   "title": "New York Real Estate Financier Arrested in ₹3,686 Crore Investment Fraud Case",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iQmF1dnBpdzlYVUdHUFVLVVVjZmVWZ3B1NVlRMkpWVFU4aFVmd2o2TFFJX0puaUY0OTRSdjFEekhVZW9zYnBkN2M4QTIzdUZwSll3UERxaGk?oc=5",
+   "source": "The 420.in",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-15T03:53:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "0719894727bc",
+   "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+   "link": "https://isc.sans.edu/diary/rss/33624",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-15T02:00:03Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "6f70c6caf2e6",
+   "title": "Opportunities for AI in cyber defence",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcURjUllaLXFMdF9PUklnRUVORUdTRkZFazlGdk95QzJjZkppRlNBclQ0NG1oT2xlNUtQSXh2bXpZTWp2RXYzWmpHSFV5NFVfTHlaaENJcmZsUnJlMkY3SDZob19rbG1jOVZJOE1nak9RYjZldTZCWEw5WlR5dDRqa2NybnI5YzY2ZFY2ZXREcmtaV0FmXzczbGRrRm5zYTI3VDJVMjJmNA?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-15T01:53:44Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
+   "why": []
+  },
+  {
+   "id": "15e1ef6055d6",
+   "title": "Australia Post data breach raises concerns for retailers",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1h2c09Bc0psbi1tRTBRaFBjOUFqclZGblZIMU9XTTVkRVhYWU9CVzlscklOamNXdTEtU19qWFJ0aldIQXUzMTl5VjktNV9ud0ZxdWsxeElYSjFXQ0dSOXlzYjVzSXFWUHNJUGhPYmFFVlc4M0lNazZFazhINXFFSW91ZmJDelJaOXdYSTlGanpzN1Rydjg0MEZmdWNNUjlLaUc4Sjl3?oc=5",
+   "source": "Jeweller Magazine",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-15T01:23:07Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
     "Data breach"
    ]
   },
@@ -215,6 +626,23 @@
    ],
    "why": [
     "Vulnerability"
+   ]
+  },
+  {
+   "id": "1b776928d35f",
+   "title": "Spokane Colleges take systems offline following Monday morning breach",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnJXWkpNZVVSdlpjdC1seXRIOGlzYTdnYW5odUtyV2NrX212QkZOdzZXaWp1Vl9lRUFxaGh2eVYtQ280SmMxVTQxb2tmRE9tNVlpNFB2eHNOTlpNYjVFUVBaUUQyeE5UTXM4YjBZaGJxbTlCd0x5S3lRSHlYc1E5aFNGRC1Pb2tfVXZCWDVFSDlqaU4weC13M28tWDlsdw?oc=5",
+   "source": "The Spokesman-Review",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-14T22:04:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -319,6 +747,12 @@
     "Microsoft 365",
     "Identity",
     "SaaS / cloud"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+    }
    ]
   },
   {
@@ -505,23 +939,6 @@
    "epss": 0.0426
   },
   {
-   "id": "2e4e0e7733c5",
-   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-   "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-14T13:16:33Z",
-   "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with…",
-   "score": 5,
-   "tags": [
-    "Actively exploited"
-   ],
-   "why": [
-    "Actively exploited"
-   ]
-  },
-  {
    "id": "44d4ce5377d1",
    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
@@ -563,25 +980,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "1ac1c1c88ca9",
-   "title": "MedCom Solutions Data Breach Affects 500,000 People",
-   "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-14T12:19:01Z",
-   "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ]
   },
   {
    "id": "6e879cc02750",
@@ -1325,6 +1723,12 @@
    "why": [
     "Microsoft 365",
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"
+    }
    ]
   },
   {
@@ -2229,7 +2633,7 @@
     "Actively exploited",
     "Vulnerability"
    ],
-   "epss": 0.9999,
+   "epss": 0.5547,
    "also": [
     {
      "source": "Microsoft Security Blog",
@@ -3630,6 +4034,19 @@
    "region": "Global",
    "published": "2026-12-09T16:58:35Z",
    "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "39a3bbac228d",
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-09T15:41:45Z",
+   "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
    "score": 0,
    "tags": [],
    "why": []
@@ -6914,409 +7331,6 @@
    ],
    "why": [
     "Ransomware"
-   ]
-  },
-  {
-   "id": "b8de7d960a25",
-   "title": "Australian supermarket giant Woolworths reports data breach",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWVSeS1yOENmSnZWa3pzOU50ZG5HTk8xUEFhTERraURoai1EX2JjWWhXNWdFdHNGMThadEVfa0VfRE5JelVVenZkejBieWgyR3Z0eHVDc0xJVkptemcyTVNlem5rVG9WeDNmUmliTEFleEVjZVJfZ0VxT1R3d2JkMmc4ZjlPUzlhTnJv?oc=5",
-   "source": "The Sun Malaysia",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T07:06:20Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "8c79bafdd346",
-   "title": "Can I get compensation for the Woolworths data breach? Not yet: no claim has been filed",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTDRKS2tQTGNYeEpIUEd3bTRmZ2gxUU9PZ2NxUEstc2pUZEJXRnhTMEdfVE5PRUVKWUgyUlpoT1AwV0MyZUtvallXMTBfZTRTZkoxeWZ5TlNaSmhma2diSVlHTnRvQmdNZlJCZ1ZwTm1zSHRycG9iN2xxOWxiSEk2NHdxeWJvS21yX3E0emxObmRLZ0I1UU90VTBwM2c3WVlVZlBxZkg0NERVdWhON0puNEJ3TQ?oc=5",
-   "source": "Nacionale",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-04T06:50:45Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "35534346b6f0",
-   "title": "The Australian Government's lead for cybersecurity. The ASD's ACSC is part of the Australian Signals Directorate.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWNBRERoNnRuZHl1blFGOERVNGs5bGhYNlhwOEZXSzFtcGZPNkQxY0Z4VWVpUXkxUTcxWkpuZkpxSTBkWEU4RUJGSnRjWWtaSXBnLV9tN21UM3k2Z08tMnhzWlgwSnNOcVROSDlyWFdndmtSSzhYX3dUVzF5dktSLXpwbGJBODFSVy1YWHh6TWdzaFU5SlZYYXhONUgxQVpSa0pfYzFCQjFEdjdI?oc=5",
-   "source": "cyber.gov",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-04T05:49:52Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Australia"
-   ],
-   "why": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "caa11bc6800c",
-   "title": "Teetotalled: Dan Murphy’s confirms data breach impacting thousands of customers",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGFUbzQxaWFtWFNSdHB4WGpCUDdQcnAyemRNUU12Y3Y1dlRXa01UcXpISWVJRW9XRVRHcnRIeFN5S2ZUU2R6TWFPUVJicVRCVFF2Yks4S2ZyNU5sYllWM2F3bUJieXRfR2x4TjRmRUp1Szk2QlQyUWE1dEY5U1ctUUt0RE9HVUo3RXA5Wkk5cWJMZVQtV2N6WEJKaW0taHUyd054amNhaTNtZ3J3SGJISGZ0ZmhNenJLX2ZiWkhJVGE?oc=5",
-   "source": "Cyber Daily",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-04T05:24:18Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRmNzMEtFbGVKWldjbm1FUGQ3Y0hwT1FheDdlSklTYTBGUHNnUUUtWHRtR2RnZXFURnRKNkZDbWRqbXk3NjlScHJFc0F5MllhQ1pBaWVJbDRQTzlJb1VEckZpSG9Dei1VdXJuRE9iMkdDNkpwaXgwd2xaangwLWNodHZneGp0WnBubFlnUHFzeUhrNUxIaHVoeDlLeW9YcXZvcUMw?oc=5"
-    },
-    {
-     "source": "InDaily South Australia",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb1RrTkVVZ01vSmIxaWpQMEdFUzBhaDRIODB0bGdYWlZUTTRJSUp0TERBWEVpd2NPanFENGZGTTdFV0U4X3RZNzg0aDhhSFZwWkZWX1JDVHpya2c4NlcyUDlfME5RalljbktuOFpzbmVEWXBuX0lFalVlZm5oQVhOOG9VNmYySUJ5dS1mVHlnd0RaY1NseFF0cjRFZzVkYmR1OUpzNDh5dw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "be7ce632f590",
-   "title": "Woolworths confirms cyber breach of 14M-record Australian customer database, restricts Everyday Rewards",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUVdnN2EwOTZjTzJOSDl3QkMyT3hIVWNERUdsdFJuRnZXZ2NCdUVMXzJuenZIYjhLRTR6ekkyMjQ5WGR1Z29vOWp6cHpHT0ZUczZMWjFsMzhjcEJnblBmM0UyZzB6SXpzaTQ1YjVBLUJmZnI0bUJVS1YwNHRGWUpwaUlFUXNDTGdLR3FwdGE4TGFjMFpmODZoWi1hNDExY0lQVTZlNVNPaVYybml0YmZZc0VhamN1TVdoWFlRTlZhUWU?oc=5",
-   "source": "MLQ.ai",
-   "feed": "OAIC / Privacy news",
-   "region": "AU",
-   "published": "2026-12-04T05:16:58Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "openclassactions.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWk1WG5NYk5ELTFvWHMzcHlhS3U3eUh2bU1RTmUtc2Z6Q1hqdVNUeGlLdWpSdWdObXRnOFBKLWJ4TWtlLVZYNVFTT1hKRVFXaURQaFlqR2VnSkpSWk5NZE45THk4SWtpRlFSRWNYUVl2QVh3WkxJSWl6Y3hZNDFTT0VCdERjMGlNdjdwcnlmdEU5Qzh6RHpKNEdUeXk0cHVRbFVJUEFWQWYtdw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "707cd418dbb0",
-   "title": "Woolworths says cyber incident exposed database of 14 million member records",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OblJHd2Q5WmpLbzBpU2I1SDJZbm1XQXBJd2Z5dFNkUTU5RDBfWXpkNG1qOVgtN1hzVW9BWGRQTEdKSHlhZGtNak1zRjJ3Rm4wcW9OUVc1VlRCak1Vd2tUTGt4UUhvbndsUFBDd3Jn?oc=5",
-   "source": "Sun Herald",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-04T04:40:06Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "Australia"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "7NEWS",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONnZjaWlwVVgtVGdudjFhTTNPWDRQamo3MU5TX0ZNdlNKUGFJZHBjZ3diSnVQUy1ZVFhZRUp1MlFuS21nQ1VNM3E3THdqdGMwdV9KRHd4VHVrRGRzX18tTVFCdDlxQy13OGVSaUJ1RVR3VlgxOWx4QmhoQldKLUZyZjc0eFQxQ3c5dXNPQ0VqMG16d1ZhVU5DcDJEOGJyVzhrdlZ2R0FjTDdMVXY5VDN2d3hTQ1d5QVBZa2RoMzNEVE51SFRzU2d2NTQwcS1vMEc2OWZBd9IB2gFBVV95cUxPc1U4UXZNM2NObFZGODRaR1RoMWhuOEhwQ1pIMVZ4cDJCa0JUZWZoWGVUam96elJsU2kwbE9Sc1pySFJMWDFFNTFYNUp4c09MT0JjUGM0cnh6TVJDNGRiR09IdGRPb1BhY1p3cEJESWRXRFRHdmgtRHYwbWYwOFkzRUlWc2pNZzliOEx3ZzkwMm1qY2w1cGQ3VlNxZzF2RW41bHZtNUY4UHplUEpsTTdnc0R1WEFwOEhGREo2NFJpSTZYVWVsc3cteFZqZTI2VmJUcFBNMmg5QVJvZw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "8074cbb1973b",
-   "title": "Woolworths data breach has the potential to be largest in Australian history",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlEzbm1YM2RTaXZlX2ZPQWlCWE5UOVJlQnBZaUp5bXJjcktZaW9MUk1qVEE1SGRVclE3OGxEdEZfVko5ZGF0RW0zZWV6WlFoalJvdFF3WFBpSnBsMUV6STJ1NVRBbTlvTl9sYXA1TEVueDFGZERiU0xFS3dFWlZqS1B0bFlKQ0pIV1FrNlZYR3otcFFVR3c?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-04T04:20:18Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "a459ad83b24a",
-   "title": "Guidelines for cyber security incidents | cyber.gov.au",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaG9EaDJSdEd1QUJDMXlBLUsxY0RuUDJjUHpyV0JwQUxmRXZqWkxLY2I2QzVkT2pBdmNfT0JEb2k5Wjh0d1JKOFRTSVk2enpGN003QjJTdmF5dU81eXNCVjZ1Z0NnZWVNcEhRM3NSUU96NjVRSHpVbDNwcFlyaWdfbGJB?oc=5",
-   "source": "cyber.gov",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-04T03:48:43Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Australia"
-   ],
-   "why": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "4f71df926cda",
-   "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
-   "link": "https://isc.sans.edu/diary/rss/33574",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-04T02:30:12Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "61106af58b40",
-   "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-04T00:00:00Z",
-   "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations,… CISA remediation due 2026-12-07.",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "epss": 0.0973
-  },
-  {
-   "id": "f03f9196b465",
-   "title": "CVE-2026-80325: Ping Identity PingIDM — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-04T00:00:00Z",
-   "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain… CISA remediation due 2026-12-07.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.3244
-  },
-  {
-   "id": "d82c2a3f3138",
-   "title": "CVE-2026-80326: Ping Identity PingIDM — Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-04T00:00:00Z",
-   "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain… CISA remediation due 2026-12-07.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0253
-  },
-  {
-   "id": "7689f1d56a2e",
-   "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33568",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-03T22:54:45Z",
-   "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "c304995626e0",
-   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-   "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-03T22:51:31Z",
-   "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "ef77bd9e0205",
-   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-   "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-03T22:27:31Z",
-   "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "8d874a183ff4",
-   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-03T22:14:03Z",
-   "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "7f3c696583b1",
-   "title": "Japan's Crypto ISAC Teams with U.S. SEAL to Speed up Breach Detection and Response",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPek1iWHZPTGVYbUVWbVJDelpwUWMxYTB1eHdWZTZuOXctdmhtYy04TTUzNEQwOXNzYkhCQTdaR3NrOHFIMGh5TTdKdHExNmtXQ3dleGlKa3pKV2EzSEdiZjBGY2xEOTZsM0RQb0RJMHNndWJVWlNPUFpLZ0ZRaW9TaUNnZ1NLOWkyZzE5YXJkQndudw?oc=5",
-   "source": "Briefs Finance",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-03T22:10:00Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "fd6efd20b3ef",
-   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-03T21:47:22Z",
-   "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-   "score": 3,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "53b81878a034",
-   "title": "11 gov’t offices flagged for data breach reports",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU25taktkN0VzRl85SXd5T3dYdklsNVA2dUxXbS12QXVrUTdVOF9IOTlud3VHRFFYOHJQTlFPYnYyWE1URUwzSW14U1hNUkx6aXlNZlZYQ1NqcWQzX2JyOE1aOEMwd2NnYjlPUzZ5NGJQUDRyVFAwZzRseThUQjNvOGNtV1RpU3Rva3EtMjFn0gGTAUFVX3lxTE8xdkNkOHpGRWFOYjRiZEFicWp4eThYWnZPSVZjT2kxenB4bXlPa2xCeF9BS0RNZXRXZDFjX19EVGlJSGNxOURVQ3NZaW1jQWxydmpGUXlsa2pJRUhsSjNUVVZjZDRHS1VuZk8yanlZWlZrVDQ2NXFBbXhNVnBXYV9sU1QwMHJoR0xlbGg5SFpBcGxpdw?oc=5",
-   "source": "Inquirer.net",
-   "feed": "OAIC / Privacy news",
-   "region": "Global",
-   "published": "2026-12-03T21:42:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "7545287f0d70",
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-03T21:39:06Z",
-   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "6107bed1cb4b",
-   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-03T21:23:04Z",
-   "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "9f890f579048",
-   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-03T21:04:26Z",
-   "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "edbff4d52e90",
-   "title": "Globe and Mail says customer info exposed in cybersecurity breach",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHRnZVRjB5ak9KVzJGenhhUW85RUJ1Ymh1MklXcFpUZDl1NjhneDF6LXhsQTVhNXFjNV84?oc=5",
-   "source": "Howl.Link",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-03T20:56:16Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   }
  ]
