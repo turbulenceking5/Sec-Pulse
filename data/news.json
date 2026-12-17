@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17T01:47:19Z",
+ "generated": "2026-12-17T09:55:14Z",
  "sources": [
   {
    "name": "ACSC Alerts",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 5,
+   "count": 7,
    "error": null
   },
   {
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 2,
+   "count": 5,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
@@ -106,32 +106,13 @@
  ],
  "items": [
   {
-   "id": "25817a02b56c",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-17T01:34:34Z",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "why": [
-    "Data breach",
-    "Vulnerability"
-   ]
-  },
-  {
    "id": "fedf81130537",
    "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeS1NX0dNeGdEZEQ5LWo1Y3lVSjg2clV4cXUySWJiUHVEZnR4RGw4M0pNcTNIZHJ2eXlyUnJ0S0ZPY1RhWGJhU3dJZEZUY3hMSzhSZ3JsZlVQclMyeEtheFNiUmlnMS1wTGtldldTYlFROFQzYm9MQTFlVUNUNHhYSmluUmpaTktxTEptLWJyQ1ZBemQydlBhVk5IaFRYQ3BWR3hIUmZfT3lkNVB6M084T0N3eGZ1WTB0aU9hNGpTdmU4RmdQX0tTbUhKb0laR0JjWGhZQnVleDMwcmJESzVHaDZIclpLOFgxcjZVWnB5VWhoZklCbmpSMFhwdHZPWkVaTVYxRjVjOWZRNGc?oc=5",
    "source": "The Guardian",
    "feed": "AU breach news",
    "region": "AU",
-   "published": "2026-12-17T00:48:00Z",
+   "published": "2026-12-17T09:25:01Z",
    "summary": "",
    "score": 13,
    "tags": [
@@ -141,6 +122,281 @@
    "why": [
     "Australia",
     "Data breach"
+   ]
+  },
+  {
+   "id": "7852360d63cf",
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-17T08:47:35Z",
+   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "7829509fb294",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-17T08:36:28Z",
+   "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has…",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "f999c1ba40bf",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-17T08:30:11Z",
+   "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work…",
+   "score": 7,
+   "tags": [
+    "Phishing",
+    "Identity"
+   ],
+   "why": [
+    "Phishing",
+    "Identity"
+   ]
+  },
+  {
+   "id": "13cb8a387c28",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-17T08:01:26Z",
+   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The…",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    }
+   ]
+  },
+  {
+   "id": "d8320cc8fcca",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-17T07:14:15Z",
+   "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were…",
+   "score": 6,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "a73306e7993e",
+   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
+   "source": "RNZ",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-17T06:19:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "abbda4a40d39",
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-17T06:00:00Z",
+   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "eb8762c7dcea",
+   "title": "Australian fashion brands Hello Molly, Scanlan Theodore in international data breach after US tech provider hacked",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQU9hR0hMYVZSY1pnRm5PcG5Qa2dTWU5NbTdUOW5fbDJod2t1VUk0eDM3LS1kMjA4V1hzR0k0SGMzQXZHVElJLVlBOW1XRDd5dGd0SVczSUZQejJsZkZtekh3YnQ1VXNsYmg4aHA5WFBtZ0NRRUhCejlQUDJyZE12Tm9ZdWcyQmpHLVdVMTREdUJ3MnRTOTRudmlxWlZsVnZfeW1MTTFZc0ExTnZhd1IzckhsUnM3WTJlS3hDOHJJQW8yZTlRMnhjNmZWa2VIcW9wVmY2UzhiYVlmT1hjZ3pOUmdjXzRVMkExV1NEaU1jSjVrcFVnQ2fSAfsBQVVfeXFMTU5WQ0RTZzMyRE1iVXpsN3lDS3NZRFlEWGIzS3NxX1Zqb3luZDZwaDZGbEhPZGNBTDFYVDZOZnQwYW5MYTJkMS0wZWxtaUg4WEdvcFFEUEZ0Q1JGNlhzN1N3WExHcVlhSmwxZEpfcmFzOE1MV2J5TmdBN0UwM2JHR3ZFaGh2NEpoQmp5MVZPVFczeXZDLTJIVksyQTVTVUFiR0NaY1ZrX0d3a1l2R0lrVHpQS2dkQ3AxbTBhWXNLTDNrZlF4VE5QWU9VQ282MFQ3N1Qtd3NRak1ZelpMTEI0VFpYdmt5cUtHRVNiRjFXY0h0aXNSNXpCQk50Vmc?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-17T05:49:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e46542bc369e",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-17T05:31:30Z",
+   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "bd106659f970",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-17T05:16:22Z",
+   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to…",
+   "score": 8,
+   "tags": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "epss": 0.0247,
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    }
+   ]
+  },
+  {
+   "id": "56d4299c9cb5",
+   "title": "Isentia shuts down platform after cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3lUUnh0Q3ZCSlY1UzlaN0tCYXZuZTd0RzVGOHExWXBmX05CZ0xaSHlqVi1ET0xJNXB1SXZOQ3FJSjZ2S0NpZlVmSW01bXpRMV9vd0lrRVZKLXBHUFV2dkVvb2J4T1preUpQSXFFVzBEQ0duNEJwR3JlRGVBZnRGM19JRVg?oc=5",
+   "source": "Mumbrella",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-17T05:14:43Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a54ea8bbf4bb",
+   "title": "Yotpo data breach hits Australian major retailers. Here's what you should know",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-17T04:25:54Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a4ba19512490",
+   "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+   "link": "https://isc.sans.edu/diary/rss/33634",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-17T02:55:12Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "de13c31cef50",
+   "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+   "link": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
+   "source": "ACSC Alerts",
+   "feed": "ACSC Alerts",
+   "region": "AU",
+   "published": "2026-12-17T02:21:32Z",
+   "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Australia",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "Cyber.gov.au",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWVIRWlFNVQxd1ZjMHc1UDBxbmRLNFZnZm5zc2R3TEc3emxxdHJuaElKWlJfc196YU5Nd0hGUTdlVzBuU0ZJeTcwOExkS252cUpvYXBOem1FQTdCanBfMlM0VUhrSGZtVTNHSnZVTnpZQ3hEUC1sWTR1WHJGRmpBbEhBQnN3bkJiUl9PWTNfWEdNQzNaQjZZ?oc=5"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    },
+    {
+     "source": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHFCSlhWNkVLbFVBbkVQYnVZRVdxNVNRVHh2dFQ3bGxsa0JrdnZ0WXRRektIUHN2NW01QjhuV0JEZ3hFYUdpRDJHeEYwNHRSTks0Wm9MWUFwamhkdGZsUVMxWkt0YWtvekNVdGpaUk9hMjVtNEJsMU9uVUJzSGFIT0FtVzI?oc=5"
+    }
    ]
   },
   {
@@ -247,25 +503,6 @@
    "why": []
   },
   {
-   "id": "05223b703a89",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T20:42:34Z",
-   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "score": 3,
-   "tags": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ]
-  },
-  {
    "id": "548c8e1007f2",
    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
@@ -303,33 +540,6 @@
    ],
    "why": [
     "Vulnerability"
-   ]
-  },
-  {
-   "id": "85e7263061ac",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-16T18:49:03Z",
-   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server,…",
-   "score": 10,
-   "tags": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-    }
    ]
   },
   {
@@ -478,26 +688,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "c267cac1c798",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-16T14:22:28Z",
-   "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Identity",
-    "Vulnerability"
-   ],
-   "why": [
-    "Identity",
-    "Vulnerability"
-   ],
-   "epss": 0.0247
   },
   {
    "id": "778c950778a0",
@@ -757,25 +947,6 @@
    "why": [
     "Australia",
     "Vulnerability"
-   ]
-  },
-  {
-   "id": "a73306e7993e",
-   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
-   "source": "RNZ",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-16T07:28:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
    ]
   },
   {
@@ -7174,161 +7345,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "65450432c9b7",
-   "title": "Parnas Hotel Confirms Hacking Breach; Number of Affected Customers Not Disclosed : Business/Industry : JKN",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tVGpPRUIxcTNKSXRfdVd1NWp3bTZaTzJxT0xoTU9NYnFUZ2h0dDQxWUp4TGNaYUFYOEUtU1d0VGxlSnJEWWNjb2ZIVUdKZjg0eldHc3ZxY24wVlBGSllXb3Nn?oc=5",
-   "source": "재경일보",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-08T00:10:05Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "ea24c16257a0",
-   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-07T22:53:21Z",
-   "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-   "score": 4,
-   "tags": [
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
-    }
-   ]
-  },
-  {
-   "id": "6f738bba5922",
-   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-07T22:32:02Z",
-   "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "1818d7c6d94c",
-   "title": "The key steps Woolworths customers should take after data breach",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejdUTDd1dE9jNXVsR2ZTNjdXZ0c4VFdDZWVjYmFCb2g4aTlwU2RqMXo1d29EOEdUb1BUb2JRazlOR2w3TGxQV0pHMjBqVTFac09YT21kWUFUMDc1dWhMNjE4YWw4V01feURnSnBMM3gxMTJNdnhsOUdoS016UWl3R1RBQ2ZBWWhXSjVsNTkzYlU4S1U0VUVET0drUWxxOEFzVWFPaVZfbzlHQQ?oc=5",
-   "source": "Nine.com.au",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-07T22:03:03Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "2a97e2a3b2a6",
-   "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-   "link": "https://isc.sans.edu/diary/rss/33584",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-07T21:49:52Z",
-   "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be the shoulders…",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "167a8a0811fe",
-   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-   "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-07T21:35:47Z",
-   "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-   "score": 2,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "77b40e38b782",
-   "title": "Japan's Biggest IPO Scrapped as WHI Holdings Cites Data Breach",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUp0c3NBbEJkNzBFOWRRSlYzSU83OGdHRG82QnlDSnpmQTByNzRNUHJXYVV5T1prNWZVNFNyYVZMdDJ4c2hfTGM2SEsycHowNlY2OGEwUXh4YVZ5ZG5nZnpMX3FUNV8wem9faDZsblE1SFRDZXRYZGJSa3ROd0xhTnBDX0hsaHVlTFBFWmpYY253OFdZdlk2ZjN3?oc=5",
-   "source": "Seoul Economic Daily",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-07T20:52:13Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "ea1e6a89dfe2",
-   "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-   "link": "https://isc.sans.edu/diary/rss/33582",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-07T20:05:35Z",
-   "summary": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "4f7e68e6c7ce",
-   "title": "HashiCorp GitHub breach exposes keys used to publish software",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-07T18:25:28Z",
-   "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "Identity"
-   ],
-   "why": [
-    "Data breach",
-    "Identity"
-   ]
   }
  ]
 }
