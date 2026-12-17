@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:26:32Z",
+ "generated": "2026-12-17T01:47:19Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,19 +22,19 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null
   },
   {
@@ -106,6 +106,44 @@
  ],
  "items": [
   {
+   "id": "25817a02b56c",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-17T01:34:34Z",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach",
+    "Vulnerability"
+   ],
+   "why": [
+    "Data breach",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "fedf81130537",
+   "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeS1NX0dNeGdEZEQ5LWo1Y3lVSjg2clV4cXUySWJiUHVEZnR4RGw4M0pNcTNIZHJ2eXlyUnJ0S0ZPY1RhWGJhU3dJZEZUY3hMSzhSZ3JsZlVQclMyeEtheFNiUmlnMS1wTGtldldTYlFROFQzYm9MQTFlVUNUNHhYSmluUmpaTktxTEptLWJyQ1ZBemQydlBhVk5IaFRYQ3BWR3hIUmZfT3lkNVB6M084T0N3eGZ1WTB0aU9hNGpTdmU4RmdQX0tTbUhKb0laR0JjWGhZQnVleDMwcmJESzVHaDZIclpLOFgxcjZVWnB5VWhoZklCbmpSMFhwdHZPWkVaTVYxRjVjOWZRNGc?oc=5",
+   "source": "The Guardian",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-17T00:48:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
    "id": "fe64bcefc279",
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -157,6 +195,23 @@
    "why": [
     "Data breach",
     "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "3d530e92fc9d",
+   "title": "A hacker claims to have stolen data from 1.2 million McMaster University students",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWkl1a3o0cTZYbFBseWpraGNHX3hYaC0tUGFwZEp6bktuc3h3TDRMOWFLSzcybEZMOUNkYjFLOFB6bWlvSHdtdDNFMm15SDY1STJjeVZnVnBKQld2UWJMc2R3RkgtWTR5SGdBWXNucm9ucU1sVGxkSkRaVDU4NmE1LS1R?oc=5",
+   "source": "Toronto Life",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-16T21:58:50Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -741,25 +796,6 @@
    ]
   },
   {
-   "id": "fedf81130537",
-   "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeS1NX0dNeGdEZEQ5LWo1Y3lVSjg2clV4cXUySWJiUHVEZnR4RGw4M0pNcTNIZHJ2eXlyUnJ0S0ZPY1RhWGJhU3dJZEZUY3hMSzhSZ3JsZlVQclMyeEtheFNiUmlnMS1wTGtldldTYlFROFQzYm9MQTFlVUNUNHhYSmluUmpaTktxTEptLWJyQ1ZBemQydlBhVk5IaFRYQ3BWR3hIUmZfT3lkNVB6M084T0N3eGZ1WTB0aU9hNGpTdmU4RmdQX0tTbUhKb0laR0JjWGhZQnVleDMwcmJESzVHaDZIclpLOFgxcjZVWnB5VWhoZklCbmpSMFhwdHZPWkVaTVYxRjVjOWZRNGc?oc=5",
-   "source": "The Guardian",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-16T06:22:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
    "id": "7241a00f6fb4",
    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
@@ -850,6 +886,23 @@
    "why": [
     "Data breach",
     "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "5a785ecfea46",
+   "title": "Private legal files exposed in second government hack",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMS00QU41aTh4NUpCb1dsMmNyMWdSbjZ1NG9iMm9mUDVkeUd3T2Nra1FqUG5kaWVpS3ZjaHdOLXVSenZ5VEVfa0JFdjB3TFVDNU83eXota2RwTDhHMkdPeGJtWko4VzY2MEQ5a0VmVEd1bkhEalJGcFRLVkhOWXo4OHdtWWNSbGRfVGdkRG5UOE1sOHdYUXhLVjdZUDhJWkU?oc=5",
+   "source": "The Courier | Ballarat, VIC",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-16T01:41:48Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -7274,65 +7327,6 @@
    ],
    "why": [
     "Data breach",
-    "Identity"
-   ]
-  },
-  {
-   "id": "ac8b0746c5c2",
-   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-   "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-07T18:20:28Z",
-   "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "d045c31613bf",
-   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-07T17:50:04Z",
-   "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic…",
-   "score": 8,
-   "tags": [
-    "Data breach",
-    "Identity",
-    "AI threats"
-   ],
-   "why": [
-    "Data breach",
-    "Identity",
-    "AI threats"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
-    }
-   ]
-  },
-  {
-   "id": "cfee0fa1eeb2",
-   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-07T15:00:10Z",
-   "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-   "score": 6,
-   "tags": [
-    "Phishing",
-    "Identity"
-   ],
-   "why": [
-    "Phishing",
     "Identity"
    ]
   }
