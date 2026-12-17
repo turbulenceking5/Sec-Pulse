@@ -1,30 +1,31 @@
 {
- "date": "2026-12-17",
- "generated": "2026-12-17T00:26:42+00:00",
- "title": "Sec-Pulse brief - Thu 17 Dec",
+ "date": "2026-12-18",
+ "generated": "2026-12-17T22:21:25+00:00",
+ "title": "Sec-Pulse brief - Fri 18 Dec",
  "items": [
   {
-   "id": "a2dd2a37f24a",
-   "title": "Police Data Breach Exposes Third-Party Risks in Salesforce Product",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkJ0RlFpOE5DNENXemdjUHdoQkZpV0FubU1xb1RULTlYcy1XVkttc2wtNHpkX29LY0pDV0xPb2tFYzRNTlNqa0tlS2xsa2ZjaUhCY2lLX0Fjc2YxZXg0VnFObC1NZ0lLTDRZOVN5V2tjTkFSSUgwSFdERlg1UVQ1Umt1dkVsMEFSWEZj?oc=5",
-   "source": "Mirage News",
+   "id": "de13c31cef50",
+   "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+   "link": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
+   "source": "ACSC Alerts",
    "region": "AU",
-   "published": "2026-12-16T22:20:00Z",
-   "score": 12,
+   "published": "2026-12-17T02:21:32Z",
+   "score": 14,
    "tags": [
-    "Data breach",
-    "SaaS / cloud",
-    "Australia"
+    "Australia",
+    "Edge devices",
+    "Vulnerability"
    ],
-   "summary": ""
+   "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
+   "epss": 0.0944
   },
   {
-   "id": "a73306e7993e",
-   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
-   "source": "RNZ",
+   "id": "a54ea8bbf4bb",
+   "title": "Yotpo data breach hits Australian major retailers. Here's what you should know",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "region": "AU",
-   "published": "2026-12-16T07:28:00Z",
+   "published": "2026-12-17T10:25:09Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -38,7 +39,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeS1NX0dNeGdEZEQ5LWo1Y3lVSjg2clV4cXUySWJiUHVEZnR4RGw4M0pNcTNIZHJ2eXlyUnJ0S0ZPY1RhWGJhU3dJZEZUY3hMSzhSZ3JsZlVQclMyeEtheFNiUmlnMS1wTGtldldTYlFROFQzYm9MQTFlVUNUNHhYSmluUmpaTktxTEptLWJyQ1ZBemQydlBhVk5IaFRYQ3BWR3hIUmZfT3lkNVB6M084T0N3eGZ1WTB0aU9hNGpTdmU4RmdQX0tTbUhKb0laR0JjWGhZQnVleDMwcmJESzVHaDZIclpLOFgxcjZVWnB5VWhoZklCbmpSMFhwdHZPWkVaTVYxRjVjOWZRNGc?oc=5",
    "source": "The Guardian",
    "region": "AU",
-   "published": "2026-12-16T06:22:00Z",
+   "published": "2026-12-17T09:25:01Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -47,42 +48,41 @@
    "summary": ""
   },
   {
-   "id": "6b939f496b73",
-   "title": "Your web agency's patch speed is now your security. 33 Australian incidents in 18 days, and what to ask the people who run your site.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0pKdVdFSWloRi04UDJMU2NhZURjZ2lrb05FNWpaMHM0U2h3X21pSWxZTXZOUHlEQVluSEZtYlFHS3FJeW5rOWJnbDVjaU5Dbm9jQS1BSV92MTJoeEtra2h5VVdSYkU3cy03VUFQMnZVdHc1cXlCd2wyZ3BESTdvMzUzN3Q3bE5KaVRSbW5mU0c0NVl2YmhuR0h1YWtZbjlVeTlfclc0NV9NcDQ?oc=5",
-   "source": "Webcoda",
+   "id": "a73306e7993e",
+   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
+   "source": "RNZ",
    "region": "AU",
-   "published": "2026-12-16T07:50:33Z",
-   "score": 12,
+   "published": "2026-12-17T08:43:00Z",
+   "score": 13,
    "tags": [
     "Australia",
-    "Vulnerability"
+    "Data breach"
    ],
    "summary": ""
   },
   {
-   "id": "85e7263061ac",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "source": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-16T18:49:03Z",
-   "score": 10,
+   "id": "eb8762c7dcea",
+   "title": "Australian fashion brands Hello Molly, Scanlan Theodore in international data breach after US tech provider hacked",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQU9hR0hMYVZSY1pnRm5PcG5Qa2dTWU5NbTdUOW5fbDJod2t1VUk0eDM3LS1kMjA4V1hzR0k0SGMzQXZHVElJLVlBOW1XRDd5dGd0SVczSUZQejJsZkZtekh3YnQ1VXNsYmg4aHA5WFBtZ0NRRUhCejlQUDJyZE12Tm9ZdWcyQmpHLVdVMTREdUJ3MnRTOTRudmlxWlZsVnZfeW1MTTFZc0ExTnZhd1IzckhsUnM3WTJlS3hDOHJJQW8yZTlRMnhjNmZWa2VIcW9wVmY2UzhiYVlmT1hjZ3pOUmdjXzRVMkExV1NEaU1jSjVrcFVnQ2fSAfsBQVVfeXFMTU5WQ0RTZzMyRE1iVXpsN3lDS3NZRFlEWGIzS3NxX1Zqb3luZDZwaDZGbEhPZGNBTDFYVDZOZnQwYW5MYTJkMS0wZWxtaUg4WEdvcFFEUEZ0Q1JGNlhzN1N3WExHcVlhSmwxZEpfcmFzOE1MV2J5TmdBN0UwM2JHR3ZFaGh2NEpoQmp5MVZPVFczeXZDLTJIVksyQTVTVUFiR0NaY1ZrX0d3a1l2R0lrVHpQS2dkQ3AxbTBhWXNLTDNrZlF4VE5QWU9VQ282MFQ3N1Qtd3NRak1ZelpMTEI0VFpYdmt5cUtHRVNiRjFXY0h0aXNSNXpCQk50Vmc?oc=5",
+   "source": "7NEWS",
+   "region": "AU",
+   "published": "2026-12-17T05:49:00Z",
+   "score": 13,
    "tags": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
+    "Australia",
+    "Data breach"
    ],
-   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server,…"
+   "summary": ""
   }
  ],
  "stats": {
-  "recent": 78,
-  "au": 5,
-  "kev": 22
+  "recent": 60,
+  "au": 6,
+  "kev": 3
  },
  "lesson": {
-  "id": "1.6",
-  "title": "Threat intelligence and threat hunting"
+  "id": "1.7",
+  "title": "Frameworks: ATT&CK, Kill Chain, Diamond Model"
  }
 }
