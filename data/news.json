@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:06:18Z",
+ "generated": "2026-12-17T00:26:32Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,19 +22,19 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
@@ -82,7 +82,7 @@
   {
    "name": "Microsoft Security Blog",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": null
   },
   {
@@ -100,11 +100,84 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 41,
+   "count": 39,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "fe64bcefc279",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-16T22:32:21Z",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "score": 7,
+   "tags": [
+    "Data breach",
+    "Vulnerability",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "Vulnerability",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "0254b078945f",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-16T22:23:17Z",
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "a2dd2a37f24a",
+   "title": "Police Data Breach Exposes Third-Party Risks in Salesforce Product",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkJ0RlFpOE5DNENXemdjUHdoQkZpV0FubU1xb1RULTlYcy1XVkttc2wtNHpkX29LY0pDV0xPb2tFYzRNTlNqa0tlS2xsa2ZjaUhCY2lLX0Fjc2YxZXg0VnFObC1NZ0lLTDRZOVN5V2tjTkFSSUgwSFdERlg1UVQ1Umt1dkVsMEFSWEZj?oc=5",
+   "source": "Mirage News",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-16T22:20:00Z",
+   "summary": "",
+   "score": 12,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud",
+    "Australia"
+   ],
+   "why": [
+    "Data breach",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "0e570f4b2e8a",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-16T21:37:40Z",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "score": 5,
+   "tags": [
+    "Data breach",
+    "Vulnerability"
+   ],
+   "why": [
+    "Data breach",
+    "Vulnerability"
+   ]
+  },
   {
    "id": "15568c30b142",
    "title": "Resy dining reservation service taken offline after security incident",
@@ -632,6 +705,25 @@
    ]
   },
   {
+   "id": "a73306e7993e",
+   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
+   "source": "RNZ",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-16T07:28:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
    "id": "1a7483ef2441",
    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
@@ -722,25 +814,6 @@
    ],
    "why": [
     "Real estate"
-   ]
-  },
-  {
-   "id": "0e45c9447834",
-   "title": "New Zealand cyber security breaches: Tracking the hacks",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONk9wZFhwLVQ4a3FQT2UtVDdORExnQU83UlZ5WW1KdlBSUW8xVzFpLXhKeVB2dnNZSGtBa0l0MEk2Y3RCb1ptQTY0cDRwaWRyU2J3MG5xUFVkX3pDdllDYjRCVnUyOUJaQktFNzVJMmtHc3ZzZ3JxTS1hQWpjOEJ5czlBV2tlVndYblpXV2dVQzhoOGxrTjBPZnJ3NUN0MEU?oc=5",
-   "source": "RNZ",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-16T03:36:20Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
    ]
   },
   {
@@ -1285,6 +1358,26 @@
     "Vulnerability"
    ],
    "epss": 0.0588
+  },
+  {
+   "id": "54f4c34892ca",
+   "title": "CVE-2026-145705: Microsoft Windows — Microsoft Windows Out-of-bounds Read Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. CISA remediation due 2026-12-19.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.7691
   },
   {
    "id": "8909b3729689",
@@ -7241,83 +7334,6 @@
    "why": [
     "Phishing",
     "Identity"
-   ]
-  },
-  {
-   "id": "770d9dc18d4e",
-   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-07T14:26:42Z",
-   "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "138887a2efe2",
-   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-07T13:44:30Z",
-   "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "2437fc72b297",
-   "title": "Dubai lifestyle membership app Privilee warns customers of data breach",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVFiWUc5N2hlaDdkUlRtdHBtbDhYZzd5cEh6YnBURXpRYjBmRk9XbmZKYWU0cl9XMDZfYXNNck02cGdTeUw3bFpxNTJ1SXktWld3VThJRWdXZHlnMGRpWXRxZXNyN3JZNFpEa0VmcGVKY242a0duUDZ2MUd2SnR0clJfczlfcTNpT1lqbm5FTGduRmxxSVpBSDQyV3I5T1hMQUdNWTZtS2lvVVRkakE?oc=5",
-   "source": "Arabian Business",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-07T13:34:26Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "b9d4193a2377",
-   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-   "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-07T13:25:47Z",
-   "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
-   "score": 2,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "7e60609c372d",
-   "title": "US Power Giant NRG Reveals Customer Data Theft",
-   "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-07T12:49:10Z",
-   "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
-   "score": 3,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
    ]
   }
  ]
