@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:50:39Z",
+ "generated": "2026-12-18T19:46:28Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,25 +22,25 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -82,7 +82,7 @@
   {
    "name": "Microsoft Security Blog",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": null
   },
   {
@@ -106,6 +106,213 @@
  ],
  "items": [
   {
+   "id": "60eaf6ccf8c8",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-18T18:38:26Z",
+   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+   "score": 8,
+   "tags": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Edge devices",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "3f7cfb7c7d37",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-18T17:45:31Z",
+   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually…",
+   "score": 3,
+   "tags": [
+    "Phishing"
+   ],
+   "why": [
+    "Phishing"
+   ]
+  },
+  {
+   "id": "76687b0fff96",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-18T17:44:35Z",
+   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below -…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "715f3b40e6ac",
+   "title": "Accelerating the transition to stronger cryptography",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "source": "Microsoft Security Blog",
+   "feed": "Microsoft Security Blog",
+   "region": "Global",
+   "published": "2026-12-18T17:00:00Z",
+   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "479426669976",
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "source": "Microsoft Security Blog",
+   "feed": "Microsoft Security Blog",
+   "region": "Global",
+   "published": "2026-12-18T17:00:00Z",
+   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "53a359852aeb",
+   "title": "Sunshine Coast Council Reports Breach After Helpdesk Phone Scam",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdURucDV1Vjk3WUloSVhGdGFVX0tIc1RUTFl1RWx1U1VQTlJtdHA0TWNNWE1JYzhhMUY5VXR0ajZ2SGVkNlpGM3lIeGI3S2xadkNfQzBDMGNmOW4yV0R3QjdqTWJiQWE0Q3RHRWtGU2lNZWpvNkltMDBpVzFtSXpaUmZieXRUYVg5WDJfODlzclA3NVpyVWlsc3VfeFNZdw?oc=5",
+   "source": "streamlinefeed.co.ke",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-18T15:13:00Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "Australia"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "21ab7510fabb",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-18T15:00:10Z",
+   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "6538180a1b23",
+   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-18T15:00:00Z",
+   "summary": "If your team can't report time to ownership, you need to build that metric.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "890f0950b343",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-18T14:36:17Z",
+   "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "4c319c4a75e3",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-18T14:31:09Z",
+   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+   "score": 6,
+   "tags": [
+    "Data breach",
+    "Identity"
+   ],
+   "why": [
+    "Data breach",
+    "Identity"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    }
+   ]
+  },
+  {
+   "id": "24098f0ad556",
+   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-18T14:00:00Z",
+   "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+   "score": 2,
+   "tags": [
+    "SaaS / cloud"
+   ],
+   "why": [
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "f05550628616",
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-18T12:53:57Z",
+   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+   "score": 6,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "SaaS / cloud"
+   ]
+  },
+  {
    "id": "9616900b4a35",
    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
    "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
@@ -123,6 +330,35 @@
    ]
   },
   {
+   "id": "ea10f7cefa56",
+   "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-18T12:15:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SmartCompany",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5"
+    },
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5"
+    }
+   ]
+  },
+  {
    "id": "3ae866dfddc0",
    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -136,13 +372,13 @@
    "why": []
   },
   {
-   "id": "10c872a44633",
+   "id": "cf851e5815aa",
    "title": "Buyers Brokers Only Warns Greater Boston Homebuyers About Increasingly Sophisticated Real Estate Scams",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUlB3c21xZTlVMVRUOVdMR21ZWUhxZmo2c2ZBeEYtUV9GckpDZG5JMjkwanlHRWlzMEljY29uVHlJYmNKM2htZmtBWEFZRTVZUC1fSEc4ZXFNRHVNdENWOGd3LU1uTXhoWHhQcUQ3cGRvR0F2aTktWjJtY3V4NjdwNy1iUGp2UE9ZZjR1X0d0b0VSd0dCcDZSYUdxWXJncUNzVnFEVWVraFpyZzV0dXlaMXNMNjZzal9YNXotWFhUWGlmeERwVDZ3SmQxSjhQeFdkMzYwZEdVSC1tak1qSXFWSnhOUVdsaGE3MTRmeWxBY2ExOGs1Y2o4?oc=5",
-   "source": "The Des Moines Register",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTkxJb2s3NG1qYnBlNDlKU2F1TW00Nnh2ZGpOcUNGWGkyNFg5MURQS2dzTWUzUU5SVENGcGNtQUFoazNGRzZmal9mZDU0RDVJN1ViUTJuUko0WWxDUXI4SjJweXZja1lqSXdua1N5TnprSEEzWUIyc3hUZl85b0VpcjVRNmdrMDBud1g5UHpmRllrMS1pUjN4TjZZeUtvbHJLRUNCV1o1VGQwaFcyc0daOWlEWFJrZ1VrUWx1UHZEQW15UWVQcHdJX25KM3FZSC03T1lfNzZ1VnJWMWJTTV9GTzR2MzFXM21fckdFY0gzODgwbjFEMlhpZA?oc=5",
+   "source": "MetroWest Daily News",
    "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-12-18T11:46:03Z",
+   "published": "2026-12-18T11:42:06Z",
    "summary": "",
    "score": 10,
    "tags": [
@@ -150,6 +386,12 @@
    ],
    "why": [
     "Real estate"
+   ],
+   "also": [
+    {
+     "source": "The Des Moines Register",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUlB3c21xZTlVMVRUOVdMR21ZWUhxZmo2c2ZBeEYtUV9GckpDZG5JMjkwanlHRWlzMEljY29uVHlJYmNKM2htZmtBWEFZRTVZUC1fSEc4ZXFNRHVNdENWOGd3LU1uTXhoWHhQcUQ3cGRvR0F2aTktWjJtY3V4NjdwNy1iUGp2UE9ZZjR1X0d0b0VSd0dCcDZSYUdxWXJncUNzVnFEVWVraFpyZzV0dXlaMXNMNjZzal9YNXotWFhUWGlmeERwVDZ3SmQxSjhQeFdkMzYwZEdVSC1tak1qSXFWSnhOUVdsaGE3MTRmeWxBY2ExOGs1Y2o4?oc=5"
+    }
    ]
   },
   {
@@ -227,7 +469,7 @@
      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
     }
    ],
-   "epss": 0.0115
+   "epss": 0.023
   },
   {
    "id": "e1dc9bae8138",
@@ -261,7 +503,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.006
   },
   {
    "id": "f23de44869f1",
@@ -356,29 +599,6 @@
    ]
   },
   {
-   "id": "d188e5713eff",
-   "title": "1Password links November security breach to fake job interview",
-   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-18T08:13:51Z",
-   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-    }
-   ]
-  },
-  {
    "id": "2621a255233d",
    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
@@ -433,7 +653,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.0062
   },
   {
    "id": "7ad7d1ad5b67",
@@ -460,7 +681,8 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
     }
-   ]
+   ],
+   "epss": 0.0036
   },
   {
    "id": "559a1aa04ff3",
@@ -548,29 +770,17 @@
    ]
   },
   {
-   "id": "c6dbe5d3ad79",
-   "title": "[Updated] The list of Australian retailers caught up in the Yotpo cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5",
-   "source": "SmartCompany",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-17T23:11:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5"
-    }
-   ]
+   "id": "3818f5121552",
+   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-17T22:55:02Z",
+   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+   "score": 0,
+   "tags": [],
+   "why": []
   },
   {
    "id": "a73306e7993e",
@@ -1124,7 +1334,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.7458,
+   "epss": 0.7904,
    "also": [
     {
      "source": "The Hacker News",
@@ -1371,7 +1581,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0479,
+   "epss": 0.5813,
    "also": [
     {
      "source": "SecurityWeek",
@@ -1516,7 +1726,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0115
+   "epss": 0.023
   },
   {
    "id": "b31336a0b80f",
@@ -1535,7 +1745,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.006
   },
   {
    "id": "549ea2e5d4c9",
@@ -1554,7 +1765,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.0085
   },
   {
    "id": "fe64bcefc279",
@@ -1721,7 +1933,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0089
+   "epss": 0.0059
   },
   {
    "id": "d48dfdfb3e97",
@@ -2301,7 +2513,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.9993
+   "epss": 0.9983
   },
   {
    "id": "acb8aa587192",
@@ -2323,7 +2535,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0479
+   "epss": 0.5813
   },
   {
    "id": "d4855f4b064e",
@@ -2345,7 +2557,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0944
+   "epss": 0.0985
   },
   {
    "id": "4838910f9160",
@@ -2367,7 +2579,7 @@
     "Identity",
     "Vulnerability"
    ],
-   "epss": 0.0153
+   "epss": 0.0163
   },
   {
    "id": "14fef82b5667",
@@ -2389,7 +2601,7 @@
     "Identity",
     "Vulnerability"
    ],
-   "epss": 0.1862
+   "epss": 0.1999
   },
   {
    "id": "2a02a15b304f",
@@ -2409,7 +2621,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.019
+   "epss": 0.0225
   },
   {
    "id": "0f731787a29b",
@@ -2429,7 +2641,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0234
+   "epss": 0.028
   },
   {
    "id": "846f3acb0d10",
@@ -2449,7 +2661,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0164
+   "epss": 0.0185
   },
   {
    "id": "520c88bbbf9d",
@@ -2469,7 +2681,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0097
+   "epss": 0.0108
   },
   {
    "id": "bb4f55c437f4",
@@ -2489,7 +2701,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.9921
+   "epss": 0.9948
   },
   {
    "id": "5427cf537344",
@@ -2509,7 +2721,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0081
+   "epss": 0.1048
   },
   {
    "id": "83019e2e573b",
@@ -2529,7 +2741,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0129
+   "epss": 0.0144
   },
   {
    "id": "6a299b07c710",
@@ -2549,7 +2761,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0079
+   "epss": 0.0086
   },
   {
    "id": "87e85b57a739",
@@ -2569,7 +2781,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.2463
+   "epss": 0.2579
   },
   {
    "id": "3d7fd68f46cc",
@@ -2609,7 +2821,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.9881
+   "epss": 0.987
   },
   {
    "id": "b383867a6517",
@@ -2629,7 +2841,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.1656
+   "epss": 0.1714
   },
   {
    "id": "00ffb54b3673",
@@ -2649,7 +2861,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0137
+   "epss": 0.016
   },
   {
    "id": "7359311e6545",
@@ -2669,7 +2881,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0411
+   "epss": 0.0445
   },
   {
    "id": "499025077024",
@@ -2689,7 +2901,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0196
+   "epss": 0.0206
   },
   {
    "id": "07d9ece68d60",
@@ -2709,7 +2921,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.2519
+   "epss": 0.2781
   },
   {
    "id": "54f4c34892ca",
@@ -2729,7 +2941,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.7458
+   "epss": 0.7904
   },
   {
    "id": "8909b3729689",
@@ -3274,7 +3486,7 @@
     "Data breach",
     "Vulnerability"
    ],
-   "epss": 0.998,
+   "epss": 0.9981,
    "also": [
     {
      "source": "BleepingComputer",
@@ -5571,7 +5783,7 @@
     "Actively exploited",
     "Vulnerability"
    ],
-   "epss": 0.9857,
+   "epss": 0.9918,
    "also": [
     {
      "source": "Microsoft Security Blog",
@@ -6829,7 +7041,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.9857
+   "epss": 0.9918
   },
   {
    "id": "74106d7b090b",
@@ -7132,238 +7344,6 @@
    "feed": "AU breach news",
    "region": "Global",
    "published": "2026-12-09T11:17:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "1726a447b555",
-   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-   "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-09T11:07:42Z",
-   "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify…",
-   "score": 2,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "53ea0e988448",
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-09T11:00:00Z",
-   "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-   "score": 4,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "f4b69977e7ff",
-   "title": "Cyberattacks Hit Several Munich Re Group Companies",
-   "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-09T10:54:02Z",
-   "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "80f8fe46f525",
-   "title": "Microsoft fixes boot issues caused by recent Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-09T09:44:22Z",
-   "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "ee4180b5a24e",
-   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-   "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-09T09:11:10Z",
-   "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
-   "score": 5,
-   "tags": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "904d25cbadad",
-   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-   "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-09T08:25:38Z",
-   "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "6348a63569da",
-   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-09T07:04:21Z",
-   "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys,…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "694b664bacc6",
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-09T06:22:36Z",
-   "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server,…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "31259a415776",
-   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-09T06:22:09Z",
-   "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM)…",
-   "score": 5,
-   "tags": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "47b204f8de61",
-   "title": "One 'distressing' Australia Post data breach detail is causing particular concern",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV19EdXZkM2tQRW5wa3dMc1c3VWJ3V1E2QVRYRU5JbXFjNkFQZ09yM2pIYzRCLUxoaVZpNTZWZHlHbnpUQWw5SE9kOWM1N2tIeVRMRHBIaU5oeU9mMTNTT1F0Uy1sRmlYZGV0bHBPY3JHYWRrNFp5MlNQWXoyczZudDlZVzlBTTdtZml4Rkc3T21mQjVYS25tR2U4MDJGM2MyMnc?oc=5",
-   "source": "SBS",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-09T04:54:16Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "https://aapnews.aap.com.au/",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXVoUmVtTHh0enMyVWZCOEtTMTFHV3A5TGdxNWF3dG9WMnlmclRsY0RaNDBuaTFuVEMyT3F1X1pmdWpIQWxhSXdrNUlsZWZORVdHa1NJZTljYzNmT2dJNFRuSGZzbHdWTXNvZnl6TkpKY0l0WnhLeFBiSE9GLTVUMnFiYlZpcUt0YWtGeTNucmo?oc=5"
-    },
-    {
-     "source": "SmartCompany",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2J1T1R2VXBsSTlFa0lKdU1LRnpLblNNdlJDaDRuUFVuOGNFM1RjUERCaXBESUdpTTktU1JrVXM5YnRza2NOWUxMSEg2OVFVME1pTDFBOVRPaW1OX01Sb2JlMWVIaG81VzZzeWtyUW5IX0NITVFQV3Bqa1REcFNQQlZRNW9VWEVHd1JyOVExalVoQmEwWjNsbUFjZ0ZjLXhKODJDQUJJOA?oc=5"
-    },
-    {
-     "source": "Toowoomba Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbl9EN0hEWktjY2k0UnFKQ052MEJTRkQtVVhZd0ZLLXloTWRKVHgzRVNYWkdjUVk3eXd1N1FOU2pLYklqbVdreFNrcWVjWU9rUG5ld29DeFNWTEF4cDNWMjFpM2taR1d5RThtZzQtRWN5N0dxbnpHd3Frd21JaEFtekU5TTlZdWp3LWozYkZqZ0pieWprMGRkczZJZUVBN01LTDU0LWVhNXA3OFZGcFhheExSS3F0RUpCNHJDS1p3MkM2X1lJdlZvQmFQaG5vR3g1WDNTaVI4Nmo4czNUY2ZhOFlNYjlRTVB0T3J2bTlEcXJHanBRdFBPWU9BcmdsQV9CbHhsZkI0a0pELUNG?oc=5"
-    },
-    {
-     "source": "CyberSecurityNews",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EMnVzWTlMV3YxeHIzaHprdUY4NnB0S0xHa3F4M0dCMjNuOGZNTTBNQ1RpTm9hWUlxd0I4RExYT2U3NFBrcVd4YnpoTlhGYnNITnZfTGhSa19mZEVqWkVGaWZR0gFnQVVfeXFMT0dFUEFRWm51bmEyUHIyY19BYWZqVUZuT1JhQzdPSWVRR3dXZl9wenNNeWtlekQwS2RkYkxkYzBVa1hiWVMzR0FiM2hEaWREZDlCX0pKa0JHNTB5blZ4dHpTdDB4U3k1OA?oc=5"
-    },
-    {
-     "source": "News24",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV2t0ZThwNEVoZ3pYR1JDNHI4MGpWdFJMd3FNdjJWUlZCdVlDcFRqaXY3U0JfbE5IdFotcW1xbnlaSk9BXzVGRmE1RXA5MkNfQjEybU9UYTgyWXBwOUd0Qk93SWxIeTV4YWI0V0ZEemFkQ2t4YWtENUNPX1c0UlZ4ZnpWc2FLSC0xdm43dzRVTzNMeGk1OE9Dck9IX1diLUNEbEpKdEtWLU9EWVZJM3YxVFlLeTFPSzRWZHBoVWlGZW9pZC1PTU5pYVMtNXdIQzFWcjU2RVZiWHBFRUFpNGNnb09RYWQxZ1RzWHpESzA0RGxUTHcyV1HSAfsBQVVfeXFMTzhWZXBLVUZBdXNWcV95aUZlc0dwQXlwbWpCcTZFYmRyTXpwOVJiNUpZM2o5TkwwYTVTWnBhVEl6MkxRenFPZ05CTldCQXU3ZlJJWWdNSGd1VzVQa0RGYjU5ZGRmUVZnSGxRRHNZT0RVMlRQSFM0RktCOExIVHdEYlktWTJhMlhoSXk3TEJScERyZkpYLTVfU2lqb0Nha1hLX0ZiUzZ1cC1lS1FHQkVlSmlpV2UtXzRqNFo1dEJtMHBRVnNIRjJsRFZaRDNMaTJjaFVHWjVMMUhTMXRRWS1mMXlTbnJZUDFIdklvVWRzT2QzQ0p0SmlDUUpiWjA?oc=5"
-    },
-    {
-     "source": "7NEWS",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTktsaG95WDI3elc0blRDbWdOY2FkcWZ6WlNyVG5yRFJtWUM0TDVvTEdPekhLRUhPZ0d4UkRrNFlBYnQtQUJGUjhfY1lfSi1GLTNiaW9CTFhiMHBIRDRQVUpFdTNwa1YxaVV5dHpvYjY4RUtKNzFMUGNxYUtYZjNUdzlFLUlDbi1YRlFiTEcyaEppVzZWeE5LOV9mVFZFQllJQS1wUVNoaEdnWlpkQ1RoRXdNVUNVNk9OWnFuelBEcllTR3JDTUHSAcsBQVVfeXFMT0pPZUhMY0ZPZXZHb2tWNUs5X1R4V3pzMlE1N2pHemNUdkk1RnhuVk9UVXB3SUhlYlNjTE1ZRGVPd1diSjJ1SVBCaTJBdFZNY0NrLWpDaHdfNGhxd2ZUS05uVERfUzhTdENFR2N2S2lBUDJmeEdxUGRQeGlWT1VVVGZrb05Od2dieWJnelVHbC1UWDJCVDNLMmFia0xvSE9BeXdQeTJqM1ctazdWanRTeko0VkowdEdzV0hIUlp6aE5MLW94SkV0Z00tWlU?oc=5"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"
-    }
-   ]
-  },
-  {
-   "id": "2e324e0132d8",
-   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-09T04:52:38Z",
-   "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "f209c1d8863f",
-   "title": "Planes, banks, post offices, spies caught in hacks, cyber attacks, breaches and shutdowns",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSTl0Y3h2YU8xZ2lGQWppTHdQc0pZNm5wbVI5Ty1RMFM1UWN4TDFHUTJjeUtrS09FVjcxZXJKbmM0WmNYOGtOQ2ZFeEhvRE14bFFtSDdsc21vVUxNcGZUWGFXdkU2UHhUVmgwNG1oOUd1VXJRX1B2VkhmUE1BbDVTcS1IVzZvXzBpc20zV0hKS1ZMaW9nT2lpd2k5cC1CVXhIV2RLYW11Z0JvaFY2dGRGNDJkYmVhM1lERFM0SF9Qcng4cm5kMTNpQjVDck9qMW1nUWNadVl5ZjdTZw?oc=5",
-   "source": "RNZ",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-09T04:34:27Z",
    "summary": "",
    "score": 6,
    "tags": [
