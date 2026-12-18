@@ -1,31 +1,15 @@
 {
- "date": "2026-12-18",
- "generated": "2026-12-17T22:21:25+00:00",
- "title": "Sec-Pulse brief - Fri 18 Dec",
+ "date": "2026-12-19",
+ "generated": "2026-12-18T22:16:34+00:00",
+ "title": "Sec-Pulse brief - Sat 19 Dec",
  "items": [
   {
-   "id": "de13c31cef50",
-   "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
-   "link": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
-   "source": "ACSC Alerts",
+   "id": "ea10f7cefa56",
+   "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
+   "source": "7NEWS",
    "region": "AU",
-   "published": "2026-12-17T02:21:32Z",
-   "score": 14,
-   "tags": [
-    "Australia",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
-   "epss": 0.0944
-  },
-  {
-   "id": "a54ea8bbf4bb",
-   "title": "Yotpo data breach hits Australian major retailers. Here's what you should know",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "region": "AU",
-   "published": "2026-12-17T10:25:09Z",
+   "published": "2026-12-18T12:15:00Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -34,12 +18,26 @@
    "summary": ""
   },
   {
-   "id": "fedf81130537",
-   "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeS1NX0dNeGdEZEQ5LWo1Y3lVSjg2clV4cXUySWJiUHVEZnR4RGw4M0pNcTNIZHJ2eXlyUnJ0S0ZPY1RhWGJhU3dJZEZUY3hMSzhSZ3JsZlVQclMyeEtheFNiUmlnMS1wTGtldldTYlFROFQzYm9MQTFlVUNUNHhYSmluUmpaTktxTEptLWJyQ1ZBemQydlBhVk5IaFRYQ3BWR3hIUmZfT3lkNVB6M084T0N3eGZ1WTB0aU9hNGpTdmU4RmdQX0tTbUhKb0laR0JjWGhZQnVleDMwcmJESzVHaDZIclpLOFgxcjZVWnB5VWhoZklCbmpSMFhwdHZPWkVaTVYxRjVjOWZRNGc?oc=5",
-   "source": "The Guardian",
+   "id": "e921d96bbbc3",
+   "title": "The text messages every Aussie needs to ignore after your data was leaked by Woolworths and Australia Post",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFJVU3BmWTJEWUFudG44OUVLeUI5OHJaUEtTVE5yOFJXd1FlQ1QyQlQtT0dRb1B4U3JYTzFIdFd3YTczNHlXdWdLajQxM01rTVJka2JqMVI1SDdzVVpnbXpjbU5UVFM5ZWpwdDdIb3g3aWdfdDNCRGlJODNlTFhCd3dtc2E2RzBGN0Nj?oc=5",
+   "source": "Daily Mail",
    "region": "AU",
-   "published": "2026-12-17T09:25:01Z",
+   "published": "2026-12-18T09:44:18Z",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "d0dcecf35e02",
+   "title": "New Zealand customer data may be exposed in Woolworths hack after all",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUxqY05OVGpGNGxzMnQ0eVU5TFY5ZnZsX0RwaW9DbVZRSTFVa0tSSjdSMmhKMFlNVnFKZDlxaVpFeDk1eDBqczN4REZkYUpUdXBhaF9Lejk3SmV5R0xkMjdQSm9qaXRTeXVNY0pUa1BZN2xDNDFLZjdyNkJHOFFsUmlybnJTV2kyblkxM3dyZkQ2TXpSTWYtd29EeFh6YTBncFM4VmNnbURCcm5leHRid0hvaw?oc=5",
+   "source": "RNZ",
+   "region": "AU",
+   "published": "2026-12-18T03:21:57Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -53,7 +51,7 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
    "source": "RNZ",
    "region": "AU",
-   "published": "2026-12-17T08:43:00Z",
+   "published": "2026-12-17T22:44:00Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -62,27 +60,26 @@
    "summary": ""
   },
   {
-   "id": "eb8762c7dcea",
-   "title": "Australian fashion brands Hello Molly, Scanlan Theodore in international data breach after US tech provider hacked",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQU9hR0hMYVZSY1pnRm5PcG5Qa2dTWU5NbTdUOW5fbDJod2t1VUk0eDM3LS1kMjA4V1hzR0k0SGMzQXZHVElJLVlBOW1XRDd5dGd0SVczSUZQejJsZkZtekh3YnQ1VXNsYmg4aHA5WFBtZ0NRRUhCejlQUDJyZE12Tm9ZdWcyQmpHLVdVMTREdUJ3MnRTOTRudmlxWlZsVnZfeW1MTTFZc0ExTnZhd1IzckhsUnM3WTJlS3hDOHJJQW8yZTlRMnhjNmZWa2VIcW9wVmY2UzhiYVlmT1hjZ3pOUmdjXzRVMkExV1NEaU1jSjVrcFVnQ2fSAfsBQVVfeXFMTU5WQ0RTZzMyRE1iVXpsN3lDS3NZRFlEWGIzS3NxX1Zqb3luZDZwaDZGbEhPZGNBTDFYVDZOZnQwYW5MYTJkMS0wZWxtaUg4WEdvcFFEUEZ0Q1JGNlhzN1N3WExHcVlhSmwxZEpfcmFzOE1MV2J5TmdBN0UwM2JHR3ZFaGh2NEpoQmp5MVZPVFczeXZDLTJIVksyQTVTVUFiR0NaY1ZrX0d3a1l2R0lrVHpQS2dkQ3AxbTBhWXNLTDNrZlF4VE5QWU9VQ282MFQ3N1Qtd3NRak1ZelpMTEI0VFpYdmt5cUtHRVNiRjFXY0h0aXNSNXpCQk50Vmc?oc=5",
-   "source": "7NEWS",
-   "region": "AU",
-   "published": "2026-12-17T05:49:00Z",
-   "score": 13,
+   "id": "cf851e5815aa",
+   "title": "Buyers Brokers Only Warns Greater Boston Homebuyers About Increasingly Sophisticated Real Estate Scams",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTkxJb2s3NG1qYnBlNDlKU2F1TW00Nnh2ZGpOcUNGWGkyNFg5MURQS2dzTWUzUU5SVENGcGNtQUFoazNGRzZmal9mZDU0RDVJN1ViUTJuUko0WWxDUXI4SjJweXZja1lqSXdua1N5TnprSEEzWUIyc3hUZl85b0VpcjVRNmdrMDBud1g5UHpmRllrMS1pUjN4TjZZeUtvbHJLRUNCV1o1VGQwaFcyc0daOWlEWFJrZ1VrUWx1UHZEQW15UWVQcHdJX25KM3FZSC03T1lfNzZ1VnJWMWJTTV9GTzR2MzFXM21fckdFY0gzODgwbjFEMlhpZA?oc=5",
+   "source": "MetroWest Daily News",
+   "region": "Global",
+   "published": "2026-12-18T11:42:06Z",
+   "score": 10,
    "tags": [
-    "Australia",
-    "Data breach"
+    "Real estate"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 60,
+  "recent": 65,
   "au": 6,
-  "kev": 3
+  "kev": 10
  },
  "lesson": {
-  "id": "1.7",
-  "title": "Frameworks: ATT&CK, Kill Chain, Diamond Model"
+  "id": "1.8",
+  "title": "Process improvement and automation"
  }
 }
