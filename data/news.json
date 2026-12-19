@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:31:44Z",
+ "generated": "2026-12-19T09:16:39Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,7 +22,7 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 7,
+   "count": 9,
    "error": null
   },
   {
@@ -106,6 +106,133 @@
  ],
  "items": [
   {
+   "id": "3509b5165a02",
+   "title": "Data Breach: How Much Compensation Can You Get in the UK, and What Is the Time Limit to Claim",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdlExZERMeUVkM0lRSDg1X3BsOHBNRXRXdWxYamZxNjBMWXRya0hXMTR1R09vYlpLcnNOSkVYbXkxRVJiaTR2aFhUeG1KektCQW10emNXOGF6aHhhY245ZDl1dG56MTlpUEZoRzFSMzFOQ1lFNGxPX01jc19OZTQ1dUhsZGEtejRYeTdnM3FJcWdoekZ0U0lUdkRYUQ?oc=5",
+   "source": "Reda KOHEN",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-19T08:12:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a325a7c33da2",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-19T07:23:54Z",
+   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "2bccd7938749",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-19T06:57:04Z",
+   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "fb7a1aeafc60",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-19T06:49:06Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active…",
+   "score": 4,
+   "tags": [
+    "Actively exploited"
+   ],
+   "why": [
+    "Actively exploited"
+   ]
+  },
+  {
+   "id": "e921d96bbbc3",
+   "title": "The texts every Aussie needs to ignore after data leak by Woolworths and Australia Post",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFJVU3BmWTJEWUFudG44OUVLeUI5OHJaUEtTVE5yOFJXd1FlQ1QyQlQtT0dRb1B4U3JYTzFIdFd3YTczNHlXdWdLajQxM01rTVJka2JqMVI1SDdzVVpnbXpjbU5UVFM5ZWpwdDdIb3g3aWdfdDNCRGlJODNlTFhCd3dtc2E2RzBGN0Nj?oc=5",
+   "source": "Daily Mail",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-19T06:30:32Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e1780598bf50",
+   "title": "The Australian Signals Directorate shared an example of voice phishing just weeks before the Sunshine Coast Council was targeted.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGhicHRoT2hBcndQZlRQLVJncHZHb0M2SHVrbEs4TDFRa0hkRm9EUHBMZXpFa1lsTXZmUkc1MnF5U3ZMQ00zb2x4T2g3by1XT1JqNjhMUzBuRGQzNUVVeXRwQjFGRDdpZUJuRHE5R1VhRFE3WlAxaG9qMzhYOGhjTDBwUnBIVVYxM3hGeGdZUnJIU1BQUW9R?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-19T03:55:39Z",
+   "summary": "",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Phishing"
+   ],
+   "why": [
+    "Australia",
+    "Phishing"
+   ],
+   "also": [
+    {
+     "source": "streamlinefeed.co.ke",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdURucDV1Vjk3WUloSVhGdGFVX0tIc1RUTFl1RWx1U1VQTlJtdHA0TWNNWE1JYzhhMUY5VXR0ajZ2SGVkNlpGM3lIeGI3S2xadkNfQzBDMGNmOW4yV0R3QjdqTWJiQWE0Q3RHRWtGU2lNZWpvNkltMDBpVzFtSXpaUmZieXRUYVg5WDJfODlzclA3NVpyVWlsc3VfeFNZdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "6c8548dae4cb",
+   "title": "Property Buzz: The $1.9bn housing gamble, plus cyber attacks strike real estate",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZWZBdTRuSGdHRkR5S3k3clU3M2hqLWZrdkVWMWxTVGN0Y0pybjhkck1KNDZscXYtbUtzVTNDUlNMOGk3RTM4OEgwb2pWOGk5azlfQUtDSDBKM3Jab083Z05aSHNyRzBYU2ZjUFF6VUVyY0ozWnFKZ3BwUEs1a3lKLXlvLXFlMnhBM05MdUlKRjlzOFdDRjFjMUhaQU1PcGozYTlaRG5Gb2dJT3o4OXNRN0lrNXl6UG1SMzhnazFkWjVBY2FHRDBBLQ?oc=5",
+   "source": "www.realestatebusiness.com.au",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-18T23:27:34Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ],
+   "also": [
+    {
+     "source": "https://propertybuzz.com.au/",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGhnRkVxSHhtLWJZV0ZhNlFudEZySFdlQkszWC11MTRUY1o2ODl6LUpJTTEtbzlQbXhsaEVXSE9iUXBzc3VYU3dJQ1pTb3pqX3ViRmxMLXpwaTJrb2Vlc0Q0WFBjQkJWSWd4YmU2U21WRW1rd0ZrSWZjYS12R0FpZXZsN2M3YjZfdGpVWE5UUmtQcE5nMFNVYTdHOERiRk1zYUM0?oc=5"
+    }
+   ]
+  },
+  {
    "id": "f2bf7c7ca86f",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
@@ -123,8 +250,27 @@
    ]
   },
   {
+   "id": "97755fa57330",
+   "title": "Cecilia changed her passwords after a VicRoads data breach, months later cybercriminals hijacked her identity",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdEFsSTRKWk1hMXVhbFdEbGVuaGlwa2VIY29XTFI0QnJEeFFPQ3NMNkI2TFZRMWR6VnJXVWctWURCNDNKNGxuRG1JLWFNOW1JQmxnWE9HUDRULVo2Y3ZDZkNYcXlZU3lqODFPeUEtcXdjQW9KaENndkdiZHVta0p2WHZpS1JNQUh4emZiTVNDLWk0c2VoaXUxWHZQelVfdHpRbWVKbkFUWWx4SXVlZWZRYWJGMEw0TzF2M3Q2R0ZkTXQ0azJnZFRWMlFoSGNPbDA1MHpSSzBIYXZkTU4zQjlBT1FFcnlNMEI4WnJEZU9Gb9IB9AFBVV95cUxQclFDaHpvc2RoYjJLdHpqeWNNZEpNMVFBb2ZfTDRueVA4aU9iUHR0ckdZb3ZQWnBabl8wZGVXZVlPS0Jabmk1dlUydjZZeU1pRUVKbmNVazBxMW8tRmhOVGt2TVdrU0ROcS1lX0FrS3NEQms5WGtsYi1ld3BOZjA3cUlDZm9pcVhXTmhic0hsaVQxRkI2TUFGMzN1anBOWGRXU0xWd1dVMDVBQkxmVWd3a0s1VTQwamg3cE9oaE5QSHR2UVYtYWVmWG9pQ3RYQVROUHA1enFaOFdkRGVxRldvbHJIS1hnRURMbDA4dU91bm53am1y?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-18T22:41:00Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "Identity"
+   ],
+   "why": [
+    "Data breach",
+    "Identity"
+   ]
+  },
+  {
    "id": "de90495eb1c8",
-   "title": "Kmart becomes latest to reveal customer data breach via third party",
+   "title": "Kmart, Officeworks latest to reveal customer data breach via third party",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYWpFY2Fod0c3WXRCeDVLRzdrOEhvX2pxakh5RkxrbG9rYXRtVXpBMm5YOHEyZUlOcHZ1MzBrLXJES2tMM282Nng4WEx1QkhpZkFfOV9vRldMZzVHSmE1OGY2SzRYay00SjZyb0xRXzFKOUMxc2Ribm4ydTQ?oc=5",
    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "feed": "AU breach news",
@@ -159,35 +305,6 @@
    ]
   },
   {
-   "id": "ea10f7cefa56",
-   "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
-   "source": "7NEWS",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-18T21:29:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "SmartCompany",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5"
-    },
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5"
-    }
-   ]
-  },
-  {
    "id": "80944e86e423",
    "title": "Side-channel attack could leak 1Password vault data to any site",
    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
@@ -204,6 +321,25 @@
    "why": [
     "Identity",
     "Vulnerability"
+   ]
+  },
+  {
+   "id": "a73306e7993e",
+   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
+   "source": "RNZ",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-18T19:11:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
    ]
   },
   {
@@ -286,24 +422,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "53a359852aeb",
-   "title": "Sunshine Coast Council Reports Breach After Helpdesk Phone Scam",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdURucDV1Vjk3WUloSVhGdGFVX0tIc1RUTFl1RWx1U1VQTlJtdHA0TWNNWE1JYzhhMUY5VXR0ajZ2SGVkNlpGM3lIeGI3S2xadkNfQzBDMGNmOW4yV0R3QjdqTWJiQWE0Q3RHRWtGU2lNZWpvNkltMDBpVzFtSXpaUmZieXRUYVg5WDJfODlzclA3NVpyVWlsc3VfeFNZdw?oc=5",
-   "source": "streamlinefeed.co.ke",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-18T15:13:00Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "Australia"
-   ],
-   "why": [
-    "Data breach"
-   ]
   },
   {
    "id": "21ab7510fabb",
@@ -428,6 +546,35 @@
    ],
    "why": [
     "Edge devices"
+   ]
+  },
+  {
+   "id": "ea10f7cefa56",
+   "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-18T12:14:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SmartCompany",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5"
+    },
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5"
+    }
    ]
   },
   {
@@ -613,25 +760,12 @@
    "why": [
     "Data breach",
     "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "e921d96bbbc3",
-   "title": "The text messages every Aussie needs to ignore after your data was leaked by Woolworths and Australia Post",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFJVU3BmWTJEWUFudG44OUVLeUI5OHJaUEtTVE5yOFJXd1FlQ1QyQlQtT0dRb1B4U3JYTzFIdFd3YTczNHlXdWdLajQxM01rTVJka2JqMVI1SDdzVVpnbXpjbU5UVFM5ZWpwdDdIb3g3aWdfdDNCRGlJODNlTFhCd3dtc2E2RzBGN0Nj?oc=5",
-   "source": "Daily Mail",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-18T09:44:18Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
    ],
-   "why": [
-    "Australia",
-    "Data breach"
+   "also": [
+    {
+     "source": "News24",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeTRuWFhlZ1JHZXBGODVXS0M1ZGpUdmU3anZydUp1Ukl0SW1LZXNtVnpPVHdTaWs4QjVpVWpiVWxCaVhCck1fX2JCY2wyZzZzSkJZRVNwWXQ0RnVzbU1xRnNraE15UmZTTk5BRlZnQzlVZ3liR2RBdVQ4WnNDN0x3eHV5LVpsOHdtVmhuVW1pYlBvRlBfbG5QUzB3cW4zQUVuaUFVSEotSy1kSEpCNEtXVzVkVHl0SUdtTHBNbTZSdG9zLXI5NmxlNFV6d1kzZWVjb2R6QkowdHNmNzN5QTV0QTRQNXJ3clVZUEVMU05n0gHzAUFVX3lxTE1Ic3NDMGg0VDJFNktlV3RtODN2N3FBV2JHTzFFNVdhdjVBanBHbmVGampFMU5FYUI1WkQtaGcwdmdGWHpoRndRUGF0U2RKVzV2YXl5ZDdNWmQ0Vkg0RUkwUUxxM25RTHoxb3lONlEwNkpaTWVQellfV01CalBHT2JBTS1Od2NWSEtFNmc0UzFxcm5wWklwSUhxbWwwWERhZVNPYVZZSUNNMlozWUtha1ZpLUhTb3BQcUVaZl81d0ttRWFGb2xSR2ZWY0VuM2xsTEVuXzJEVlNldlNQTVFDdTZCZWI3VmtyU1ZPei1aQUlKdVJ4TQ?oc=5"
+    }
    ]
   },
   {
@@ -668,42 +802,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "a73306e7993e",
-   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
-   "source": "RNZ",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-18T06:41:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "3fb7442b3548",
-   "title": "The $1.9bn housing gamble, plus cyber attacks strike real estate",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGhnRkVxSHhtLWJZV0ZhNlFudEZySFdlQkszWC11MTRUY1o2ODl6LUpJTTEtbzlQbXhsaEVXSE9iUXBzc3VYU3dJQ1pTb3pqX3ViRmxMLXpwaTJrb2Vlc0Q0WFBjQkJWSWd4YmU2U21WRW1rd0ZrSWZjYS12R0FpZXZsN2M3YjZfdGpVWE5UUmtQcE5nMFNVYTdHOERiRk1zYUM0?oc=5",
-   "source": "www.propertybuzz.com.au",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-18T06:13:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
    ]
   },
   {
@@ -800,7 +898,7 @@
    "feed": "The Hacker News",
    "region": "Global",
    "published": "2026-12-18T05:18:19Z",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below -…",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to…",
    "score": 0,
    "tags": [],
    "why": []
@@ -1533,6 +1631,12 @@
    "why": [
     "Real estate",
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Australian Cyber Security Magazine",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRjZtLTNTcDFYbXFMMmhjWk03OXVLWGhnT3RYaEFaS0FPaENqSnc0MGZRR0xyRHVGVHMxQkRsNFN4VjcxTTF6cGZkb0JLNzNjU0hSeHhXYUJxOEJfTEd1a3JmMEJhOW9lQUhJeFB1S3VRb0J2UFRJQmROQUtRVmQycnVZRmZnZklNUVJmdGdGdDRkS2NnWnc3TmVlUjhEb2FNMS1jZjJWbjVJeDZCZTN1Y1RVOEo3MlpQSkVPX3JjcDl6cmx1eTNN?oc=5"
+    }
    ]
   },
   {
@@ -7279,107 +7383,6 @@
    ],
    "why": [
     "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "d74d9cea15ba",
-   "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-10T00:00:00Z",
-   "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. CISA remediation due 2026-12-13.",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "epss": 0.04
-  },
-  {
-   "id": "d24d50b1cd53",
-   "title": "CVE-2026-0342: Palo Alto Networks PAN-OS — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-10T00:00:00Z",
-   "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to… CISA remediation due 2026-12-24.",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "epss": 0.0432
-  },
-  {
-   "id": "4d33b7a20521",
-   "title": "CVE-2026-136858: JetBrains TeamCity — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-10T00:00:00Z",
-   "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful… CISA remediation due 2026-12-13.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.685
-  },
-  {
-   "id": "8b5bcb8e86fa",
-   "title": "CVE-2026-105519: Microsoft Windows — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-10T00:00:00Z",
-   "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use… CISA remediation due 2026-12-13.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.9918
-  },
-  {
-   "id": "74106d7b090b",
-   "title": "Liberty Mutual Breach Exposed Inspection Photos, Suit Says",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYTN6ekpnSGkzMTFrU19oRjMzQm1GNGc5N3ZKNlpiVDRmWTBDRURSWE81VnhLbVh3a3YyYUFmNG9SSmtXSzN1bklIbXZuUGY0eFN1Ml95Uy15Q25nQy0yZUJPbnJJU19XWktVLTI3bEUtT01MQVdHY0ZrVU9BSU1iV1E0S2pCb1V2dmRaeE1RWHZWakMxWVlyaWJNOUpRbE12YThUWWNPLXVHZ0ZVdGhlSkZuSXFmSzdIbDhLZFZxbk4zNUVWZnBOY3F6UdIBc0FVX3lxTE55WE5ja1BnT2hEWDlPZEhwMUh4T0djZFJmcG1HYWxWN1g1M0tUUWMwbnhmRHFXbXlLTDNNZUJBa0w2TXZscHlTODJzWVBaUnNVeUZDREhEbFBJekNvdlF1WjNnX1pMc0ltc1JweUJNVFpZMlk?oc=5",
-   "source": "Law360",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-09T23:50:11Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
     "Data breach"
    ]
   }
