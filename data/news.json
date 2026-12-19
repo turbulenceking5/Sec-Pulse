@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:16:26Z",
+ "generated": "2026-12-19T00:31:44Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -27,14 +27,14 @@
   },
   {
    "name": "AU breach news",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8,
+   "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": null
   },
   {
@@ -106,6 +106,40 @@
  ],
  "items": [
   {
+   "id": "f2bf7c7ca86f",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-18T22:41:27Z",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "de90495eb1c8",
+   "title": "Kmart becomes latest to reveal customer data breach via third party",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYWpFY2Fod0c3WXRCeDVLRzdrOEhvX2pxakh5RkxrbG9rYXRtVXpBMm5YOHEyZUlOcHZ1MzBrLXJES2tMM282Nng4WEx1QkhpZkFfOV9vRldMZzVHSmE1OGY2SzRYay00SjZyb0xRXzFKOUMxc2Ribm4ydTQ?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-18T22:35:45Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "7174ad189a40",
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
@@ -121,6 +155,35 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    }
+   ]
+  },
+  {
+   "id": "ea10f7cefa56",
+   "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-18T21:29:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SmartCompany",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5"
+    },
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5"
     }
    ]
   },
@@ -368,35 +431,6 @@
    ]
   },
   {
-   "id": "ea10f7cefa56",
-   "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
-   "source": "7NEWS",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-18T12:15:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "SmartCompany",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5"
-    },
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5"
-    }
-   ]
-  },
-  {
    "id": "3ae866dfddc0",
    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -637,6 +671,42 @@
    ]
   },
   {
+   "id": "a73306e7993e",
+   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
+   "source": "RNZ",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-18T06:41:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "3fb7442b3548",
+   "title": "The $1.9bn housing gamble, plus cyber attacks strike real estate",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGhnRkVxSHhtLWJZV0ZhNlFudEZySFdlQkszWC11MTRUY1o2ODl6LUpJTTEtbzlQbXhsaEVXSE9iUXBzc3VYU3dJQ1pTb3pqX3ViRmxMLXpwaTJrb2Vlc0Q0WFBjQkJWSWd4YmU2U21WRW1rd0ZrSWZjYS12R0FpZXZsN2M3YjZfdGpVWE5UUmtQcE5nMFNVYTdHOERiRk1zYUM0?oc=5",
+   "source": "www.propertybuzz.com.au",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-18T06:13:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
    "id": "2621a255233d",
    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
@@ -736,6 +806,25 @@
    "why": []
   },
   {
+   "id": "8162dd061ad4",
+   "title": "AMP says third-party breach exposed data of nearly 4,950 individuals",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5",
+   "source": "Reuters",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-18T04:13:33Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "SaaS / cloud"
+   ]
+  },
+  {
    "id": "d0dcecf35e02",
    "title": "New Zealand customer data may be exposed in Woolworths hack after all",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUxqY05OVGpGNGxzMnQ0eVU5TFY5ZnZsX0RwaW9DbVZRSTFVa0tSSjdSMmhKMFlNVnFKZDlxaVpFeDk1eDBqczN4REZkYUpUdXBhaF9Lejk3SmV5R0xkMjdQSm9qaXRTeXVNY0pUa1BZN2xDNDFLZjdyNkJHOFFsUmlybnJTV2kyblkxM3dyZkQ2TXpSTWYtd29EeFh6YTBncFM4VmNnbURCcm5leHRid0hvaw?oc=5",
@@ -766,6 +855,23 @@
    "score": 1,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "ea25e3b07456",
+   "title": "Couple loses $28,000 in rental scheme, despite working with licensed real estate agent",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeXlNLTg2OVlDT3hFOUltd0w0TWZKUXVGMmRlOUg1MVlnSnJPUDZNbkFnbGtKWUF0ZkcyREUwSThja0dYUWU0V21JVGc3N1pQZlJjMXFOWDI2VUhuSl9MZXo2OGNvRXhyU05aY01pb0VjM3Z0ckZxbzMzaktraWRraGZjeVE1OEwzQTViOFZjODFfRzU4RG9Da1Bibk94QldQUUFPMFI5dHFDY3lKVmFCUWwtdWtOMHJweG1JVlV4eS1SRkQ1MVVObU9fVzVuVG10TGNhN2Y1a9IB3AFBVV95cUxOUG9LV05IRXhSam5jbFQ0d1BORENCSERrZ2F6NVVTYVQ3YTlOMXBLYi00cFJnM1dKbzl0RXhiTWJ0LXI5aS0xdW5BQzZfa09yckRMWjU1a295TzNKNG5YcGMtRVppMi1kMUpZcllNZ05Xb2U1YVRBSnpVUmlpS21pVklGSy13ZnpKTko5dkliV29zMUJwR2JFRDdWMlV0NGJaVEFxS2R1TGVkU1NVVkRPbVZ0RzBCSHMwa29WVDcyUTYxNllPZTFBTU9xcklfMmtLVWUzN0EwRWsyWU9n?oc=5",
+   "source": "WFLA",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-18T01:10:37Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
   },
   {
    "id": "231abe09ebeb",
@@ -1013,25 +1119,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "a73306e7993e",
-   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
-   "source": "RNZ",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-17T22:44:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
   },
   {
    "id": "45b9ec9960f0",
@@ -7295,93 +7382,6 @@
    "why": [
     "Data breach"
    ]
-  },
-  {
-   "id": "e21152bc5a03",
-   "title": "The Hidden Cost of Bias in Cybersecurity",
-   "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-09T23:00:00Z",
-   "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "2912c08792cf",
-   "title": "Arbor Data Breach Lawsuit Investigation",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYbU5Tci1pZWpkdnJONlNtN0lyaURtdGZwOWc0TW9SZE1mU3l0NXFkNElNQ2lmTlRnMjUtTEtVX3YyT1ExekQ1QVBHSEFBcXZQUjRUdEJsUW9CbmpyWC1hSS1vUVh0T2tBaHlOSkNQTEk1dw?oc=5",
-   "source": "Claim Depot",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-09T22:00:59Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "06df7ce7ac79",
-   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-09T21:14:07Z",
-   "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
-    }
-   ]
-  },
-  {
-   "id": "c85185f57036",
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-09T20:57:15Z",
-   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "ec4d3306f132",
-   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-09T20:11:08Z",
-   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
