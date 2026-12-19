@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T09:16:39Z",
+ "generated": "2026-12-19T15:03:45Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,13 +16,13 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
@@ -34,20 +34,20 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
    "name": "iTnews Security",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "CISA KEV",
@@ -100,11 +100,41 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 42,
+   "count": 49,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "a8db3c599a41",
+   "title": "Al Ain court orders 3 individuals to compensate a victim of real estate marketing job scam",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUjQ5SW01ajdRM1RzUTBRdzNSQXJhZjhvMzRiXzlwQjk4cnZvMGJsb1pYVjNXZG5pcWhkcjNYSWU1N1V0UGMwTG13dkJFZHA3N1NQMG5STnJsdmRxVFVhVjlZZGNBd1ZkR0RrTkM1LUdGdGw0dHFuNk9Ya3pUaDd4WGE2dFRsb2JuQkNXMGFHc0RlZmhwREtBVDJsY1BKLTRLMVhIWVhwbzV4Vk1JTUJaRjlHMUpTNVplQ2FyOHNKSkYzOXVqSl9QNGRtbw?oc=5",
+   "source": "Gulf Today",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-19T13:27:49Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "c4a250f127c4",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-19T12:24:27Z",
+   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
   {
    "id": "3509b5165a02",
    "title": "Data Breach: How Much Compensation Can You Get in the UK, and What Is the Time Limit to Claim",
@@ -163,6 +193,16 @@
    ],
    "why": [
     "Actively exploited"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    }
    ]
   },
   {
@@ -206,6 +246,29 @@
     {
      "source": "streamlinefeed.co.ke",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdURucDV1Vjk3WUloSVhGdGFVX0tIc1RUTFl1RWx1U1VQTlJtdHA0TWNNWE1JYzhhMUY5VXR0ajZ2SGVkNlpGM3lIeGI3S2xadkNfQzBDMGNmOW4yV0R3QjdqTWJiQWE0Q3RHRWtGU2lNZWpvNkltMDBpVzFtSXpaUmZieXRUYVg5WDJfODlzclA3NVpyVWlsc3VfeFNZdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "a514c9159f47",
+   "title": "Real estate investor Jim Pellerin off to prison after losing appeal of fraud conviction",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1d2dkWGItQXE3UlBkc3F4QnZxVzBZbEM5S1JBVmR5QmZ3dVZnUThmUjFMV0NPSVlwTkJXc0VTQnJsZktvSFlzdzI1cVh2c2dpdXRUWnRJWTRlUENTSVY2RTRWR2NQQWtmLTN0bzY0ZHo?oc=5",
+   "source": "Ottawa Citizen",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-19T00:14:04Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ],
+   "also": [
+    {
+     "source": "Yahoo News Canada",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2aEFsazF3OUxtaXdhV2FYTHVjQURJR3VUWnJlSWJMdkdHclVoUFFhR2lxN3BqaTdtQWVXODdtSFg4NjZPTzRCa2gxd2VqMFJoMGF6dTAwRHVWMjZiZnVEOXNzOUlzeUFBallzQjlHUUFOeTl1UFo4aFU0cS15NWc?oc=5"
     }
    ]
   },
@@ -591,6 +654,23 @@
    "why": []
   },
   {
+   "id": "911a17005082",
+   "title": "Life sentences sought for 5 defendants in Vietnam’s $192mn Nhat Nam real estate fraud case",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObmtSdHhibVE2VjZxLTNkN2dLaVR1ak5mMVZLZTdqYk1hdERLYk1ZeV9NR04xbmp2ZTR3alVWOWRlSVRsTVM4VFpaX291WkxTSGdUSHBaQ0UxMVlNSUV3NHV4QjBjeWp3RnpXZWF2MjNqT1RQUGpQcllJSVNReXRiM3JpUzRUN1V5VURVcmttU2NaSzdTX0czdU1VV05ibUREMkdPQWFQSktTcFltWGFvSk1POGNQVjRHZnJKdGE2QVN1M19XWFFaQ0FvMU1JeVNh?oc=5",
+   "source": "Tuoi Tre News | The News Gateway to Vietnam",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-18T11:54:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
    "id": "cf851e5815aa",
    "title": "Buyers Brokers Only Warns Greater Boston Homebuyers About Increasingly Sophisticated Real Estate Scams",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTkxJb2s3NG1qYnBlNDlKU2F1TW00Nnh2ZGpOcUNGWGkyNFg5MURQS2dzTWUzUU5SVENGcGNtQUFoazNGRzZmal9mZDU0RDVJN1ViUTJuUko0WWxDUXI4SjJweXZja1lqSXdua1N5TnprSEEzWUIyc3hUZl85b0VpcjVRNmdrMDBud1g5UHpmRllrMS1pUjN4TjZZeUtvbHJLRUNCV1o1VGQwaFcyc0daOWlEWFJrZ1VrUWx1UHZEQW15UWVQcHdJX25KM3FZSC03T1lfNzZ1VnJWMWJTTV9GTzR2MzFXM21fckdFY0gzODgwbjFEMlhpZA?oc=5",
@@ -688,7 +768,7 @@
      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
     }
    ],
-   "epss": 0.023
+   "epss": 0.0278
   },
   {
    "id": "e1dc9bae8138",
@@ -723,7 +803,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.006
+   "epss": 0.0158
   },
   {
    "id": "f23de44869f1",
@@ -805,23 +885,6 @@
    ]
   },
   {
-   "id": "2621a255233d",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T06:00:54Z",
-   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
    "id": "28c32503dca3",
    "title": "Justice Department charges 5 in ‘massive breach’ of security clearance system",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ckZtb0hUTUdabkNvRzJFZGMtQlpjdndRWm5YNkJBdGtNLXNrdWN1TnJXb0NJT3JtbTJaMzk2NEpaU2hQRFc4NTdpaGUzRnNRU0hpSS1rdGtFLWtaZ1J5REFHNy1fSmZJenlNcTNYQWhtTjZ0?oc=5",
@@ -860,7 +923,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0062
+   "epss": 0.0158
   },
   {
    "id": "7ad7d1ad5b67",
@@ -882,7 +945,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0036,
+   "epss": 0.009,
    "also": [
     {
      "source": "SecurityWeek",
@@ -989,6 +1052,23 @@
    ]
   },
   {
+   "id": "d35b711c8d9a",
+   "title": "Privacy Breaches: Statutory Torts Of The British Columbia’s Privacy Act Override Forum Selection Clauses",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPXzM4QUJub1MyTTJtcmJ0NVdYNkFBV25Ja1VwYm41YWpLOHFWUWNpczM0dnhGeWkyZFBSRnM4S1A4N05oMENsbW1yekgzRmVUMWVpc0ZBaTIzNHM4Szc1dzdnYXo1bHRNM0xfTWg3NHhsSkU5SnR4ak9sd0d1eXh3MFRHMS1FUTJDeVozamo2cEphUkNiSlZaeVQ3OVlqNGdmV3gyYWtXc3NIdjVwOHo4TlRIaWdGdG83bXZGOUpHc1llV3RPOTg4WTZRZDhkbkNQMmNlQVBPbXJsQTB3WEhldTNvY2xtS2RCM2NGb195SWk1UWxRSzgzQ3E4UVlNQ2lJcGdMY1RGX28yS2NWeFdIUFBjQThKN3Br?oc=5",
+   "source": "Legal 500",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-18T00:49:25Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "a2c40dd824dc",
    "title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
@@ -1007,7 +1087,8 @@
    "why": [
     "Identity",
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.0157
   },
   {
    "id": "cd6ee4f63cb4",
@@ -1027,7 +1108,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0014
+   "epss": 0.008
   },
   {
    "id": "79661c01de94",
@@ -1047,7 +1128,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0082
+   "epss": 0.035
   },
   {
    "id": "a228ddf7f386",
@@ -1066,7 +1147,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.0307
   },
   {
    "id": "4c6312377439",
@@ -1085,7 +1167,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.0209
   },
   {
    "id": "4b399dbff893",
@@ -1104,7 +1187,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.034
   },
   {
    "id": "557b52738726",
@@ -1123,7 +1207,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.0165
   },
   {
    "id": "c07c7ad7a3f6",
@@ -1142,7 +1227,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.006
   },
   {
    "id": "815de9216eea",
@@ -1161,7 +1247,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.0164
   },
   {
    "id": "52f3f43fcbf1",
@@ -1180,7 +1267,8 @@
    ],
    "why": [
     "Vulnerability"
-   ]
+   ],
+   "epss": 0.0321
   },
   {
    "id": "440d4f1b2c1b",
@@ -1757,7 +1845,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.7904,
+   "epss": 0.8079,
    "also": [
     {
      "source": "The Hacker News",
@@ -2004,7 +2092,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.5813,
+   "epss": 0.7592,
    "also": [
     {
      "source": "SecurityWeek",
@@ -2115,23 +2203,6 @@
    ]
   },
   {
-   "id": "d35b711c8d9a",
-   "title": "Privacy Breaches: Statutory Torts Of The British Columbia’s Privacy Act Override Forum Selection Clauses",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPXzM4QUJub1MyTTJtcmJ0NVdYNkFBV25Ja1VwYm41YWpLOHFWUWNpczM0dnhGeWkyZFBSRnM4S1A4N05oMENsbW1yekgzRmVUMWVpc0ZBaTIzNHM4Szc1dzdnYXo1bHRNM0xfTWg3NHhsSkU5SnR4ak9sd0d1eXh3MFRHMS1FUTJDeVozamo2cEphUkNiSlZaeVQ3OVlqNGdmV3gyYWtXc3NIdjVwOHo4TlRIaWdGdG83bXZGOUpHc1llV3RPOTg4WTZRZDhkbkNQMmNlQVBPbXJsQTB3WEhldTNvY2xtS2RCM2NGb195SWk1UWxRSzgzQ3E4UVlNQ2lJcGdMY1RGX28yS2NWeFdIUFBjQThKN3Br?oc=5",
-   "source": "Legal 500",
-   "feed": "OAIC / Privacy news",
-   "region": "Global",
-   "published": "2026-12-17T00:49:25Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
    "id": "5f9eac6d621a",
    "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
@@ -2149,7 +2220,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.023
+   "epss": 0.0278
   },
   {
    "id": "b31336a0b80f",
@@ -2169,7 +2240,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.006
+   "epss": 0.0158
   },
   {
    "id": "549ea2e5d4c9",
@@ -2189,7 +2260,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0085
+   "epss": 0.0239
   },
   {
    "id": "fe64bcefc279",
@@ -2360,7 +2431,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0059
+   "epss": 0.0061
   },
   {
    "id": "d48dfdfb3e97",
@@ -2940,7 +3011,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.9983
+   "epss": 0.9978
   },
   {
    "id": "acb8aa587192",
@@ -2962,7 +3033,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.5813
+   "epss": 0.7592
   },
   {
    "id": "d4855f4b064e",
@@ -3028,7 +3099,7 @@
     "Identity",
     "Vulnerability"
    ],
-   "epss": 0.1999
+   "epss": 0.2001
   },
   {
    "id": "2a02a15b304f",
@@ -3088,7 +3159,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0185
+   "epss": 0.0189
   },
   {
    "id": "520c88bbbf9d",
@@ -3108,7 +3179,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0108
+   "epss": 0.013
   },
   {
    "id": "bb4f55c437f4",
@@ -3368,7 +3439,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.7904
+   "epss": 0.8079
   },
   {
    "id": "8909b3729689",
@@ -3913,7 +3984,7 @@
     "Data breach",
     "Vulnerability"
    ],
-   "epss": 0.9981,
+   "epss": 0.9984,
    "also": [
     {
      "source": "BleepingComputer",
@@ -4159,7 +4230,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.2841
+   "epss": 0.3244
   },
   {
    "id": "135baa98ecaf",
@@ -6686,7 +6757,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.04,
+   "epss": 0.1061,
    "also": [
     {
      "source": "SecurityWeek",
@@ -6718,7 +6789,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0432,
+   "epss": 0.0434,
    "also": [
     {
      "source": "BleepingComputer",
@@ -7331,59 +7402,6 @@
      "source": "hudsonvalleycountry.com",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ac0Y5bUR5dmVDZW1ZWk1XTW1tc0dONEsxcWlzOVl3aHNyaHhTb19YajFvUmNXVDlIYVBneW44X01OZTNVclM4RVpRMmliSUZUbTB2aXlTWjNtODBGRWZmSGlzNjYtWXE3VmtlcFBDNHctSlBvMVE?oc=5"
     }
-   ]
-  },
-  {
-   "id": "2c3741eacb77",
-   "title": "Aussies turn on big businesses following mass cyber breaches",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRTNiZkxQR2hScTRDYzFrUk1BckM1X0x5V1lPUlhhVGhOUk1LRV9MRGQ5SUNmdGoyTGs4cFhXTExnOXNsdjRoOFBiTk9NTUNqamZRNFBGc3FRM2JZbTI0bnBLTGVlcGJxS3FzcTRQRnczMzNIU2lYTnU0a0UxV2ptaW8zWGV0Ul9MdURtTFNGMjlOcXpvMTJrc1VTS0FxOTktVHNMS2pud0JZUFFyTmxzZFlxOXI1UUNCd1dmQ253NzBoZXRuOURITGNFc2FfdXN3MHVMdS1paFIxbkJZQkpldnp3?oc=5",
-   "source": "The Nightly",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-10T02:13:26Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "40df8952f877",
-   "title": "Caught up in a data breach? Here’s what to do now",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTmh2N2R2WEkwZUY3YzZjTGJ3OWZwbkswa1RCYUs4bGRzMjZyMzlKc1JwV2Z6dFk4TVlSRV9Jc2FuMGxFSTRtajJjS210VjJlQVRVdUJKT3dyRUpNbm8zV2d6bVEtM0ZJcGlGWHV2Ni1VUXVMTmQzbElETWEyajNEaE8wNWtkbEpDdHBVMnliYzBpci0zc3J5c3dsR2NPWEFBWEVuQkV2MU55b0tRSlFxVlJmNHhLdDBSTmltMkxyb3Q4TDJCVFJWQ3k2Y2RUNWVabnRlaXZqUVJIUjgtTUZKQ0ItQ0I3STRuaDc0?oc=5",
-   "source": "CHOICE",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-10T02:08:57Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "d0b271ed108e",
-   "title": "Anxious, exposed and helpless: How Australians feel about the cyber attack wave",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXZnZ2YxTjFrdVRmMkMyb2dwTVVfSUdMWFE4cDNQV2R1QlBGYTFiWE4wX0NvREhKU3N6bVNiWHJqcU43SktHUzFqV1VCaFQwbUx4Ny0wUEd3Qml2UXJXLUhZTkFSWmNPR05KdEdtSk45TEliOERQSG4yS1BaR1pwVXRxVW9RelA3cDJnUi1idnVDcWNX?oc=5",
-   "source": "SBS",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-10T01:32:34Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
    ]
   }
  ]
