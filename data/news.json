@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:07:31Z",
+ "generated": "2026-12-19T21:33:24Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 8,
+   "count": 10,
    "error": null
   },
   {
@@ -40,14 +40,14 @@
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
    "name": "iTnews Security",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "CISA KEV",
@@ -106,6 +106,65 @@
  ],
  "items": [
   {
+   "id": "6c8548dae4cb",
+   "title": "Property Buzz: The $1.9bn housing gamble, plus cyber attacks strike real estate",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZWZBdTRuSGdHRkR5S3k3clU3M2hqLWZrdkVWMWxTVGN0Y0pybjhkck1KNDZscXYtbUtzVTNDUlNMOGk3RTM4OEgwb2pWOGk5azlfQUtDSDBKM3Jab083Z05aSHNyRzBYU2ZjUFF6VUVyY0ozWnFKZ3BwUEs1a3lKLXlvLXFlMnhBM05MdUlKRjlzOFdDRjFjMUhaQU1PcGozYTlaRG5Gb2dJT3o4OXNRN0lrNXl6UG1SMzhnazFkWjVBY2FHRDBBLQ?oc=5",
+   "source": "Real Estate Business",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-19T20:03:45Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ],
+   "also": [
+    {
+     "source": "https://propertybuzz.com.au/",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGhnRkVxSHhtLWJZV0ZhNlFudEZySFdlQkszWC11MTRUY1o2ODl6LUpJTTEtbzlQbXhsaEVXSE9iUXBzc3VYU3dJQ1pTb3pqX3ViRmxMLXpwaTJrb2Vlc0Q0WFBjQkJWSWd4YmU2U21WRW1rd0ZrSWZjYS12R0FpZXZsN2M3YjZfdGpVWE5UUmtQcE5nMFNVYTdHOERiRk1zYUM0?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d9df940513ae",
+   "title": "New Zealand privacy laws 'lagging behind' in face of cyber breaches, experts say",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaTFsR0k5aUFOdjVNcndRb0Vhb2p2T1pfRHltUHMtNzh4UldzMXlHZ0NIZk9ENUgyMzhRamJ2MFE0NGMtakhNQV9XeHh0VEVveHluMXI0eTJDLTR5MUdYQS1Qa1ZwcDVnWlJBS2FfaDNfMjJyLWI0Yzk2NEFRVGQ2aThFaGZpUElWOEVDNjFqelh2YlBydjVSQUgzeUxwaGQtc3M5dkNpRVVhYjBROUsxZDFKYXlsdkt3TGJKN3Fn?oc=5",
+   "source": "RNZ",
+   "feed": "OAIC / Privacy news",
+   "region": "AU",
+   "published": "2026-12-19T19:38:29Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a8db3c599a41",
+   "title": "Al Ain court orders 3 individuals to compensate a victim of real estate marketing job scam",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUjQ5SW01ajdRM1RzUTBRdzNSQXJhZjhvMzRiXzlwQjk4cnZvMGJsb1pYVjNXZG5pcWhkcjNYSWU1N1V0UGMwTG13dkJFZHA3N1NQMG5STnJsdmRxVFVhVjlZZGNBd1ZkR0RrTkM1LUdGdGw0dHFuNk9Ya3pUaDd4WGE2dFRsb2JuQkNXMGFHc0RlZmhwREtBVDJsY1BKLTRLMVhIWVhwbzV4Vk1JTUJaRjlHMUpTNVplQ2FyOHNKSkYzOXVqSl9QNGRtbw?oc=5",
+   "source": "Gulf Today",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-19T19:18:45Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
    "id": "9d0c6d4af12a",
    "title": "68% of TikTok rental posts show scam warning signs as losses hit $65 million, FTC reports",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVF82RGtyTFpFYWxMZk9tWk5DVGRrWGMwRjdyNEpQRmpDV19PZ3FDZjJBM3pya3dkU0lQYmtjLTBCNEI3eHFhS2dTbGhhaDQxcHdJWHR6c2h1UTBmSnFjcTNnemJxQURLbHNZRTdFSTNrU1FjSlA3ZTVubWpNZFUwYjZTdnhHWDRzSGhYM3dsUmpiWGc?oc=5",
@@ -120,6 +179,39 @@
    ],
    "why": [
     "Real estate"
+   ]
+  },
+  {
+   "id": "8d736ce5dcf6",
+   "title": "Kmart Yotpo data breach exposes customer details amid cyber attacks in Australia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak1JNjQtX0tiM0ZUNWRKa2s4b2N3aHp6SGdWWGZJbjloNXJ2TEEwZzlWYU9BM1dNb2phQ2tvMGpRdHdfOXhxMkFITXNkcGlwTVZsQ192RkNaZzhoVXkwOWR1eEtTc1N2bUtuWlI0bm5oQXRmYndiZjR0OGwxeW1PM2RSUVhTMlI3YWhIRmVPd3JlZ3hiM2RqX3lRc2tFZ1VyTkF6ZFpyNE5wNDg?oc=5",
+   "source": "Beinsure",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-19T16:57:05Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "7NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5"
+    },
+    {
+     "source": "SmartCompany",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5"
+    },
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5"
+    }
    ]
   },
   {
@@ -143,7 +235,7 @@
    "feed": "BleepingComputer",
    "region": "Global",
    "published": "2026-12-19T15:17:34Z",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
    "score": 4,
    "tags": [
     "Data breach"
@@ -169,23 +261,6 @@
    "why": [
     "Australia",
     "Data breach"
-   ]
-  },
-  {
-   "id": "a8db3c599a41",
-   "title": "Al Ain court orders 3 individuals to compensate a victim of real estate marketing job scam",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUjQ5SW01ajdRM1RzUTBRdzNSQXJhZjhvMzRiXzlwQjk4cnZvMGJsb1pYVjNXZG5pcWhkcjNYSWU1N1V0UGMwTG13dkJFZHA3N1NQMG5STnJsdmRxVFVhVjlZZGNBd1ZkR0RrTkM1LUdGdGw0dHFuNk9Ya3pUaDd4WGE2dFRsb2JuQkNXMGFHc0RlZmhwREtBVDJsY1BKLTRLMVhIWVhwbzV4Vk1JTUJaRjlHMUpTNVplQ2FyOHNKSkYzOXVqSl9QNGRtbw?oc=5",
-   "source": "Gulf Today",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-19T13:27:49Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
    ]
   },
   {
@@ -339,29 +414,6 @@
    ]
   },
   {
-   "id": "6c8548dae4cb",
-   "title": "Property Buzz: The $1.9bn housing gamble, plus cyber attacks strike real estate",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZWZBdTRuSGdHRkR5S3k3clU3M2hqLWZrdkVWMWxTVGN0Y0pybjhkck1KNDZscXYtbUtzVTNDUlNMOGk3RTM4OEgwb2pWOGk5azlfQUtDSDBKM3Jab083Z05aSHNyRzBYU2ZjUFF6VUVyY0ozWnFKZ3BwUEs1a3lKLXlvLXFlMnhBM05MdUlKRjlzOFdDRjFjMUhaQU1PcGozYTlaRG5Gb2dJT3o4OXNRN0lrNXl6UG1SMzhnazFkWjVBY2FHRDBBLQ?oc=5",
-   "source": "www.realestatebusiness.com.au",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-18T23:27:34Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ],
-   "also": [
-    {
-     "source": "https://propertybuzz.com.au/",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGhnRkVxSHhtLWJZV0ZhNlFudEZySFdlQkszWC11MTRUY1o2ODl6LUpJTTEtbzlQbXhsaEVXSE9iUXBzc3VYU3dJQ1pTb3pqX3ViRmxMLXpwaTJrb2Vlc0Q0WFBjQkJWSWd4YmU2U21WRW1rd0ZrSWZjYS12R0FpZXZsN2M3YjZfdGpVWE5UUmtQcE5nMFNVYTdHOERiRk1zYUM0?oc=5"
-    }
-   ]
-  },
-  {
    "id": "f2bf7c7ca86f",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
@@ -429,6 +481,25 @@
    ],
    "why": [
     "Data breach"
+   ]
+  },
+  {
+   "id": "8162dd061ad4",
+   "title": "AMP says third-party breach exposed data of nearly 4,950 individuals",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5",
+   "source": "Reuters",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-18T21:41:28Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "SaaS / cloud"
    ]
   },
   {
@@ -692,35 +763,6 @@
    ],
    "why": [
     "Edge devices"
-   ]
-  },
-  {
-   "id": "ea10f7cefa56",
-   "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
-   "source": "7NEWS",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-18T12:14:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "SmartCompany",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5"
-    },
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5"
-    }
    ]
   },
   {
@@ -1048,25 +1090,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "8162dd061ad4",
-   "title": "AMP says third-party breach exposed data of nearly 4,950 individuals",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5",
-   "source": "Reuters",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-18T04:13:33Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ]
   },
   {
    "id": "d0dcecf35e02",
@@ -4395,23 +4418,6 @@
    ]
   },
   {
-   "id": "01529c923133",
-   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-14T22:32:08Z",
-   "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
    "id": "1b776928d35f",
    "title": "Spokane Colleges take systems offline following Monday morning breach",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnJXWkpNZVVSdlpjdC1seXRIOGlzYTdnYW5odUtyV2NrX212QkZOdzZXaWp1Vl9lRUFxaGh2eVYtQ280SmMxVTQxb2tmRE9tNVlpNFB2eHNOTlpNYjVFUVBaUUQyeE5UTXM4YjBZaGJxbTlCd0x5S3lRSHlYc1E5aFNGRC1Pb2tfVXZCWDVFSDlqaU4weC13M28tWDlsdw?oc=5",
@@ -4815,6 +4821,12 @@
    ],
    "why": [
     "Ransomware"
+   ],
+   "also": [
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+    }
    ]
   },
   {
