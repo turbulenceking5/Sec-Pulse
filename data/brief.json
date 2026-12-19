@@ -1,15 +1,57 @@
 {
- "date": "2026-12-19",
- "generated": "2026-12-18T22:16:34+00:00",
- "title": "Sec-Pulse brief - Sat 19 Dec",
+ "date": "2026-12-20",
+ "generated": "2026-12-19T21:34:01+00:00",
+ "title": "Sec-Pulse brief - Sun 20 Dec",
  "items": [
   {
-   "id": "ea10f7cefa56",
-   "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
-   "source": "7NEWS",
+   "id": "d9df940513ae",
+   "title": "New Zealand privacy laws 'lagging behind' in face of cyber breaches, experts say",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaTFsR0k5aUFOdjVNcndRb0Vhb2p2T1pfRHltUHMtNzh4UldzMXlHZ0NIZk9ENUgyMzhRamJ2MFE0NGMtakhNQV9XeHh0VEVveHluMXI0eTJDLTR5MUdYQS1Qa1ZwcDVnWlJBS2FfaDNfMjJyLWI0Yzk2NEFRVGQ2aThFaGZpUElWOEVDNjFqelh2YlBydjVSQUgzeUxwaGQtc3M5dkNpRVVhYjBROUsxZDFKYXlsdkt3TGJKN3Fn?oc=5",
+   "source": "RNZ",
    "region": "AU",
-   "published": "2026-12-18T12:15:00Z",
+   "published": "2026-12-19T19:38:29Z",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "8d736ce5dcf6",
+   "title": "Kmart Yotpo data breach exposes customer details amid cyber attacks in Australia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak1JNjQtX0tiM0ZUNWRKa2s4b2N3aHp6SGdWWGZJbjloNXJ2TEEwZzlWYU9BM1dNb2phQ2tvMGpRdHdfOXhxMkFITXNkcGlwTVZsQ192RkNaZzhoVXkwOWR1eEtTc1N2bUtuWlI0bm5oQXRmYndiZjR0OGwxeW1PM2RSUVhTMlI3YWhIRmVPd3JlZ3hiM2RqX3lRc2tFZ1VyTkF6ZFpyNE5wNDg?oc=5",
+   "source": "Beinsure",
+   "region": "AU",
+   "published": "2026-12-19T16:57:05Z",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "e1780598bf50",
+   "title": "The Australian Signals Directorate shared an example of voice phishing just weeks before the Sunshine Coast Council was targeted.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGhicHRoT2hBcndQZlRQLVJncHZHb0M2SHVrbEs4TDFRa0hkRm9EUHBMZXpFa1lsTXZmUkc1MnF5U3ZMQ00zb2x4T2g3by1XT1JqNjhMUzBuRGQzNUVVeXRwQjFGRDdpZUJuRHE5R1VhRFE3WlAxaG9qMzhYOGhjTDBwUnBIVVYxM3hGeGdZUnJIU1BQUW9R?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "region": "AU",
+   "published": "2026-12-19T03:55:39Z",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Phishing"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "c6a2d2f65f03",
+   "title": "Australian retailer Officeworks confirms separate Bazaarvoice data breach",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUZGaFNjWUY4T0pYQy1DUWxnS0lBX2RQMGRJcWdUQVpEWm1Tb3RXaU12SVNNVWJTdDM4UUNyX2U2UjdIU21RLUpxbzNKdEw3VFQ5R3c5c3F2d1BySW9YaGJjLUNRaHNlRnJaTUNFMWlvejgxNkIzeXNxNnAwaWpxTjdEMXhrRXJOSndnbkhRUzZkem1wVER4NjhyY3NSVUFKTWc?oc=5",
+   "source": "Beinsure",
+   "region": "AU",
+   "published": "2026-12-19T14:29:44Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -19,67 +61,26 @@
   },
   {
    "id": "e921d96bbbc3",
-   "title": "The text messages every Aussie needs to ignore after your data was leaked by Woolworths and Australia Post",
+   "title": "The texts every Aussie needs to ignore after data leak by Woolworths and Australia Post",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFJVU3BmWTJEWUFudG44OUVLeUI5OHJaUEtTVE5yOFJXd1FlQ1QyQlQtT0dRb1B4U3JYTzFIdFd3YTczNHlXdWdLajQxM01rTVJka2JqMVI1SDdzVVpnbXpjbU5UVFM5ZWpwdDdIb3g3aWdfdDNCRGlJODNlTFhCd3dtc2E2RzBGN0Nj?oc=5",
    "source": "Daily Mail",
    "region": "AU",
-   "published": "2026-12-18T09:44:18Z",
+   "published": "2026-12-19T06:30:32Z",
    "score": 13,
    "tags": [
     "Australia",
     "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "d0dcecf35e02",
-   "title": "New Zealand customer data may be exposed in Woolworths hack after all",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUxqY05OVGpGNGxzMnQ0eVU5TFY5ZnZsX0RwaW9DbVZRSTFVa0tSSjdSMmhKMFlNVnFKZDlxaVpFeDk1eDBqczN4REZkYUpUdXBhaF9Lejk3SmV5R0xkMjdQSm9qaXRTeXVNY0pUa1BZN2xDNDFLZjdyNkJHOFFsUmlybnJTV2kyblkxM3dyZkQ2TXpSTWYtd29EeFh6YTBncFM4VmNnbURCcm5leHRid0hvaw?oc=5",
-   "source": "RNZ",
-   "region": "AU",
-   "published": "2026-12-18T03:21:57Z",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "a73306e7993e",
-   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
-   "source": "RNZ",
-   "region": "AU",
-   "published": "2026-12-17T22:44:00Z",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "cf851e5815aa",
-   "title": "Buyers Brokers Only Warns Greater Boston Homebuyers About Increasingly Sophisticated Real Estate Scams",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTkxJb2s3NG1qYnBlNDlKU2F1TW00Nnh2ZGpOcUNGWGkyNFg5MURQS2dzTWUzUU5SVENGcGNtQUFoazNGRzZmal9mZDU0RDVJN1ViUTJuUko0WWxDUXI4SjJweXZja1lqSXdua1N5TnprSEEzWUIyc3hUZl85b0VpcjVRNmdrMDBud1g5UHpmRllrMS1pUjN4TjZZeUtvbHJLRUNCV1o1VGQwaFcyc0daOWlEWFJrZ1VrUWx1UHZEQW15UWVQcHdJX25KM3FZSC03T1lfNzZ1VnJWMWJTTV9GTzR2MzFXM21fckdFY0gzODgwbjFEMlhpZA?oc=5",
-   "source": "MetroWest Daily News",
-   "region": "Global",
-   "published": "2026-12-18T11:42:06Z",
-   "score": 10,
-   "tags": [
-    "Real estate"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 65,
+  "recent": 29,
   "au": 6,
-  "kev": 10
+  "kev": 0
  },
  "lesson": {
-  "id": "1.8",
-  "title": "Process improvement and automation"
+  "id": "1.9",
+  "title": "Tooling: triaging an EDR detection"
  }
 }
