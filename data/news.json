@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:03:45Z",
+ "generated": "2026-12-19T19:07:31Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 10,
+   "count": 8,
    "error": null
   },
   {
@@ -45,9 +45,9 @@
   },
   {
    "name": "iTnews Security",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 1,
+   "error": null
   },
   {
    "name": "CISA KEV",
@@ -105,6 +105,72 @@
   }
  ],
  "items": [
+  {
+   "id": "9d0c6d4af12a",
+   "title": "68% of TikTok rental posts show scam warning signs as losses hit $65 million, FTC reports",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVF82RGtyTFpFYWxMZk9tWk5DVGRrWGMwRjdyNEpQRmpDV19PZ3FDZjJBM3pya3dkU0lQYmtjLTBCNEI3eHFhS2dTbGhhaDQxcHdJWHR6c2h1UTBmSnFjcTNnemJxQURLbHNZRTdFSTNrU1FjSlA3ZTVubWpNZFUwYjZTdnhHWDRzSGhYM3dsUmpiWGc?oc=5",
+   "source": "Yahoo Finance",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-19T18:50:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "f595eb2636fc",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-19T15:26:32Z",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "dd53c142f6d7",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-19T15:17:34Z",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "c6a2d2f65f03",
+   "title": "Australian retailer Officeworks confirms separate Bazaarvoice data breach",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUZGaFNjWUY4T0pYQy1DUWxnS0lBX2RQMGRJcWdUQVpEWm1Tb3RXaU12SVNNVWJTdDM4UUNyX2U2UjdIU21RLUpxbzNKdEw3VFQ5R3c5c3F2d1BySW9YaGJjLUNRaHNlRnJaTUNFMWlvejgxNkIzeXNxNnAwaWpxTjdEMXhrRXJOSndnbkhRUzZkem1wVER4NjhyY3NSVUFKTWc?oc=5",
+   "source": "Beinsure",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-19T14:29:44Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
   {
    "id": "a8db3c599a41",
    "title": "Al Ain court orders 3 individuals to compensate a victim of real estate marketing job scam",
@@ -339,6 +405,23 @@
    "feed": "AU breach news",
    "region": "Global",
    "published": "2026-12-18T22:35:45Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "ac956523c45b",
+   "title": "AMP Bank breach puts thousands’ private details at risk",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeTRuWFhlZ1JHZXBGODVXS0M1ZGpUdmU3anZydUp1Ukl0SW1LZXNtVnpPVHdTaWs4QjVpVWpiVWxCaVhCck1fX2JCY2wyZzZzSkJZRVNwWXQ0RnVzbU1xRnNraE15UmZTTk5BRlZnQzlVZ3liR2RBdVQ4WnNDN0x3eHV5LVpsOHdtVmhuVW1pYlBvRlBfbG5QUzB3cW4zQUVuaUFVSEotSy1kSEpCNEtXVzVkVHl0SUdtTHBNbTZSdG9zLXI5NmxlNFV6d1kzZWVjb2R6QkowdHNmNzN5QTV0QTRQNXJ3clVZUEVMU05n0gHzAUFVX3lxTE1Ic3NDMGg0VDJFNktlV3RtODN2N3FBV2JHTzFFNVdhdjVBanBHbmVGampFMU5FYUI1WkQtaGcwdmdGWHpoRndRUGF0U2RKVzV2YXl5ZDdNWmQ0Vkg0RUkwUUxxM25RTHoxb3lONlEwNkpaTWVQellfV01CalBHT2JBTS1Od2NWSEtFNmc0UzFxcm5wWklwSUhxbWwwWERhZVNPYVZZSUNNMlozWUtha1ZpLUhTb3BQcUVaZl81d0ttRWFGb2xSR2ZWY0VuM2xsTEVuXzJEVlNldlNQTVFDdTZCZWI3VmtyU1ZPei1aQUlKdVJ4TQ?oc=5",
+   "source": "News24",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-18T21:55:26Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -7292,117 +7375,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "e25416299ef7",
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-10T07:35:31Z",
-   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "921bc8301b09",
-   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-10T07:27:01Z",
-   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "5023c3acf983",
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-10T06:41:22Z",
-   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The…",
-   "score": 5,
-   "tags": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
-    }
-   ]
-  },
-  {
-   "id": "daeaf8757188",
-   "title": "Assume your data has been breached",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCVktpU19fb1pmOGdUUzQtcUlsYVBnY2I5ZXRjX1NncjNNNlB0ZnZaYnZQMnA2NzBhMjRsOFpGNGdFLWVrdzI5Rnl1d1BJUzBTNWN2WjRVNndrb1BEdjVJTnc1V2tJNG1qV1hzdFhoTHlhRkl4?oc=5",
-   "source": "B2B News",
-   "feed": "OAIC / Privacy news",
-   "region": "Global",
-   "published": "2026-12-10T06:29:26Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "3fe33f3d370d",
-   "title": "Dream home, fake deal: The TikTok rental scam that spanned multiple states",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUjZYYVRWZjFnTlpaWEZwTm1tM21zbmhrSGVobGJFVTBsS0xXaDFLTmcxNThVLXVUYU16Y0Z5aWgwLXBKQUFSNkVZc1k1cDM2cUFVc21MR3JrQXI4VGxLUUxsNzBvZG9LNklQaXVNM1d6TFNQNXpoUUpSVFllMDlmeGI3aGRaRS1pVzlmMFBOYVdqek9IeGd4bWpjdmIxNlY4dlF1V0laQjdzRE9xY1ZrTnlUUV9CaWFiMHdR0gHDAUFVX3lxTE4tUDZad1k1Rzg5WExMc1lvbDBYMVJzRXlGUXhGdUFSUTRMcUVwNmxrSV9aRVZ6Vmt3NGZ3U0t0T3J3N3lOdDJwNmRJSFdGNzlIc0lMSVNIVUp3R3NhdGt3QTVkR1k1RkZrLW9NZGhmLWZWZUZJNW1zdXlaMTNsX1VxQ01wbDg2TzVtWkVSdTNmTXdXaDA2TU5UVU9nbXBFbWJIMkZvRmk0VDFSUzJTeUxUUjU1WDBtOVlnNHVMZjRBbjdMaw?oc=5",
-   "source": "NBC 5 Chicago",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-10T03:05:54Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ],
-   "also": [
-    {
-     "source": "Daily Mail",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3NHQ0lkeTRwd01HMzVrN3o5bkZNdkV2UkJlY05FdVNlT0pheGh1MTFzWjhnLXNDaWtqb2hJejZrRW5oZ05XYzZ4RDJ1a3F1MjZLTjBELThRa09RSEQ2WkUtc3RsRjRkd0lhSm1PZXc5WDZaMjBLUEw4Mnp3SmY5SUJUMFJuZi1fWlVxX2N3SlE1aGFGNTBMQg?oc=5"
-    },
-    {
-     "source": "hudsonvalleycountry.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ac0Y5bUR5dmVDZW1ZWk1XTW1tc0dONEsxcWlzOVl3aHNyaHhTb19YajFvUmNXVDlIYVBneW44X01OZTNVclM4RVpRMmliSUZUbTB2aXlTWjNtODBGRWZmSGlzNjYtWXE3VmtlcFBDNHctSlBvMVE?oc=5"
-    }
-   ]
   }
  ]
 }
