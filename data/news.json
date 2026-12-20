@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T05:05:47Z",
+ "generated": "2026-12-20T12:22:59Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,13 +16,13 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": null
   },
   {
@@ -105,6 +105,110 @@
   }
  ],
  "items": [
+  {
+   "id": "d79cdbe81e4a",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-20T11:00:00Z",
+   "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "92fbb13c8122",
+   "title": "Australia’s home affairs department hit by cyberattack amid wave of breaches",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmY0d20xcVlCNDBJLXpPaDIzdkFBN3V3S2M4MUJEWHpLUnZnZ2RSQm1BY2NncHZvWEdOYmxmZVhKdUJQVDhYbXVYcDB4VmlzdjJsU3I1XzRuOG5nZDI3Z2ZVMlZlcHREYk5Ma3VLRDJjSjZ2X29TVWgyN2QxSEptMl9xVDk?oc=5",
+   "source": "Yahoo News New Zealand",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-20T09:43:45Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "eb9b34b66135",
+   "title": "Weekend ruined for 1000s of Aussie golfers after latest breach",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRXVpSHE3bDdFNGE4TkNPb1J1OXUxaUEwd2hRMXNXdVJCNlk4TjBSWWpwTHYyNXVULTlkT2VqYUFBZHpoZEVpNXRiVW1WZlBmWEI1cGhWQ2E0YVlYY1JmZ0VfbkMtUmw2WG5VRFB4S1AxUFh1dTNfTE50ajBSaWdpalBTb0VieVlNV2FTbEJsVjNkR2ktd3RVaGNTSzVGU2JVdlVyLTYtMTNzZE9ScEcwTzBxbDlkanF1U1pIRjZRZGczczFPbmtERWZmRGhVQVVteEhrRkdPUVFSYVdkOEI0bVZDSDJQVXRUM296Y2FJa3poRmhYVjI4cFpfZnFxSDJvSnp1ckZhUkk0SVE?oc=5",
+   "source": "CODE Sports",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-20T08:03:45Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "71c2c2c8ccd5",
+   "title": "NAB arrests mastermind of Rs5.8 billion property real estate scam",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWSnM0b0YxdFFIdXpHQkpsLUg2VF9GSmlDRTZmaGE2aUgyY25JWk83ZFN6STBFMjYtU1pn?oc=5",
+   "source": "Howl.link",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-20T05:05:47Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "75a8a252b1b7",
+   "title": "Vornado Realty Trust Data Breach: Notices Mailed December 18, 2026",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGw0NzRPWGJLTEJwT3JRdGNEbmNVd1UtMUJRWXlsTldudDRuQW1CVmJSY3ZNZVdnWG1kOWpweFNEeXNhcjVadDBtejVvZ3FtYVV3eDMwVHVJNFdTRVRKVHZUdVZsUUp5c283Xy0xQl9VM1RKaFdlb3VObmY5WUdPcWtuSm1iQWEtNm11S0xXRXZsR2M?oc=5",
+   "source": "openclassactions.com",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-20T04:15:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "2ac426bf3abd",
+   "title": "Coinbase Cuts AU10TIX After Vendor Breach That Touched Some Customer Data",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGYxTDR2YURBRElEMzVTLU9ZX0dIR2FoWFZ3SFpzZFpEZEpkLXBFNTFMMUdEeHFwQ2hFQ2FtZVk5X0piOHFSSEN2UW9GN3ZIazdvdlRMLWl3UXptTXZUbFJCc0lCOVZHdXh0SERlMGpCbTVWd2R3bGtUSjVxd1FlMVhnSzFEV0pLZ3Q4dmJmR2w?oc=5",
+   "source": "Briefs Finance",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-19T23:30:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "0d6c032e99a8",
    "title": "No right to delete: NZ loyalty data a permanent breach risk",
@@ -405,6 +509,23 @@
      "source": "streamlinefeed.co.ke",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdURucDV1Vjk3WUloSVhGdGFVX0tIc1RUTFl1RWx1U1VQTlJtdHA0TWNNWE1JYzhhMUY5VXR0ajZ2SGVkNlpGM3lIeGI3S2xadkNfQzBDMGNmOW4yV0R3QjdqTWJiQWE0Q3RHRWtGU2lNZWpvNkltMDBpVzFtSXpaUmZieXRUYVg5WDJfODlzclA3NVpyVWlsc3VfeFNZdw?oc=5"
     }
+   ]
+  },
+  {
+   "id": "31cb17c0a7bf",
+   "title": "Bogus dreams, deadly homes: The Vasai-Virar real estate scam",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEFIdmh1cTBxaVlnOTRvRnZMemkyZVhIZlViUWU5Xzk3cF84T2NfLUllY0tjNEpPd2pWQ3QyNmNjVUdYcUZIRG1MMlh5VkN5QjBONDlNRGNjaGI3S0dXMndWVnFJeE1SV2xyN1Y5MDVpcDMxM01PZVFmUG82Mm9haThCWmR3eEJzc0R4a0N6bkV6ZEFOSkRtR2RfNFJzaGlnYm9R?oc=5",
+   "source": "Mumbai Mirror",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-19T00:44:02Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
    ]
   },
   {
@@ -971,6 +1092,24 @@
      "source": "News24",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeTRuWFhlZ1JHZXBGODVXS0M1ZGpUdmU3anZydUp1Ukl0SW1LZXNtVnpPVHdTaWs4QjVpVWpiVWxCaVhCck1fX2JCY2wyZzZzSkJZRVNwWXQ0RnVzbU1xRnNraE15UmZTTk5BRlZnQzlVZ3liR2RBdVQ4WnNDN0x3eHV5LVpsOHdtVmhuVW1pYlBvRlBfbG5QUzB3cW4zQUVuaUFVSEotSy1kSEpCNEtXVzVkVHl0SUdtTHBNbTZSdG9zLXI5NmxlNFV6d1kzZWVjb2R6QkowdHNmNzN5QTV0QTRQNXJ3clVZUEVMU05n0gHzAUFVX3lxTE1Ic3NDMGg0VDJFNktlV3RtODN2N3FBV2JHTzFFNVdhdjVBanBHbmVGampFMU5FYUI1WkQtaGcwdmdGWHpoRndRUGF0U2RKVzV2YXl5ZDdNWmQ0Vkg0RUkwUUxxM25RTHoxb3lONlEwNkpaTWVQellfV01CalBHT2JBTS1Od2NWSEtFNmc0UzFxcm5wWklwSUhxbWwwWERhZVNPYVZZSUNNMlozWUtha1ZpLUhTb3BQcUVaZl81d0ttRWFGb2xSR2ZWY0VuM2xsTEVuXzJEVlNldlNQTVFDdTZCZWI3VmtyU1ZPei1aQUlKdVJ4TQ?oc=5"
     }
+   ]
+  },
+  {
+   "id": "e441cb5f1972",
+   "title": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORU80c2pQWVdiSmIxZzNENEc4LVJWZ05USFBGWTZkWDBGdXEwdnN4SlBCQXp0aldILTh2RExDLUxUbDdzcXFLN0F1VXA0QjVmUTVsRFBQXy1tVk5YNk01OS1sWHBJR1FkdjhBQlVGUVpfS0F4czdWcjhlR3NUZVNZNzAybG5SLXBNMExwYlVORkVnOHEySWNuR04yQTR5VWIwX1NvaGkta0o5d2FXSHZnOXhRSnU3QlBBMERtMk5nLWlWaF9xX0VQYkxhVUhmd2h0NVlFWlVrOHp2eU5pS1V5eE0xdWlyQUE?oc=5",
+   "source": "Industrial Cyber",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-18T09:54:21Z",
+   "summary": "",
+   "score": 8,
+   "tags": [
+    "SaaS / cloud",
+    "Australia"
+   ],
+   "why": [
+    "SaaS / cloud"
    ]
   },
   {
@@ -7234,156 +7373,6 @@
    "region": "Global",
    "published": "2026-12-10T10:00:00Z",
    "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "c7bf1a67ef6e",
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-10T09:44:22Z",
-   "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-   "score": 9,
-   "tags": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
-    }
-   ]
-  },
-  {
-   "id": "3a36a5cec09b",
-   "title": "Australia Warns of Microsoft Framework Cyber Vulnerability",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DcXlHZ2pNMUd1UUI1TC1tWEF1QmpQeEZYSjU2bW95M1RoaFhrZVVkVHVYcjhBWVQyQlNjR0RIN1BIRTV4ZGxrRVJrMjFrdkhNSDJfQnJsQ2UzZm51REN5cXVweWFDUm1sR0o5V1hB?oc=5",
-   "source": "bsinews.id",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-10T09:37:33Z",
-   "summary": "",
-   "score": 12,
-   "tags": [
-    "Australia",
-    "Vulnerability"
-   ],
-   "why": [
-    "Australia",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "9265a4d97223",
-   "title": "Australia Warns Companies Over Cyber Attacks and Microsoft Vulnerability",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45aWNuREgwczc5bUVDc1YwSGk5V28tUTdPb19KT1lERThwVXBMU2hvQ3UtV3VfSVg0ZnBJejNpckl1M2dtcjl4dEJ6U1J3SGRHYUd5d2hJNWNRek1wS2JaQnhvaTE?oc=5",
-   "source": "Peradaban.id",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-10T09:29:46Z",
-   "summary": "",
-   "score": 12,
-   "tags": [
-    "Australia",
-    "Vulnerability"
-   ],
-   "why": [
-    "Australia",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "e4aa765f13fa",
-   "title": "Spread of AI-powered deepfakes: 657 cases of cyber sexual violence uncovered in southern Gyeonggi",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xak1CbFZBdTBRem9neHFIemkzbEZZMkZOX2JHekt3NUk3akVMMThGemQ4VVZId0FoX19XTTY2WEhEYm02amlzYkNHdkxnX0NuNURDMWtIbmVrNzl5RVRfanRB?oc=5",
-   "source": "재경일보",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-10T09:10:05Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "AI threats"
-   ],
-   "why": [
-    "AI threats"
-   ]
-  },
-  {
-   "id": "21483ebbce56",
-   "title": "Bunnings hit: 70k records exposed in nationwide hacking spree",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObGcwMklZU0g3ZVJPS0FtNHlSOHlhQUZtM1lPaDQwR01zYU1tWm51TmUtOXRBeHI4cEptY3pxTW5xN3g4RmcxeTVBallVMGxtU01HOGdTNmVJa25EWTJZTGdmNHUyWlpvRlc3MThKWlhaM3o2MmVRMjhwT1NZdjRqT3hkaEhpaHBmNHJLbUU2cGcycEdxTVd4QkZadFJpU2poUFdXWFltWWczUHMtcFB5NXFmWmU0UFlqQkQxOHJkVm11TlpSMmtLRHcwQzkzTHRyVTRWTXBjRGlFVTh1NHBJVGlpaG9KTVNXdVViS3V1dENRbndBb2xPODk2S3FvQktVRHU5b21WemxvNWlVZFFkMnEwVQ?oc=5",
-   "source": "The Courier Mail",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-10T09:02:10Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "0a1a838a7ff4",
-   "title": "Lebanon State Security Busts Metn Real Estate Fraud",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkFtb2hrQm9UMXpvWWJ2TEF5cmQ1QTBZRnh6MGlnZmlfNzJodTc4LTAtQ0JMRUpJNThHYnpqZUY2NEU0bGlxOGFrVEdCNjI4dS1fZTlBZDVYTll1OGEtQzJJdjNwcXlIVFJTOXBfbjg2V1Q2dU91RUFLUGphbk9KcURQNlhTUDMxM1E0c05QT3NKMWtCZVFHNGR0M2tHcWM3a3JpRXVDbTkybnBKT3FjZg?oc=5",
-   "source": "Daily Beirut",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-10T08:42:24Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "f42e019d3dca",
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-10T08:40:20Z",
-   "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "081b0cf5ae6e",
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-10T08:01:11Z",
-   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
    "score": 0,
    "tags": [],
    "why": []
