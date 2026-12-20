@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:22:59Z",
+ "generated": "2026-12-20T13:57:39Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,7 +22,7 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
@@ -105,6 +105,23 @@
   }
  ],
  "items": [
+  {
+   "id": "179b5063d536",
+   "title": "Hackers Breach Korea HRD Service NCS Site, Exposing 80,000 Users",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa19ZeUsySzRkYTQ1cjdsaUV2Y0wyZTJ1RGp2OUMzM014Qk92OE1BUEF0Q0RfNlVpVGlkVTAwWDNybnFpdlZvMkZWYkgxaXRkOWVTbjBiekY3THNObFdmWlJZNVRtSzI0Q2Vzd3hyeTlRRmxNQWJ3bm1HLVh6NHhpWnNfMWt4bWx6WDBFYmx3cTFsUURhVVZLck5FSng3eXc?oc=5",
+   "source": "Seoul Economic Daily",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-20T12:17:40Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "d79cdbe81e4a",
    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
@@ -7361,19 +7378,6 @@
    "published": "2026-12-10T10:35:11Z",
    "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
    "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "b26483ad6207",
-   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
-   "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-10T10:00:00Z",
-   "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
-   "score": 0,
    "tags": [],
    "why": []
   }
