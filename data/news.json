@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:57:39Z",
+ "generated": "2026-12-20T19:21:05Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -105,6 +105,40 @@
   }
  ],
  "items": [
+  {
+   "id": "4c1e91f01a2e",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-20T15:26:44Z",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "score": 3,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "178fe62f0b3b",
+   "title": "Korea Hydro Hack Followed by HRD Korea Breach; 98,000 Affected",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0RnMzVjQkdrZFEwVktLNklFMTNJSnFITERIVHZlN3VwSWUwajJqZkZHYjctZ24tc19WZUpTU2ZTSGh0S3V3aE5CVlBpMzhDLXlJMjhDRW1uY09JM3BYNm9wV21zRjNsTFFEWkhfVGN5aTRlcGhILXRid0U4eVFEaXFwMUhPR0UzWUdFLS10clZGS1kybHp1dlE2UjVTcXNqYTZ2QQ?oc=5",
+   "source": "Seoul Economic Daily",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-20T14:22:39Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
   {
    "id": "179b5063d536",
    "title": "Hackers Breach Korea HRD Service NCS Site, Exposing 80,000 Users",
@@ -660,6 +694,19 @@
    ]
   },
   {
+   "id": "d01a38becf65",
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-18T20:11:56Z",
+   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
    "id": "80944e86e423",
    "title": "Side-channel attack could leak 1Password vault data to any site",
    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
@@ -1066,7 +1113,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0158
+   "epss": 0.0169
   },
   {
    "id": "f23de44869f1",
@@ -1226,7 +1273,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.009,
+   "epss": 0.0192,
    "also": [
     {
      "source": "SecurityWeek",
@@ -2502,7 +2549,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0158
+   "epss": 0.0169
   },
   {
    "id": "549ea2e5d4c9",
@@ -2522,7 +2569,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0239
+   "epss": 0.0271
   },
   {
    "id": "fe64bcefc279",
@@ -3273,7 +3320,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.9978
+   "epss": 0.9984
   },
   {
    "id": "acb8aa587192",
@@ -3461,7 +3508,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.9948
+   "epss": 0.997
   },
   {
    "id": "5427cf537344",
@@ -3481,7 +3528,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.1048
+   "epss": 0.1049
   },
   {
    "id": "83019e2e573b",
@@ -3581,7 +3628,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.987
+   "epss": 0.9881
   },
   {
    "id": "b383867a6517",
@@ -7335,49 +7382,6 @@
    "published": "2026-12-10T11:00:00Z",
    "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on…",
    "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "6decf2022111",
-   "title": "Microsoft fixes printing issues triggered by security updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-10T10:52:26Z",
-   "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "9c30a7e47502",
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-10T10:45:54Z",
-   "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "79399f7df1e6",
-   "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-   "link": "https://isc.sans.edu/diary/rss/33598",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-10T10:35:11Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
    "tags": [],
    "why": []
   }
