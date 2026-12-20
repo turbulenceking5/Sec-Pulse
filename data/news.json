@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:53:23Z",
+ "generated": "2026-12-20T05:05:47Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 2,
    "error": null
   },
   {
@@ -106,6 +106,23 @@
  ],
  "items": [
   {
+   "id": "0d6c032e99a8",
+   "title": "No right to delete: NZ loyalty data a permanent breach risk",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2ppN1hvR3Y4V1JLYnROTkdPeXpuVzdzRXpoc05Gek4zQW9rMUphVURsalQwUFRBUDBKQmRVODRoV3ZqUVpVM3JnSnlKeTlJQWREZkx2bHRaUU8taFdEdFRZbW9vMEwzN0g4Q1Awa2ItbUszWFpSX1E2bEF0YTdSakU1QW5hbU5qanN3dTFrUQ?oc=5",
+   "source": "B2B News",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-19T20:37:46Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "d9df940513ae",
    "title": "New Zealand privacy laws 'lagging behind' in face of cyber breaches, experts say",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaTFsR0k5aUFOdjVNcndRb0Vhb2p2T1pfRHltUHMtNzh4UldzMXlHZ0NIZk9ENUgyMzhRamJ2MFE0NGMtakhNQV9XeHh0VEVveHluMXI0eTJDLTR5MUdYQS1Qa1ZwcDVnWlJBS2FfaDNfMjJyLWI0Yzk2NEFRVGQ2aThFaGZpUElWOEVDNjFqelh2YlBydjVSQUgzeUxwaGQtc3M5dkNpRVVhYjBROUsxZDFKYXlsdkt3TGJKN3Fn?oc=5",
@@ -131,7 +148,7 @@
    "source": "Real Estate Business",
    "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-12-19T20:03:45Z",
+   "published": "2026-12-19T20:05:17Z",
    "summary": "",
    "score": 10,
    "tags": [
@@ -154,7 +171,7 @@
    "source": "Gulf Today",
    "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-12-19T19:18:45Z",
+   "published": "2026-12-19T19:22:20Z",
    "summary": "",
    "score": 10,
    "tags": [
@@ -457,23 +474,6 @@
    "feed": "AU breach news",
    "region": "Global",
    "published": "2026-12-18T22:35:45Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "ac956523c45b",
-   "title": "AMP Bank breach puts thousands’ private details at risk",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeTRuWFhlZ1JHZXBGODVXS0M1ZGpUdmU3anZydUp1Ukl0SW1LZXNtVnpPVHdTaWs4QjVpVWpiVWxCaVhCck1fX2JCY2wyZzZzSkJZRVNwWXQ0RnVzbU1xRnNraE15UmZTTk5BRlZnQzlVZ3liR2RBdVQ4WnNDN0x3eHV5LVpsOHdtVmhuVW1pYlBvRlBfbG5QUzB3cW4zQUVuaUFVSEotSy1kSEpCNEtXVzVkVHl0SUdtTHBNbTZSdG9zLXI5NmxlNFV6d1kzZWVjb2R6QkowdHNmNzN5QTV0QTRQNXJ3clVZUEVMU05n0gHzAUFVX3lxTE1Ic3NDMGg0VDJFNktlV3RtODN2N3FBV2JHTzFFNVdhdjVBanBHbmVGampFMU5FYUI1WkQtaGcwdmdGWHpoRndRUGF0U2RKVzV2YXl5ZDdNWmQ0Vkg0RUkwUUxxM25RTHoxb3lONlEwNkpaTWVQellfV01CalBHT2JBTS1Od2NWSEtFNmc0UzFxcm5wWklwSUhxbWwwWERhZVNPYVZZSUNNMlozWUtha1ZpLUhTb3BQcUVaZl81d0ttRWFGb2xSR2ZWY0VuM2xsTEVuXzJEVlNldlNQTVFDdTZCZWI3VmtyU1ZPei1aQUlKdVJ4TQ?oc=5",
-   "source": "News24",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-18T21:55:26Z",
    "summary": "",
    "score": 6,
    "tags": [
