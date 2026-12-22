@@ -1,88 +1,89 @@
 {
- "date": "2026-12-22",
- "generated": "2026-12-22T00:55:58+00:00",
- "title": "Sec-Pulse brief - Tue 22 Dec",
+ "date": "2026-12-23",
+ "generated": "2026-12-22T23:26:05+00:00",
+ "title": "Sec-Pulse brief - Wed 23 Dec",
  "items": [
   {
-   "id": "803a62b17440",
-   "title": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVDZEWGdXbE0wWENZak8waGJrR3VXazJ5SlMySHI4dERKNWtsYURTaFZDakJxamhUb3YyNTZ6MWhyRjJLXzBBLXlmMnpfOFRqZ1dGNG5vb09wczNQM0dFM042a3FiM1RQTnfSAW9BVV95cUxPSC1MS1A2MFNyOTVMb3h5bkYxWjdqaTF3cEt2OEl5OWlVVG1DeWk2OWJ5bEpEMWtqWDgwSWtwRlZSNEtSMXhycl8tOGpwd1V5dDcxYUtGSjhZd0FjZWVOSVhON2p6VGd5LVprUVNibkk?oc=5",
-   "source": "CyberSecurityNews",
-   "region": "AU",
-   "published": "2026-12-21T08:19:58Z",
-   "score": 17,
-   "tags": [
-    "Australia",
-    "Phishing",
-    "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "627edd54408d",
-   "title": "Rolex Australia Warns Customers of Phishing Scams After Data Breach",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZ3gtNTJBbXNySVYwMDZ5bEVUR2gzLUlCZ0xHNlVSNi1pOFVPRENxUmRRemhmbi1kVDU3MHgtZFR4azlRYnpISHI1SzE3NjYxZWFOTUxEZjJxQTNzc1BTMdIBYEFVX3lxTE1wZ3gtNTJBbXNySVYwMDZ5bEVUR2gzLUlCZ0xHNlVSNi1pOFVPRENxUmRRemhmbi1kVDU3MHgtZFR4azlRYnpISHI1SzE3NjYxZWFOTUxEZjJxQTNzc1BTMQ?oc=5",
-   "source": "Cyber Press",
-   "region": "AU",
-   "published": "2026-12-21T06:16:36Z",
-   "score": 17,
-   "tags": [
-    "Australia",
-    "Phishing",
-    "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "dfc95b7439e7",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "id": "abccb1d5f0ad",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
    "source": "The Hacker News",
    "region": "Global",
-   "published": "2026-12-21T18:53:31Z",
-   "score": 10,
+   "published": "2026-12-22T02:28:11Z",
+   "score": 15,
    "tags": [
+    "Real estate",
     "Microsoft 365",
     "Identity",
     "Edge devices"
    ],
-   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer…"
+   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker…"
   },
   {
-   "id": "f7971fe6a644",
-   "title": "Wesley Chapel, Florida couple hired a licensed real estate agent and paid $28,000 upfront for a year's ren",
-   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPZW9aUzJna3hTZjZWcThQYVozTmE1dzVDZERkV2tZcXZKUk1Yd2tFTUJjVF9XVUtMcUJKeDlySHlCb1VPTko5VUR1anFneGladVU5cGNDYTA2bGt0YjUtemFRSjQ5Tjk3WW9jNEFta1hiVVB3bTVBNGItaklXNlE4SGNRS2M0MHUtV19naDZqWVBwWUhZSy00R1YzUExDSkdpY2FsVHBsUGhIVzRWbGhiQjUyQWFaa01JYmt0UnF4MDVjbENaNWZHTDBwZWFWVDNmR1IxVGVscDlsbk83SzhZTXZ4NUMwaVJPWGt1RXBmVjVMQ2tWbTlTLUdSN1k0OTE3LVZDWDFDWHk3MkU3elpLaXh3bTF2eXpsU1NtYkJucmladHNoSGpWU1N1aU53TE80U2RRaE45VHRadDJrMDZZM1VxY1djN29ZWkdHS1pFc0dHdTVOQW9pcTVHZmxFdlhTS0JxYUZfTGN5RkhYRjhDVkpQb0d6NUHSAfwCQVVfeXFMTVNhZG1xWmR6NXcyNEc5dWlCZGZqay1ZSGpkS3FxQ0J4RHJnN3VFMXBtVHVPdktSR1c4Q05CdFBuOHBSZVVPYmtLQVFkMlp6dVIwN0dQQmNQd09EU0JJcHl5SjRhekloZTk2eUlIaW5aX1BUY0pHNkhEOE92d29zYmNKdVB3RkYyMXFlWUZMbjh4RkJ4WXUxZGx3N3ZHakZuUkJCbE5OZnpXMy02Tkdid3M0MGtRel91MGlYSGY4ZmlVQVZrMHlrN1ZRT1pLRldsRUVrMFNnOGVfQk1UUERyWGlqT0VMNGJ5X3JNa1JmR3dkNVlvU0JUdVdISE9yd2dwOVRJRjllZy1lWjl3TXYyQVp5T2FyaE94UmhPQno2cnV0b09SMFAwTjFYaDlSTWR1RUhyQTFudDBRbk1NNnZVZVp5T2x1MDNOcHhHUGFudF9aVzROR3BIQUpZSV96aHNMaUI1US1xaU14cFh4Ylgwdm05d2xPTEZlbVk4MjQ?oc=5",
-   "source": "The Economic Times",
-   "region": "Global",
-   "published": "2026-12-21T14:57:56Z",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "98e52b4de071",
-   "title": "Australian business vulnerability to cyber attack and the threat to the economy",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0IwTmhTdDJlNjhQdDV3NWJMbDFRY25SUDdSTGdYck40dHEwNUNDZEgycUllelB6eHQ5Vk9BUkpjWEhIWWV3MnJvYTVqOG96TTZNa2dGZkVuMEdyWDl2a0VkdjVDNXpWZ3FheEcyOUVEMlQ2QTBOWFlsMnROeVAxTllsaXFSMWVUdGM1NWJOR1ZGVzZqSUJPSnFnMXY0M2dyOXBLTQ?oc=5",
-   "source": "Ticker News",
+   "id": "0c7ee2017ff4",
+   "title": "Golf Australia cyber attack: MiClub identified as entry point in breach affecting more than 4,400 golfers",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTmlCVUVlenpYR1dBNUFQNjF2bHFkN3M5ckdmOUtWTVpsT2RIR1phdU5ydFU5NGdRRDBsZUlVazNCSWJPekhOTzl4SUk4X0c5MFNPOUZaUm9rT3pnYktjcGg3NV9EMVRYd2U1NDFBeXN1TTFabDI2dmotd1ZsSVVhOUlOQktBdXFsdGt3bk0tSHUtWGdyTmNRUnM0dmc3TkpzOFJlV3VTYTNyNjNEend0YnlPa1NqM2ZZbl9WR1MzRV81Q1Q0NS1VQ0tSWW43TUFfMUNLU1hSdmxqTHF2?oc=5",
+   "source": "Australian Golf Digest",
    "region": "AU",
-   "published": "2026-12-21T00:23:54Z",
-   "score": 11,
+   "published": "2026-12-22T07:15:00Z",
+   "score": 13,
    "tags": [
     "Australia",
-    "Vulnerability"
+    "Data breach"
    ],
    "summary": ""
+  },
+  {
+   "id": "c19b00366759",
+   "title": "JB Hi-Fi customers caught up in cyber breach impacting hundreds of businesses across Australia",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRVN2WmIxUUNQVVZTUnliRTJhblJvbWF0VDNNejNxbENDNWYyVFJIcW14NmtQZ2tOMXRSWVRjUVBCdl91VzU3T0g4NXQ1SHM1MHRSSHlPN284M3VsV0VQV0drS2FJWnBCb0s4aWxJYU5CMV9lWHBDTVl4U0xVcUt0UEpZSmNXNjhYRHBXZmZ3aHdDZlFQeEg1ZnR5X2FqdVJQcGttbkl3bVVwZDJhU0pkMF9qNHdQQWhtTzlpT0FYY3pDTnF5YU1CTzNuN3NDYzRpbjBkUUtJem9Xc0RZ0gHiAUFVX3lxTE8zdjY0QzdDS1cyQWcyNm1SUUJKNkhUeGx6emdCRjZQTHhPcDdfQUg1bE1hcTdpWDU0b1QzUG4wYnFGdDlqQUhBa1ZfQkRYUzVPMUR5TXZUN3hpRy1hQlFJUDVNTEtnemlmSkNpZDFKSW1xMmpPQnhXYjJzRkpIbVpGLTlmN3NfWjNUd3BQZkV1Yld2aERSMzV6YTBOTzRpVWEtbFJTVEdYTWVvenNQU0dyUUJDUk5oSFhFMEZBVFduUmlhUHctcURiMzVSUXlVYlBjdnZvcDZmTUhkcF9PM0tXTVE?oc=5",
+   "source": "7NEWS",
+   "region": "AU",
+   "published": "2026-12-22T02:30:32Z",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "21c8e6d324ff",
+   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTUhzMnVTRUZrMWNvZjZRdDMyeXBmUkxyTWhqSWVJS21uMnNwOHB1QWwyVkZHUk52TjNldm05am4tOTBvcWNXbnJVY1NoTkpoQ0xGNk0weFVGWGxIRmI3R011MG96NTBtOXlOR3E0SmZkc19BNFNNaS1lYzJaU2h4c2s1WVhXVTNnbXFtY293ZnlnZnIzQUR6QUxHRWxjSEZVMG55WmFYbmtPZGk3MndNR3VocmU5YlNDblBrTXJRcjM5NG8wVWZhclZn?oc=5",
+   "source": "The Straits Times",
+   "region": "AU",
+   "published": "2026-12-22T01:57:00Z",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "SaaS / cloud"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "4e3d83064b28",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-22T17:31:20Z",
+   "score": 11,
+   "tags": [
+    "Phishing",
+    "Microsoft 365",
+    "Identity"
+   ],
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it…"
   }
  ],
  "stats": {
-  "recent": 58,
+  "recent": 60,
   "au": 5,
-  "kev": 0
+  "kev": 2
  },
  "lesson": {
-  "id": "2.1",
-  "title": "Asset discovery and vulnerability scanning"
+  "id": "2.2",
+  "title": "Reading scan output and CVSS"
  }
 }
