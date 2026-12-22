@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:55:20Z",
+ "generated": "2026-12-22T02:41:13Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,32 +22,32 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 2,
+   "count": 4,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
    "name": "iTnews Security",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 1,
+   "error": null
   },
   {
    "name": "CISA KEV",
@@ -105,6 +105,44 @@
   }
  ],
  "items": [
+  {
+   "id": "012d6d54ebf4",
+   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "link": "https://isc.sans.edu/diary/rss/33646",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-22T02:00:02Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "c03a06eab14a",
+   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNG9BbUVubVhsaHVpSzF5Z1ZRZ0Z3RXUwWURHQjZuLWZVRDMzaUp2TjNBcnhPRU1XM1pHU0I5dktpTGIzVkFVbkJTZW9yTTZzTmJ3bGxxRDJ1eWo1Y2tEYy1zNmxMUDBJUUhFN3k5LXpoZjZrS3VTRFA1dFV0cWNrSFhaU3Z0WkZzR2xwNUVXMU1fdzRHTFJYTWNoNEZiOWZoWU1XRTBha0Nxd3IyRGc?oc=5",
+   "source": "The Straits Times",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-22T01:57:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Australia",
+    "SaaS / cloud"
+   ],
+   "also": [
+    {
+     "source": "Internazionale",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX1kwNk9ScEVwakNBTUZ1V2R4R1A2MFVfTUQ5Q296S19mTXBsLU52TVVyRFpnZG9jUmF2ZUg1OWR0UzYzeFktSWllM1RrMkZHV2VXQTJJdjhHSzBKNVNNYTIzQkw0dGE3WmU0a3ZtZUwxS2dMRkU3eFVtWTM2MHJPRmQ1YXZHOUxUMTBMdlpZUncwNnBnQUNDaV9lbGRwOWdGYXZJazZRWWJJcUlZY3J4VVNNTnE0N1hHMnlUcmg3MHR0d3Vidm13UzM3cG5Tdm9yV0RMT0p5VQ?oc=5"
+    }
+   ]
+  },
   {
    "id": "c529b7d71ebb",
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -7199,46 +7237,6 @@
    "summary": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an…",
    "score": 1,
    "tags": [],
-   "why": []
-  },
-  {
-   "id": "b3ddc07874c3",
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-11T12:00:03Z",
-   "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned…",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
-    }
-   ]
-  },
-  {
-   "id": "da83fda03b14",
-   "title": "Updated joint guidance on careful adoption of agentic AI services",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblRfRDhDRVRWSnI4T053NG16SVYzelVFSzk4cnp3OS1OX1lCcWdyWmczZGlmVmgwYk1kYVY4bGJqd2luSWxjVXlwX3ZsYlNLV2tyRVAzS2h5SUd1TjBpTm9fNVVWVWREZ1ctSkhvY2hFQmtRUmlLSWg0U0dyT3NOY0pVZ3ZpZ3h5TXVibGh1Tk9SeThKQVFLM2NlQQ?oc=5",
-   "source": "Cyber.gov.au",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-11T12:00:00Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "Australia"
-   ],
    "why": []
   }
  ]
