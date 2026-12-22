@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-22T19:21:34Z",
+ "generated": "2026-12-22T23:25:26Z",
  "sources": [
   {
    "name": "ACSC Alerts",
-   "ok": true,
-   "count": 4,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "ACSC Advisories",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "ACSC (via Google News)",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
@@ -40,14 +40,14 @@
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
    "name": "iTnews Security",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "CISA KEV",
@@ -106,6 +106,115 @@
  ],
  "items": [
   {
+   "id": "51f151ad4a65",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-22T22:32:06Z",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "27073030255c",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-22T22:27:55Z",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "score": 8,
+   "tags": [
+    "Ransomware",
+    "Data breach"
+   ],
+   "why": [
+    "Ransomware",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
+    },
+    {
+     "source": "Krebs on Security",
+     "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+    }
+   ]
+  },
+  {
+   "id": "7fbcf0c12aab",
+   "title": "‘They’re Scam Artists’: Ramsey to Homeowner With $125,000 Mortgage Targeted by First Lien HELOC Ads",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTXRYdmdWLU9FMEd0NmZvUTR4bUJGY2kyOVpWZGFDeGVCa3BmSTd6cndUbWw4U1NCc1ZQWnhuT2I0dGExMlhlbEo2TGVLbjdleFpjM08zVW4tT2pkdjRCOGFHTnZwdlN2Nk1EZFJlVGFPMS1HX3FxT3ZmR1k2cXNLNXJkaFhaby1hZFliZTk3LTlIQlR6eG1MbHpIVQ?oc=5",
+   "source": "Yahoo Finance",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-22T22:26:43Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "084bd074643d",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-22T21:25:12Z",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "score": 8,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "b872206fd043",
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-22T19:22:06Z",
+   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+    }
+   ]
+  },
+  {
    "id": "2011bb0ebc6d",
    "title": "German police investigate teen behind AI-built Prime Market drug platform",
    "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
@@ -135,6 +244,23 @@
    "why": [
     "Data breach",
     "Identity"
+   ]
+  },
+  {
+   "id": "94d30eb35168",
+   "title": "City of Cambridge also impacted by calendar system data breach",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZklNM1N5eUtCZHpLaWNTMHdpR2JfbENUVjltczc4V0hxalFyZVFKNDIyQnhxeFZFSGJJdmpSMG5DRHdkZnRlY2txLUhNV0FrZnJBUlk2R3V4WnRDdVFucDBLZXpxQ1hrd0hoS04wWHhBMDFHM2dFU2N6b19KUTYxSEZLVWpMbnFsNlVDVGtmQVEyMlZoMjFuTGFFSVJONkFPS3A5ZGwwWQ?oc=5",
+   "source": "CityNews Kitchener",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-22T17:41:14Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -495,31 +621,6 @@
    ]
   },
   {
-   "id": "d036d4c5678e",
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-22T09:01:11Z",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-   "score": 8,
-   "tags": [
-    "Ransomware",
-    "Data breach"
-   ],
-   "why": [
-    "Ransomware",
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
-    }
-   ]
-  },
-  {
    "id": "6897a54dd161",
    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
    "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
@@ -654,13 +755,13 @@
     "Actively exploited",
     "Vulnerability"
    ],
+   "epss": 0.0036,
    "also": [
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
     }
-   ],
-   "epss": 0.0036
+   ]
   },
   {
    "id": "c19b00366759",
@@ -766,6 +867,12 @@
    ],
    "why": [
     "Microsoft 365"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+    }
    ]
   },
   {
@@ -852,33 +959,16 @@
   },
   {
    "id": "cf3c713a18ac",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
    "published": "2026-12-21T23:18:38Z",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "c529b7d71ebb",
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-   "source": "Krebs on Security",
-   "feed": "Krebs on Security",
-   "region": "Global",
-   "published": "2026-12-21T23:05:56Z",
-   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court…",
-   "score": 5,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
   },
   {
    "id": "3b27e6fce4fe",
@@ -975,19 +1065,6 @@
    ]
   },
   {
-   "id": "58779bbaf7ae",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-21T19:02:59Z",
-   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
    "id": "5b70861408b6",
    "title": "Re/Max, Anywhere, Keller Williams real estate commissions $208.5 million class action settlements",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdy1jR2ZLSThtUmdpRTFSZlNrMll5cndFT29vTzFoTjF6ZDJJZEFNRGs2QWNMck92bGZEbG1OWFVKVDdhcmV1MjlJRE9ldXdua2ZlQVZ0VzJWaUdNcGNZZHZNTXNUOC1taFNHc25KeG1iWF9WZXIwOUFoUEJuSl94dUxsMU1qOUlnTWhqVEE0eVRLS0p4Tk9ZbEpRWHFLV21DdF9GWUZRZ1JiY2pyb3ZyYzUzaVpQMHpkOVpkNG5fcGxPZTN0bWc5Unllc0JjajNIZUpERVVrSTBWX3BaMmZmTWl2MlFwLVpjT1dpWjVvZU5NdndNVE93?oc=5",
@@ -1051,19 +1128,6 @@
    "why": [
     "Ransomware"
    ]
-  },
-  {
-   "id": "9559a4de8ece",
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-21T18:09:44Z",
-   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains…",
-   "score": 0,
-   "tags": [],
-   "why": []
   },
   {
    "id": "2199df2af68c",
@@ -3876,6 +3940,50 @@
    ]
   },
   {
+   "id": "a3fae7bf237e",
+   "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWVIRWlFNVQxd1ZjMHc1UDBxbmRLNFZnZm5zc2R3TEc3emxxdHJuaElKWlJfc196YU5Nd0hGUTdlVzBuU0ZJeTcwOExkS252cUpvYXBOem1FQTdCanBfMlM0VUhrSGZtVTNHSnZVTnpZQ3hEUC1sWTR1WHJGRmpBbEhBQnN3bkJiUl9PWTNfWEdNQzNaQjZZ?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-17T12:00:00Z",
+   "summary": "",
+   "score": 8,
+   "tags": [
+    "Edge devices",
+    "Australia"
+   ],
+   "why": [
+    "Edge devices"
+   ],
+   "also": [
+    {
+     "source": "Australian Cyber Security Magazine",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0U5RHVPa0hJczZuZVZhcndNaWlZd1A4N1NOTWJ6UHFHdnVYSE80c1BsQ1lDWTZOd2x6YUdtb0lwcUtsMFBjSGt0OWNPN0w2WlF2RlYzZlUwWldKWW82em5mQkVkT3JDYWdlWkpKcWZvcGIwT0tXRkEwdEZTcFpzZTZrY1AxLXliMVljdmpNSUNNZXJPTGNjYVdTWFFyalVuX3FEVDZjM0hodGpYX1E?oc=5"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    },
+    {
+     "source": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHFCSlhWNkVLbFVBbkVQYnVZRVdxNVNRVHh2dFQ3bGxsa0JrdnZ0WXRRektIUHN2NW01QjhuV0JEZ3hFYUdpRDJHeEYwNHRSTks0Wm9MWUFwamhkdGZsUVMxWkt0YWtvekNVdGpaUk9hMjVtNEJsMU9uVUJzSGFIT0FtVzI?oc=5"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+    },
+    {
+     "source": "ACSC Alerts",
+     "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd"
+    }
+   ]
+  },
+  {
    "id": "018756289380",
    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
@@ -4200,53 +4308,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "de13c31cef50",
-   "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
-   "link": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
-   "source": "ACSC Alerts",
-   "feed": "ACSC Alerts",
-   "region": "AU",
-   "published": "2026-12-17T02:21:32Z",
-   "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
-   "score": 14,
-   "tags": [
-    "Australia",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Australia",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "Cyber.gov.au",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWVIRWlFNVQxd1ZjMHc1UDBxbmRLNFZnZm5zc2R3TEc3emxxdHJuaElKWlJfc196YU5Nd0hGUTdlVzBuU0ZJeTcwOExkS252cUpvYXBOem1FQTdCanBfMlM0VUhrSGZtVTNHSnZVTnpZQ3hEUC1sWTR1WHJGRmpBbEhBQnN3bkJiUl9PWTNfWEdNQzNaQjZZ?oc=5"
-    },
-    {
-     "source": "Australian Cyber Security Magazine",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0U5RHVPa0hJczZuZVZhcndNaWlZd1A4N1NOTWJ6UHFHdnVYSE80c1BsQ1lDWTZOd2x6YUdtb0lwcUtsMFBjSGt0OWNPN0w2WlF2RlYzZlUwWldKWW82em5mQkVkT3JDYWdlWkpKcWZvcGIwT0tXRkEwdEZTcFpzZTZrY1AxLXliMVljdmpNSUNNZXJPTGNjYVdTWFFyalVuX3FEVDZjM0hodGpYX1E?oc=5"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-    },
-    {
-     "source": "Ticker News",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHFCSlhWNkVLbFVBbkVQYnVZRVdxNVNRVHh2dFQ3bGxsa0JrdnZ0WXRRektIUHN2NW01QjhuV0JEZ3hFYUdpRDJHeEYwNHRSTks0Wm9MWUFwamhkdGZsUVMxWkt0YWtvekNVdGpaUk9hMjVtNEJsMU9uVUJzSGFIT0FtVzI?oc=5"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
-    }
-   ]
   },
   {
    "id": "5f9eac6d621a",
@@ -7241,40 +7302,6 @@
    ],
    "why": [
     "Vulnerability"
-   ]
-  },
-  {
-   "id": "c7134003d0d4",
-   "title": "DHL Contains Cyber Breach After Two Employee Accounts Hacked",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjQ2TlB5V3hzRkJlbXBDaEh2LXlveDM5VjFkeldyaUNGQXNPY3U5ODVBVnE5YkNmNThLcWZvTGRMQU5TYlRRVmJyeHRLT0taLTZUZ3FZRjU3bmxOVHJseG1KVGRpcUNONkI2RzZXQnRrR0QyTXlQSlFjaUpSQ3VTMzI3cUJDYmxKeDNjN2FGeWl1TUF3S3NOVnM4OTBCcTJjTFpKWDF3?oc=5",
-   "source": "Dosya Haber",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-12T22:52:43Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "b79af1151ed4",
-   "title": "UK Atomic Energy Authority Hack: Can a Public Body Rely on National Security to Withhold a Breach Notice, and What Can You Claim",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTItVWVaRUs3d2E3U2QzZmhHZldLdzFQMGJBdmRzOHlkdHowNDZURTd3TkhhUHlrN1NMM25GcXFobDhwV0g3NjlBSmRXbWF3UXJ6NDhvN0toYTBlWGVfRU1BSEJjMkRoT2lxRE1RaWdISVhCaVMzUThIcFFiYUtBNjAwQlZWWVhCX2lGcXhLMV9oRWNlN3Bfd094NkRMQVBDUERYSmpiQUpmcFF5MWk4?oc=5",
-   "source": "Hassan KOHEN",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-12T19:34:06Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   }
  ]
