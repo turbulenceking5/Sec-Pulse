@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:05:21Z",
+ "generated": "2026-12-22T00:55:20Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,7 +22,7 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -40,14 +40,14 @@
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": null
   },
   {
    "name": "iTnews Security",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "CISA KEV",
@@ -70,7 +70,7 @@
   {
    "name": "Krebs on Security",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
@@ -100,14 +100,100 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 48,
+   "count": 46,
    "error": null
   }
  ],
  "items": [
   {
+   "id": "c529b7d71ebb",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "feed": "Krebs on Security",
+   "region": "Global",
+   "published": "2026-12-21T23:05:56Z",
+   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court…",
+   "score": 5,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "3b27e6fce4fe",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-21T23:00:16Z",
+   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "f9a7756d8d22",
+   "title": "Stolen data can haunt victims for years after a hack",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wSTA1N1ZXNUpSZEtkSC1RWmJ3c2hfV3ctWWdIQXBBUF9SZHgxYmxiM3R0ZnZXVlByMFN4VGduSnNCYkFlenFybXN6aGFURUNhMWlJbXNaSzh2bFRMRXpTbExhTjVrY2ExT2Z5NUJLMlNBVW9FWDM2X2ViQVRueTg?oc=5",
+   "source": "Ticker News",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-21T22:27:06Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "Australia"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "0453a29beff9",
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-21T21:48:37Z",
+   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "728a322edc75",
+   "title": "What is Yotpo? The third-party company in so many cyber-attack email notices",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRENIZWYzQzJLamx2Y3djcGxuNG9vYmJzQXRfWGU2TGdLeEV2Rmp6VVp4d1lPajJsaUpiRHQ4ZE1SRzZESkc1ZklQd3lncHpoXzYycmViWDBCLXpJY2ZWejNXMkx0ZU80VUtDcE9WcUZqZHA4RVF5em5qZEdtVmQ5aEFuOVc1SXIzczNWdnhqTTlFMWdwN1kxbkxqeXFrM1E?oc=5",
+   "source": "The Guardian",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-21T21:11:00Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "SaaS / cloud"
+   ],
+   "why": [
+    "SaaS / cloud"
+   ]
+  },
+  {
    "id": "4280acacd89b",
-   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
    "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
    "source": "BleepingComputer",
    "feed": "BleepingComputer",
@@ -214,7 +300,7 @@
   },
   {
    "id": "2199df2af68c",
-   "title": "Vornado Data Breach Exposes Customer Information",
+   "title": "Vornado Hit With Data Breach, Offers Customers Credit Monitoring",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVF4VDVEcld5bjI3bWxubk1lODdOSXh4eXhHbGlRcEl6cGNqNlM2VEg5ejRlazNsVDk3ZmdOVTN1SjVXcjJaSkEzcWRLWlNTb2hoekk5QTJfNU5QaXB3OHlLQllmQzQwVHBKajNnNW0zOWo2YWRLdk9XU1ZacnlUNU0wS3RVTTFLVXltRlFiME5NM1psQmowNXFCaUhMZEpHN1REcEROd0xpd1NhSDdjX3h2TW1xZ0YtQ1FyNlpTd1M?oc=5",
    "source": "Bisnow",
    "feed": "Real estate cyber news",
@@ -436,23 +522,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "728a322edc75",
-   "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRENIZWYzQzJLamx2Y3djcGxuNG9vYmJzQXRfWGU2TGdLeEV2Rmp6VVp4d1lPajJsaUpiRHQ4ZE1SRzZESkc1ZklQd3lncHpoXzYycmViWDBCLXpJY2ZWejNXMkx0ZU80VUtDcE9WcUZqZHA4RVF5em5qZEdtVmQ5aEFuOVc1SXIzczNWdnhqTTlFMWdwN1kxbkxqeXFrM1E?oc=5",
-   "source": "The Guardian",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-21T14:02:00Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
    ]
   },
   {
@@ -7171,92 +7240,6 @@
     "Australia"
    ],
    "why": []
-  },
-  {
-   "id": "4939b7216228",
-   "title": "Avant Data Breach Impacts Close to 11 Million People",
-   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-11T11:54:55Z",
-   "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "5d221824c4b5",
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-11T09:34:17Z",
-   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
-    }
-   ]
-  },
-  {
-   "id": "b002b83678ac",
-   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-   "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-11T09:33:14Z",
-   "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
-   "score": 6,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "1108d4cb65c7",
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-11T09:19:37Z",
-   "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG)…",
-   "score": 14,
-   "tags": [
-    "Actively exploited",
-    "Microsoft 365",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Microsoft 365",
-    "Edge devices",
-    "Vulnerability"
-   ]
   }
  ]
 }
