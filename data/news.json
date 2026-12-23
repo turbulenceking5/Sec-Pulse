@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:01:13Z",
+ "generated": "2026-12-23T23:21:39Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -15,9 +15,9 @@
   },
   {
    "name": "ACSC (via Google News)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4,
+   "error": null
   },
   {
    "name": "ASD / ACSC in the news",
@@ -27,21 +27,21 @@
   },
   {
    "name": "AU breach news",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8,
+   "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2,
+   "error": null
   },
   {
    "name": "iTnews Security",
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 51,
+   "count": 50,
    "error": null
   }
  ],
@@ -112,11 +112,111 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-23T19:01:13Z",
+   "published": "2026-12-23T23:21:39Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "213f4ab6d70f",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-23T20:56:29Z",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "score": 6,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "009d39de6b7c",
+   "title": "When the systems go down: Commercial real estate transactions in an era of digital outages and AI-enabled cyber-attacks",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmtNMWVLUEdLMmxBX2QtdW1sQUJVbHpRaGZsZzZsUExkdGJpZ2lDNUpfd09VbC1IbDYwTEY3WWF0RnhlcmxwUmVqNGtXRUxuSUNleE1hVjZIWVpaYzB3SmFaWVd4T3RsVEh3RkZpMVlqX21fSTJBT3h4bUpMWG9zQ0themhMQ2V0RzlBeg?oc=5",
+   "source": "Dentons",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-23T20:43:07Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "32a326985973",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-23T20:19:22Z",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "5e71ec480592",
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-23T20:00:16Z",
+   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "f148a695b412",
+   "title": "UK law firms listed on data leak site as timers count down",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Gc3B5ckxDUmJDMmQ1UDVnNzA5OUtGc3lkemdtVURGclg3R3U2dkpRNkpQdW9DLUlXV0dXTl8zRFdxTGMycWJLN09QSlo1WVlLYnFaUjNFOHpibHJGUURsYmoxeEl1aDBUeGRsYnJIVVgzcFRRZkFJTXZ3?oc=5",
+   "source": "Solicitor News",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-23T19:37:15Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "81ab2af2103d",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-23T19:36:16Z",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
   },
   {
    "id": "c14f20ea4642",
@@ -152,6 +252,23 @@
    ],
    "why": [
     "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "e6213f203961",
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-23T17:05:31Z",
+   "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "score": 2,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
    ]
   },
   {
@@ -456,6 +573,23 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "71ece7f2cca8",
+   "title": "What was exposed in the Petbarn data breach? Addresses, birth dates and partial card details",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0RscU1RRlMzWVZRRmdQVnpTVXh6RUw0WHVycVRrT1MyQ09uMmZtR2YwUVZ0WXRvWTFTSktzY0dXSHA5aTFESk9adFN4Nm1oQ0lRNy1xUk5qdlNPTTNSaGFmaWVFb3V0MWpWYW9nN1NmVWY1dlprdDBJc0Iyb0ZCVW1qU3hRR3ltTjBRTzlMdGxLdmlWaHQySFhINTQtOFdW?oc=5",
+   "source": "Nacionale",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-23T08:27:30Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "148d684ced81",
@@ -910,6 +1044,23 @@
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
     }
+   ]
+  },
+  {
+   "id": "899fca3ce3d6",
+   "title": "Cyber threat moves from stress test to reality for mortgage industry",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcExZSkZ0T1ViY1lSTmNXR2dZUjNuVElNYTA2TzBEcF9xWUR4dG1DdDhFN21nUzZpTTcxUlU1bkI0blJxY2RLR3RBY0FNbnJjRHQ3YmItVmtYb2xUd2pEZXE2RjdMZzUyVUxycUdabnNyM3dfdFYyLTU5ZGlCWjNlMzhROTNjN1VqdzY3Nm1iTXdwMkpWM1YxV3NqZWFWVk80VGtrWndhWVRtcnlnV2VTS2NRLXU?oc=5",
+   "source": "mpamag.com",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-22T19:15:33Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
    ]
   },
   {
@@ -1453,23 +1604,6 @@
    "score": 1,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "f148a695b412",
-   "title": "UK law firms listed on data leak site as timers count down",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Gc3B5ckxDUmJDMmQ1UDVnNzA5OUtGc3lkemdtVURGclg3R3U2dkpRNkpQdW9DLUlXV0dXTl8zRFdxTGMycWJLN09QSlo1WVlLYnFaUjNFOHpibHJGUURsYmoxeEl1aDBUeGRsYnJIVVgzcFRRZkFJTXZ3?oc=5",
-   "source": "Solicitor News",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-22T06:08:53Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
   },
   {
    "id": "60d8e82e790c",
@@ -3486,6 +3620,23 @@
    "why": []
   },
   {
+   "id": "b76c2906c8ae",
+   "title": "Cyber preparedness checklists for organisations | cyber.gov.au",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84ZlB5LUsyTHBHOFNnbVRLRC05RGJkN2NzXzZuR0g1Z2phT3JmRVJDa0huQlpqQ01RcENyZk9aLVppR2xLVXVTb1JvbmtCeC1McVdRWF9aYWhHeEpmMlJnZXVNVHJ1aHNQRThObFozc0VvcVNFNUVfcFZHMlE?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-18T12:00:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
+   ]
+  },
+  {
    "id": "911a17005082",
    "title": "Life sentences sought for 5 defendants in Vietnam’s $192mn Nhat Nam real estate fraud case",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObmtSdHhibVE2VjZxLTNkN2dLaVR1ak5mMVZLZTdqYk1hdERLYk1ZeV9NR04xbmp2ZTR3alVWOWRlSVRsTVM4VFpaX291WkxTSGdUSHBaQ0UxMVlNSUV3NHV4QjBjeWp3RnpXZWF2MjNqT1RQUGpQcllJSVNReXRiM3JpUzRUN1V5VURVcmttU2NaSzdTX0czdU1VV05ibUREMkdPQWFQSktTcFltWGFvSk1POGNQVjRHZnJKdGE2QVN1M19XWFFaQ0FvMU1JeVNh?oc=5",
@@ -4631,6 +4782,23 @@
    ],
    "why": [
     "Vulnerability"
+   ]
+  },
+  {
+   "id": "74f4283e2733",
+   "title": "Get cyber ready before Christmas | cyber.gov.au",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONVlJM3V0TURIeExrdjMtV3lvVEFZNHNiUkdWWnVVYzIwWEEtX1JIekR1RXgzUUVYNnE4ejdjWDYxUnJXaDdYZDJKUGl6OTg0THVvd09vX3Z1SUxJeHpoZDF0VDB2V0kwbVUyd2NoNA?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-17T12:00:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
    ]
   },
   {
@@ -7130,192 +7298,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "a0ba47e25fe0",
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-14T21:56:54Z",
-   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "8b4c150c767e",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-14T20:59:49Z",
-   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
-    }
-   ]
-  },
-  {
-   "id": "f3c1d6a9e2d9",
-   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-14T20:49:59Z",
-   "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-   "score": 3,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
-   ]
-  },
-  {
-   "id": "0d092bdeb2f4",
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-14T19:32:22Z",
-   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "4b750a1c3788",
-   "title": "NJ accounting firm Sax to pay $550K in NY data breach settlement",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TaVV1T0xCSkphV2VUZWJzMm1CQi1aSnhveVJHN1dwR2pHRDUyd21aZXdKRFJVTnNzSE44ellBR0hQSjFnOXc5ZU45Q29fUmMxNS1XWkdVVm11N3dJc1k5dXRjc3djbXpHNjFZYk5KVVpRZw?oc=5",
-   "source": "NJBIZ",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-14T19:07:41Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "2e3d2a824b63",
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "source": "Microsoft Security Blog",
-   "feed": "Microsoft Security Blog",
-   "region": "Global",
-   "published": "2026-12-14T18:45:07Z",
-   "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used…",
-   "score": 9,
-   "tags": [
-    "Microsoft 365",
-    "Identity",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Microsoft 365",
-    "Identity",
-    "SaaS / cloud"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
-    }
-   ]
-  },
-  {
-   "id": "130848188584",
-   "title": "TipTales Corporation Issues Notice of Data Breach",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDJGcW1oWUUxczNJem1FOHZGcEliekllQ1RuckoyMGxubzVNNWZiZ0VWR2R2SnFGTTZCNXROMjlIdnFLWDY4bk41VVMxZFp1U3FmeEZhaUxIVUN5cGlXNGZwbTVNc3g3YkdTR0MzVzAwa0E2bW9oTEx5dFBNRS1hMDQ1OGRWR2lmNzhKRk5VNkg0cWV1aEdkcGc4MXY1aXVyTEprc0RuSDFPN0Ruc0ZMQ3JJWGVldVd3ZnpoMjVDc3lEUnQ5dnBOd2xUQlJ3TGvSAdQBQVVfeXFMUE1icVhPd0VmaVVJbGZVaGM5NUxBSXJwX0tDdWEyVU96UkZkcDJOT2NhbDR5Smt6eENOMFpvc0Q3V1B5REI0OEUzYnVIWDFDSWl1Z1doSnNadXBqWkxvaFk5M0taWFRONkRIMnFvVjNzVHhudkt1TjhTQXZtbHhRY29BV0t0TkdHLUJBakNmVEtzY0hKSWdwUXZrS2djenFjNUFvTkdHeGRWSnhwTFF1WWVIMmNsVVgtU1RGQmItWlhIZUstUU5CQ0gxVng1MFFFZFhoYmc?oc=5",
-   "source": "The Grand Junction Daily Sentinel",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-14T18:38:20Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "bdcd008018d6",
-   "title": "CalPrivacy fines rental company $1.55M over alleged failure to honor opt-out preference signals",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRXhGb0VkMjU5UmNOZGIybTNyQTQxQzAxOTBRSGZWODlEY0s4LTZaUktHMFVFY25NTWlGcl9fN2pVa0M4NVR2UkpsREF3bWp6Y3VzRTJrdE1RdTJQQTlJb0FvVTJRZlFtMlg3aHdxQVMxaUpZM0ozSFp3ZUJJQXJ5VFFleVlBTjg?oc=5",
-   "source": "JD Supra",
-   "feed": "OAIC / Privacy news",
-   "region": "Global",
-   "published": "2026-12-14T17:53:37Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "1f785d376082",
-   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-14T16:52:05Z",
-   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026,…",
-   "score": 4,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
-    }
-   ]
-  },
-  {
-   "id": "3992292084d6",
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-14T15:37:39Z",
-   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had…",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Actively exploited",
-    "SaaS / cloud"
    ]
   }
  ]
