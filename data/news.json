@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T01:25:44Z",
+ "generated": "2026-12-23T10:07:52Z",
  "sources": [
   {
    "name": "ACSC Alerts",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": null
   },
   {
@@ -28,26 +28,26 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 7,
+   "count": 10,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
    "name": "iTnews Security",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 1,
+   "error": null
   },
   {
    "name": "CISA KEV",
@@ -105,6 +105,291 @@
   }
  ],
  "items": [
+  {
+   "id": "38749b4077a4",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-23T09:22:29Z",
+   "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+   "score": 7,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "00e330a8dc9f",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-23T09:15:10Z",
+   "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "3645aa37409d",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-23T08:30:49Z",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "148d684ced81",
+   "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+   "link": "https://isc.sans.edu/diary/rss/33650",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-23T08:24:03Z",
+   "summary": "Wireshark has a new feature: process metadata capture.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "e5428efaa32f",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-23T08:21:46Z",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "d99de7097230",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-23T08:06:55Z",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way…",
+   "score": 18,
+   "tags": [
+    "Real estate",
+    "Data breach",
+    "Identity",
+    "Edge devices",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Real estate",
+    "Data breach",
+    "Identity",
+    "Edge devices",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "6318aeb6c5c8",
+   "title": "Your French Supplier Says It Will Not Deliver: Act on the Anticipatory Breach, Buy Elsewhere and Recover the Extra Cost",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOVVTajI5Uk1SUWIxaGh3WEdvbHl2RVhzVTNEcEFCSnFJUV9VdFlIWkwwVU5YUVZFMTFTMll2TjFLeld2MWJFenNmNVhqTUhYSkRQaXYxcGpOR1l6ZmtNU0s2RllzYm53QThadGlfM3N6c0kzN180dGdENHhRSDctTk5IaGJ2NVBhUGV5V0xkSlBiMk1CMVhTMElUbVUySkZVWnl2MWF4ZFVjZFd2d2k1LUFRaFZfdUE?oc=5",
+   "source": "Reda KOHEN",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-23T07:36:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "18ff7833a74a",
+   "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWl9RV01vcGwybzh3UHcwZkpDVmU2NjUwbVpVRFVidFg4UWJzXzhFOFVmVHNPMlhEOU9wVlhwVlk4YTZEQVZVeEhxTEd5a3Budkh6azlSSThHV2hfWFhhVDdGTnhTalB2dE1EWExHSmlCbmY3aG9CN3FGc2V2RUQxWG5WVnp1U1plTEg5Q3NUTUcxRXM0YUlHck5uVFpnaTFmaTltRWFpLVdidTZTWGlJTjI1bHBPVUVJYkhWN1V5YU5SU2s5ZktQRzdsc3FWdU8wczVzTTV5YTRUWGvSAeABQVVfeXFMTm45ajYxX3BGZkpJSXNhc0E1LUc0bmZXZmoyUjdlY1JIUnBvZzEtbkFUcTdTWlczLW5Sd0ttZ3BiaEtiaUtoTG1RLVNJVHlBV1FNMEd1ZUkxUndFSU9BVkU3aU1JODBDcWwwSnlzQXpBWENzT1d4OC1sUEVfblU4SXF1UjRkWVp6RDVWTVBNbXFTbmQxQkRlSmE1ckV6S2lnbDl3Zm5Oa1RpY2xEZ2l5bVZodmVad1hoRl9iR1JVTFg5Q2tEX2E4LVZyY2hqcGpJX2w5UWZ2Uzltajh5djhiT0Q?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-23T06:59:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "8e0376cbfef9",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-23T06:47:22Z",
+   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+   "score": 6,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "b903aafcbb1c",
+   "title": "Conveyancing membership body strengthens cyber protections for members",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZVBEbmh2ZzdYbWxnV3BNTVVPQzFXbkVaVTQzNjBCNmF2QVBFUHFncXJMV0lmODRMX2tRT3kybUh5eEVFTHNkOWFldkE5Wmo3NnZ0NmJWT2U1QmNQRXFmaXBuME9FWWpFY1FmNnJ4TFZpRXNHQzQwNGRncXJSQkY0NGswcEhYc0daSnBHcmhrNXJlMFlrMmxVN1BlRWpscm1i?oc=5",
+   "source": "Today's Conveyancer",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-23T05:32:37Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "4cc74a7613b2",
+   "title": "CapitaLand’s rewards programme latest to be hit by security breach",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTjV3VDVRSVp5M2F0QTZ3blRnUi1ZelVIeENRTFYyV2xtdXZIcGUzUG5UX3FxX0NXazZodmJTRWVpMC1OXzJ1eFVGOFZheHNIejVsNHY4TmZXM21zdHo5bE9Fc3BnZ1BiMnVqY2E1R05iMkVtYnJ0VTVZTWJNdlFVOUZKdDBNOGxLc29uOEpxd2NSUERFRkpZdXpDQ1g5QzIySV9aaGNBMFZQSV9DWG9j?oc=5",
+   "source": "The Business Times",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-23T05:32:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "ad9a44d3abe5",
+   "title": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXVxcHc4WDExOW5XQnJQMVFHTmw1cE5yVVNhdjRBRGNUMUUyUktTMExtTlA3OXBlZmh2d2VMajFlWGVnYU9vTUJwUVNIQ1dfYXpDRFQ2UnZHSkRLT1NtYXJzVUxhNjNlb210d0pIZkNyYk4yVzVxVnNQd1VFUnhOVU42bVBScjAzY3J5bTdqTVFiUkhiNm1kdWsyVTJtb3hRVkFjbHJ5b09oS3doYzZwak9lQVpZRjJpRFE1MmtRWGVYQnY5SzU0WTln?oc=5",
+   "source": "The Straits Times",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-23T04:52:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "ced231c21a4e",
+   "title": "Scammers impersonating the ASD's ACSC",
+   "link": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
+   "source": "ACSC Alerts",
+   "feed": "ACSC Alerts",
+   "region": "AU",
+   "published": "2026-12-23T04:33:25Z",
+   "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information.",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Phishing"
+   ],
+   "why": [
+    "Australia",
+    "Phishing"
+   ]
+  },
+  {
+   "id": "9a35b8d8d09e",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "source": "Microsoft Security Blog",
+   "feed": "Microsoft Security Blog",
+   "region": "Global",
+   "published": "2026-12-23T03:35:12Z",
+   "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first…",
+   "score": 16,
+   "tags": [
+    "Real estate",
+    "Microsoft 365",
+    "Identity",
+    "Edge devices"
+   ],
+   "why": [
+    "Real estate",
+    "Microsoft 365",
+    "Identity",
+    "Edge devices"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    }
+   ]
+  },
+  {
+   "id": "85955e349144",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "source": "Microsoft Security Blog",
+   "feed": "Microsoft Security Blog",
+   "region": "Global",
+   "published": "2026-12-23T02:43:08Z",
+   "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+   "score": 3,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.1767
+  },
+  {
+   "id": "7e57e0a631b6",
+   "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+   "link": "https://isc.sans.edu/diary/rss/33652",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-23T02:00:02Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
   {
    "id": "39db7c2adc0e",
    "title": "Millions of iPhone users warned to act as Apple releases critical security update",
@@ -411,7 +696,7 @@
    "feed": "The Hacker News",
    "region": "Global",
    "published": "2026-12-22T14:53:38Z",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been…",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI…",
    "score": 5,
    "tags": [
     "Identity",
@@ -589,6 +874,59 @@
    ]
   },
   {
+   "id": "0567ba81a46c",
+   "title": "Queensland Health confirms data breach affecting nearly 29,000 individuals",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjRaQlhjZHdYZ1R3Nm5ONkhEbTVPUFpfb3Nqd1BRaEFwMExEUllzdmlNQkJBR0ZZMk9IMlhIelNRcHFoRzV2bnZ3OGFLaDAwclZtSFphemtISWFfQ0VKZG1UeXZZeFJTSVYwcmRadlJYQjQ1aTdESExfMjBDRE4xWGhLSkFfUWhicGg0RjdJZnhfNzZtbDNFOHctM3JUVXFtTVNvUlo0VjRiVVprd3RnUGZVY1hRNy1H?oc=5",
+   "source": "Intelligent CISO",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-22T11:45:29Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "d35b711c8d9a",
+   "title": "Privacy Breaches: Statutory Torts Of The British Columbia’s Privacy Act Override Forum Selection Clauses",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPXzM4QUJub1MyTTJtcmJ0NVdYNkFBV25Ja1VwYm41YWpLOHFWUWNpczM0dnhGeWkyZFBSRnM4S1A4N05oMENsbW1yekgzRmVUMWVpc0ZBaTIzNHM4Szc1dzdnYXo1bHRNM0xfTWg3NHhsSkU5SnR4ak9sd0d1eXh3MFRHMS1FUTJDeVozamo2cEphUkNiSlZaeVQ3OVlqNGdmV3gyYWtXc3NIdjVwOHo4TlRIaWdGdG83bXZGOUpHc1llV3RPOTg4WTZRZDhkbkNQMmNlQVBPbXJsQTB3WEhldTNvY2xtS2RCM2NGb195SWk1UWxRSzgzQ3E4UVlNQ2lJcGdMY1RGX28yS2NWeFdIUFBjQThKN3Br?oc=5",
+   "source": "Legal 500",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-22T11:17:28Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "ee077ed0745d",
+   "title": "December 2026 Cyberattacks Timeline: Biggest Data Breaches And Hacks Across The Globe So Far",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1lGSnB0UzJuT241Wjk1Vkt0UUNialRkTEJWa0VhYUR0dWwxeGtZZ2o5S1N1Q3J6SGJBWFc1blpPRlV5VC11UC0xOGZBNzU0MXVneE9Fcl9MMzM0M0UxQllHSkdoQWNsNEpOT3JkZVhHbEVOYWhqdWZhQmMxRGdSR1lOWXpUakl2ckE4XzFFR3htYmZvNm9kV05yMkxWem9sVTM2S0l0TkZKMTNUeXNsT0F5WEJUNk9Lal9YRmlkelpVQWxCaUdXZk5FVnZuUllaVHd6YUdUVnZaTF9LeGF6d09DWjRUc3BaV3NVY9IB8gFBVV95cUxPdWFhcUUxaWZFcGFEVUtsYUx4UF9qMTZUVUlVZ1dpNVJyUjJGVGprdUg1UmZVZGo4eGg5UWVSZWdvbFQ2VE1NdzRVYVJYOVRHWjJPelFQeDV1TmtQMmIzaG1XSWE4XzNxa0huSGF4YkF6cjhGb21LbS0xOFRvTmJNbzZlSE5vaEt1aEt5eW5vcXRvM1ByckpKTG5RdVR3NzViQW5FRHJYRWt6ZHRWREJCWnMwVWUyWnFqcTR5ak9JQlZFRXYyVGNNTEdDWnp6cUhSeGZKby1SV3hZNlVqYjZIelV6dERvdzFVUFBQNk1QZEhjdw?oc=5",
+   "source": "Times Now",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-22T10:54:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "45768f51e97c",
    "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
    "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
@@ -704,23 +1042,6 @@
    "why": []
   },
   {
-   "id": "ee077ed0745d",
-   "title": "December 2026 Cyberattack Timeline: Biggest Data Breaches And Hacks Across The Globe So Far",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1lGSnB0UzJuT241Wjk1Vkt0UUNialRkTEJWa0VhYUR0dWwxeGtZZ2o5S1N1Q3J6SGJBWFc1blpPRlV5VC11UC0xOGZBNzU0MXVneE9Fcl9MMzM0M0UxQllHSkdoQWNsNEpOT3JkZVhHbEVOYWhqdWZhQmMxRGdSR1lOWXpUakl2ckE4XzFFR3htYmZvNm9kV05yMkxWem9sVTM2S0l0TkZKMTNUeXNsT0F5WEJUNk9Lal9YRmlkelpVQWxCaUdXZk5FVnZuUllaVHd6YUdUVnZaTF9LeGF6d09DWjRUc3BaV3NVY9IB8gFBVV95cUxPdWFhcUUxaWZFcGFEVUtsYUx4UF9qMTZUVUlVZ1dpNVJyUjJGVGprdUg1UmZVZGo4eGg5UWVSZWdvbFQ2VE1NdzRVYVJYOVRHWjJPelFQeDV1TmtQMmIzaG1XSWE4XzNxa0huSGF4YkF6cjhGb21LbS0xOFRvTmJNbzZlSE5vaEt1aEt5eW5vcXRvM1ByckpKTG5RdVR3NzViQW5FRHJYRWt6ZHRWREJCWnMwVWUyWnFqcTR5ak9JQlZFRXYyVGNNTEdDWnp6cUhSeGZKby1SV3hZNlVqYjZIelV6dERvdzFVUFBQNk1QZEhjdw?oc=5",
-   "source": "Times Now",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-22T06:32:32Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
    "id": "f148a695b412",
    "title": "UK law firms listed on data leak site as timers count down",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Gc3B5ckxDUmJDMmQ1UDVnNzA5OUtGc3lkemdtVURGclg3R3U2dkpRNkpQdW9DLUlXV0dXTl8zRFdxTGMycWJLN09QSlo1WVlLYnFaUjNFOHpibHJGUURsYmoxeEl1aDBUeGRsYnJIVVgzcFRRZkFJTXZ3?oc=5",
@@ -778,29 +1099,6 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
     }
-   ]
-  },
-  {
-   "id": "abccb1d5f0ad",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-22T02:28:11Z",
-   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker…",
-   "score": 15,
-   "tags": [
-    "Real estate",
-    "Microsoft 365",
-    "Identity",
-    "Edge devices"
-   ],
-   "why": [
-    "Real estate",
-    "Microsoft 365",
-    "Identity",
-    "Edge devices"
    ]
   },
   {
@@ -3176,23 +3474,6 @@
    ],
    "why": [
     "Vulnerability"
-   ]
-  },
-  {
-   "id": "d35b711c8d9a",
-   "title": "Privacy Breaches: Statutory Torts Of The British Columbia’s Privacy Act Override Forum Selection Clauses",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPXzM4QUJub1MyTTJtcmJ0NVdYNkFBV25Ja1VwYm41YWpLOHFWUWNpczM0dnhGeWkyZFBSRnM4S1A4N05oMENsbW1yekgzRmVUMWVpc0ZBaTIzNHM4Szc1dzdnYXo1bHRNM0xfTWg3NHhsSkU5SnR4ak9sd0d1eXh3MFRHMS1FUTJDeVozamo2cEphUkNiSlZaeVQ3OVlqNGdmV3gyYWtXc3NIdjVwOHo4TlRIaWdGdG83bXZGOUpHc1llV3RPOTg4WTZRZDhkbkNQMmNlQVBPbXJsQTB3WEhldTNvY2xtS2RCM2NGb195SWk1UWxRSzgzQ3E4UVlNQ2lJcGdMY1RGX28yS2NWeFdIUFBjQThKN3Br?oc=5",
-   "source": "Legal 500",
-   "feed": "OAIC / Privacy news",
-   "region": "Global",
-   "published": "2026-12-18T00:49:25Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   },
   {
@@ -7029,281 +7310,6 @@
    "why": [
     "Phishing",
     "Identity"
-   ]
-  },
-  {
-   "id": "f8f7e0177c41",
-   "title": "ASD warns of fake IT support scams on Microsoft Teams as Microsoft rushes fix for exploited IIS flaw",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbkxjcWlIcU9PYnJXdWVtMC1XM0p3UVpVeTBkVGF3a2YzczJwaWhkalZubGk5NG83RDZLX3ctTnlzM2hQSmZrN05PaHdnZ2c4NGpBUVpGelF2MFY2SW1yMnRXODFWa3ZjektuV0t2OUhaTTZkTk1lMWtMZTJ1RHJRem9WSDdEY3NVaU9N?oc=5",
-   "source": "Greek City Times",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-14T05:00:00Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Microsoft 365",
-    "Australia"
-   ],
-   "why": [
-    "Microsoft 365"
-   ]
-  },
-  {
-   "id": "1ef18e1196a9",
-   "title": "Exclusive: Hacker behind Woolworths breach offers Australia Post data for sale on hacking forum",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeHlvdnMzbTd5MG5DMDVpb1c1ck9ZTEN3YUlqcWVaYnN2cmQzQktHMGhQalVPUGE1Y0ZnN215S1VGemJVTWdKRkpWYldXZmFwMzhrbEw4RWI3RE52OUU1bE96V05yd2tsQkNMck54d2puaXkwcmstX1ZfOWYxVGczYnFYbEc5blJKZFFXNEZoRnRORGFHakNEOW1oa2UxQjRIbDR2UXBuRWhPd1VvTlRXTExtdHBLZ3FrTG4zQko0WWdWM2lYV3BvZnJwa0Q3MHB2?oc=5",
-   "source": "Cyber Daily",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-14T03:23:02Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "4b8b65c8b022",
-   "title": "Energy giant hit by second data breach",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVkJURWtJZFU1aUNzYURRdUxCLVlva3piTXdKdFpNWkVMLTYxUXM5V1ExaUxWOE5oOUpXQXBBUDEwUUdaZFE1bmlXZW5HTkxaVUxiWmVnVXdSeXd6TkVBX0hmYUtXeVBlMFdnREgxNHdKZkwzelBYamRFcWNBZHVvVktHUFN3dkpLM2ZHT3UyQnlWODNhcGZqTk1KWThXOTNId1hlQTI3ZjRndjdvVHo5Y29rVzBhM2x4QjY2ckw3b0t2VGpQNHRhRjl6ek5aWFF2amNZT25sSWFNbVRlSkp3Y0RB0gHnAUFVX3lxTE1XajAzWExudVYyWkRpNWV2OE9tSUZhN3czVlA1bHVoNmhKYm1lTFR4RVNhOXNlVFFEQnBTSE01UEV0RURrMzNScjhpdFJhMGY4bnJzZVU0ZWxhNGZLUG5XNnYxa2FPTzY4QVY0Z3F3SjFQSG40bFlQdlo3bUxBWG1KY0JWTVBndjhjVFNuTGwzUGtlTkhwdndRZ01jMTVVS2FmbEJlZXUtWS1uWHZuOEtBd1B2Nk9NYVZWMXdZTXMyVXZIVlIwQndBTlJoQXY0bVNDVDVMdm4xNmJYWmVRa0JXTjJQb2RUdw?oc=5",
-   "source": "News24",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-14T03:10:45Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "News.com.au",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOFotN09zRHdIUkZIVlA3ZkY5Ty1xdGl5bzBEYTczSHBTS3NIWVY0WmF2dGRTbDZLWlFRUTZjZHgtUjQtSVhrc2hJTUliaXBjQkgzSHZsU2VZTHJpWU1HNmo1Y3NFOEpPaDU2dkFyWC0xT0RuYVJEa3lKNUktYk1OakRFOFVVM1MwZEh0WXBIQmY2VnFzdFVrNkhWeDhuRTNrMmdxRm4xSzhuV0VjQl9JMVY5NkxueFNJRHRqMUoyaGNHN21uOWpBa3lkeHRFdWxGR256UU1ham5scElqNXV2X215aXo1bUJHREM4Z1VWdl9naHJ4WjF0eNIB_gFBVV95cUxNQzlxckttSmVsdEJiSTVnamw4NTlKUVlRSFE0aGxVMnFWWlk4d1dMVFg3VnJEVFc3VFJWQjBTMEtIWm1EemJMZU1RX2RjNWljU3FaT0hxV3ZhdHFtZ2U5T211TjlpRnljLVBxbWRXdFZ5SGFPaV9LS0NTbVdHTFE5cWxkc3RLTFgzRVEwSnV3M3V2RVdDSkpBVmJXYkxKdWRXbk44TmVRQlFCTW1sT3ZOUmk5Q05wenBpdGsyQmYybUhOajAxcTRCemJRZmJ3WmtNRVhkTF9vWnBlaXFIenBVMnlEbzkxZWhJSGhoaC1IdnBDaV9sNFJCVFc1QW1CUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "e4f0da115e23",
-   "title": "Mortgage aggregator confirms cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnM2US1McjZmVS1UcE15ejcwempuM0xjTUhDOGp2SFJNcXVOMTNHTHIxOFhibGVqaVJNQmZWdk84LTlhcktob1ZwWUpwYjFIaV9VV2VBa2x1RkFmT1FpU29IeFprSVljR0FSNnZSX01SU0c1aGd0YTg1ckRUQXJ1V0xiZ3RpQklxZS16Ui1mdmU?oc=5",
-   "source": "mpamag.com",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-14T02:40:56Z",
-   "summary": "",
-   "score": 16,
-   "tags": [
-    "Real estate",
-    "Data breach",
-    "Australia"
-   ],
-   "why": [
-    "Real estate",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "7cea962f59f8",
-   "title": "Bunnings hack worsens as more consumer data exposed: ‘We’ve let you down’",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29xVFAydHptVHRFYWM1VURJVllGVWt6cUtKc0dOcng2aWtGTG5Nb0M0MXBnX0RWR1g3ZHU1bnd0WTlHbTQ5dTlLYU1pWEdRVEswUHVMM0Vpd0JFVGptd180allQWkM5NGhvLW80UFF6c254X2djME82MEJQZmQ1dlcwdzJaYUo5SnNSWjNhWnh3QlpMLUQ0SXNNMjBIOHppWEpxYkdUSUp2Q3pWdlNIVnNwZmNnOU1tVWc?oc=5",
-   "source": "Yahoo Finance Australia",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-14T02:33:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "0482cf8bca16",
-   "title": "Bunnings hack worsens as more consumer data exposed",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3FkeW9ESWstS2ktVjZ3XzBTTDczTkRaM21hTGlkMkwxSERGOEZ0V1hhMkJOQUFrSjhUOHZ3YVRlcWNzOW9oNEFxUjFCRGhLWW9IODk2OWtNaEY3cXotUU9pekJqaTNIOEEza2JlcndYcnFRQW9WQTVaU0JZc2tDTFFHNGJxbE5EemFNMko4VDJxZTVqMVFGNkQ5Vm5LLUUxRXc?oc=5",
-   "source": "Yahoo Finance Australia",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-14T02:33:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "47ae42f68a9d",
-   "title": "Australia Moves to Boost Cyber Resilience Amid String of Data Breaches Across Sectors",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGt0NUM0U01feXdvaTRKNktza3AyRHVhU0NHLXE3eVVrelEyQ2VPd3lEYzd1THFxOTVXY0puZzVZRXpXOHdNd1h6WjhVSldTRlJPSDM2dGV4UXJRWGs3cXhhSks0d0FtdEN0d0x1cDNCSkFiTUw0Z0E5bWxBRHhCR3QzcTUycldxRmducXJ3THc?oc=5",
-   "source": "Yahoo Finance Australia",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-14T02:11:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "fd2d0c0242a9",
-   "title": "MLA Kailas Patil to move breach of privilege notice against minister Chandrakant Patil | Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM1FhNV9RejVxa3RaYzNCVXZoQ1dvMkJ3SjBuLWRYY2FuQlhjLTJWTUdrZlY0N0JDejJxTDZJeHhTQmVfQVFFVDJyQTI3SktsSHJJcTVOVWhYMkFtb0poX3VGX2VQbmtHSWtJU2hzeGRCZFdiZ0dCYnJ0eHpPQWFESndmYTVDN2l4OEFQdkZxaXkwT1NDTDNVdUxBZ00yLVZUWkVYMzBlR0dkenpsU1JhTUgxblRTalkxdVlpMElmWHI5MjNSWDlVMVNCS182bktIanRRT2ZCbmNBcjJzcHZESFpkRGNFa3phMEIwS21wTnLSAfABQVVfeXFMUDNRYTVfUXo1cWt0WmMzQlV2aENXbzJCd0owbi1kWGNhbkJYYy0yVk1Ha2ZWNDdCQ3oycUw2SXh4U0JlX0FRRVQyckEyN0pLbEhySXE1TlVoWDJBbW9KaF91Rl9lUG5rR0lrSVNoc3hkQmRXYmdHQmJydHh6T0FhREp3ZmE1QzdpeDhBUHZGcWl5ME9TQ0wzVXVMQWdNMi1WVFpFWDMwZUdHZHp6bFNSYU1IMW5UU2pZMXVZaTBJZlhyOTIzUlg5VTFTQktfNm5LSGp0UU9mQm5jQXIyc3B2REhaZERjRWt6YTBCMEttcE5y?oc=5",
-   "source": "Hindustan Times",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-14T02:08:40Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "12d89a5bb6f3",
-   "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-   "link": "https://isc.sans.edu/diary/rss/33620",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-14T02:00:02Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "037e85e07a49",
-   "title": "LIVE UPDATE on cybersecurity incidents and breaches on December 14",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRTJNR0NZYmtWTUJGNHdzSGdmSV9hOUJCR0cyQ0hOb2Q5ZzRCMTdaZm5jaVRzdTg4elZrcGFwYUJ4WVlhNFZza0hIaVN0ZEtqUVM3bzFhNEljbmg5bmU2QXd1UEpOZ0wwbEZweEhqQk5KbjJleXFGVVNObWtoa0xaSFc4RXR4VlVoRGZRX1BOWHZSTFRGejBXNF9YbjZXUQ?oc=5",
-   "source": "SmartCompany",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-13T23:29:19Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "20accbe41b49",
-   "title": "Origin Energy's 1Bill unit takes systems offline after a cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXNpN3hKNnExczcyYjRNR0RCWllDekJMamlKNFdtcDNwTllkMVJxWloxVmVRVFF6S3Q3aERoLVZHRkVNY2FwMXZGY3Z4c0kyemF1N0xrbkM0czhvOXdOYlBlWTByTndlbFFtOEQ4YUp1bjNHaXVqMXIwb1JCZXRabXlTU0RqakpWeG1aLW0zaF9lb00?oc=5",
-   "source": "MLQ.ai",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-13T23:22:38Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "Australia"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "ce04af6a4ac3",
-   "title": "Tompkins County real estate: See all residential properties sold, Nov. 30-Dec. 6",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd1Zqd0gxZXJ0cV9jMVFVcmFwVGpFSXNjb0ZaRG90bGRkSkdlcEVUeWFhTF81WXdBZXQzbUp6Rlk2cHEzb1NzUlJtQlVhdFpzTzdqTjliWUxiQzVlOThLNktKZUVIY1FUT2N6akJGRjQ3dWlVRi11RjhNMTRRMEw5dWxMaWtnWWI3amVfWlVBYzBjelBCR0tqYWlaemVjUExyRFUyeTNHN2o3dFMwR0hUZXBQYWJaUUczdUdSZ1JVbTh4T0NPemlSRlpB?oc=5",
-   "source": "Syracuse.com",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-13T18:36:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "ee9febba20f1",
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-13T15:26:13Z",
-   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "32293f17b78a",
-   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-   "link": "https://isc.sans.edu/diary/rss/33618",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-13T15:02:32Z",
-   "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach…",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "56a924eb7a65",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-13T06:14:43Z",
-   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as…",
-   "score": 4,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
-   ]
-  },
-  {
-   "id": "30e41c3660af",
-   "title": "Consumer Alert Issued After Smishing Scam Leads to 2.7 Million Won Loss",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUHNHZXZQTWltS1hNV1ZZc0Q1aDhEZ0l6NkdRMnN0eWpKMTM4OXBGS3Y0RnZseGE0RUlIRE94RUdEU3BWMkVZaU9BMnRzQlpkdW5NU0hQSklqQ2o2Mk1JUE1B?oc=5",
-   "source": "재경일보",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-13T05:50:03Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
    ]
   }
  ]
