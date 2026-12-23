@@ -1,45 +1,62 @@
 {
- "date": "2026-12-23",
- "generated": "2026-12-22T23:26:05+00:00",
- "title": "Sec-Pulse brief - Wed 23 Dec",
+ "date": "2026-12-24",
+ "generated": "2026-12-23T23:21:48+00:00",
+ "title": "Sec-Pulse brief - Thu 24 Dec",
  "items": [
   {
-   "id": "abccb1d5f0ad",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "id": "d99de7097230",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
    "source": "The Hacker News",
    "region": "Global",
-   "published": "2026-12-22T02:28:11Z",
-   "score": 15,
+   "published": "2026-12-23T08:06:55Z",
+   "score": 18,
+   "tags": [
+    "Real estate",
+    "Data breach",
+    "Identity",
+    "Edge devices",
+    "SaaS / cloud"
+   ],
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way…"
+  },
+  {
+   "id": "9a35b8d8d09e",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "source": "Microsoft Security Blog",
+   "region": "Global",
+   "published": "2026-12-23T03:35:12Z",
+   "score": 16,
    "tags": [
     "Real estate",
     "Microsoft 365",
     "Identity",
     "Edge devices"
    ],
-   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker…"
+   "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first…"
   },
   {
-   "id": "0c7ee2017ff4",
-   "title": "Golf Australia cyber attack: MiClub identified as entry point in breach affecting more than 4,400 golfers",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTmlCVUVlenpYR1dBNUFQNjF2bHFkN3M5ckdmOUtWTVpsT2RIR1phdU5ydFU5NGdRRDBsZUlVazNCSWJPekhOTzl4SUk4X0c5MFNPOUZaUm9rT3pnYktjcGg3NV9EMVRYd2U1NDFBeXN1TTFabDI2dmotd1ZsSVVhOUlOQktBdXFsdGt3bk0tSHUtWGdyTmNRUnM0dmc3TkpzOFJlV3VTYTNyNjNEend0YnlPa1NqM2ZZbl9WR1MzRV81Q1Q0NS1VQ0tSWW43TUFfMUNLU1hSdmxqTHF2?oc=5",
-   "source": "Australian Golf Digest",
+   "id": "ced231c21a4e",
+   "title": "Scammers impersonating the ASD's ACSC",
+   "link": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
+   "source": "ACSC Alerts",
    "region": "AU",
-   "published": "2026-12-22T07:15:00Z",
-   "score": 13,
+   "published": "2026-12-23T04:33:25Z",
+   "score": 14,
    "tags": [
     "Australia",
-    "Data breach"
+    "Phishing"
    ],
-   "summary": ""
+   "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information."
   },
   {
-   "id": "c19b00366759",
-   "title": "JB Hi-Fi customers caught up in cyber breach impacting hundreds of businesses across Australia",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRVN2WmIxUUNQVVZTUnliRTJhblJvbWF0VDNNejNxbENDNWYyVFJIcW14NmtQZ2tOMXRSWVRjUVBCdl91VzU3T0g4NXQ1SHM1MHRSSHlPN284M3VsV0VQV0drS2FJWnBCb0s4aWxJYU5CMV9lWHBDTVl4U0xVcUt0UEpZSmNXNjhYRHBXZmZ3aHdDZlFQeEg1ZnR5X2FqdVJQcGttbkl3bVVwZDJhU0pkMF9qNHdQQWhtTzlpT0FYY3pDTnF5YU1CTzNuN3NDYzRpbjBkUUtJem9Xc0RZ0gHiAUFVX3lxTE8zdjY0QzdDS1cyQWcyNm1SUUJKNkhUeGx6emdCRjZQTHhPcDdfQUg1bE1hcTdpWDU0b1QzUG4wYnFGdDlqQUhBa1ZfQkRYUzVPMUR5TXZUN3hpRy1hQlFJUDVNTEtnemlmSkNpZDFKSW1xMmpPQnhXYjJzRkpIbVpGLTlmN3NfWjNUd3BQZkV1Yld2aERSMzV6YTBOTzRpVWEtbFJTVEdYTWVvenNQU0dyUUJDUk5oSFhFMEZBVFduUmlhUHctcURiMzVSUXlVYlBjdnZvcDZmTUhkcF9PM0tXTVE?oc=5",
+   "id": "18ff7833a74a",
+   "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWl9RV01vcGwybzh3UHcwZkpDVmU2NjUwbVpVRFVidFg4UWJzXzhFOFVmVHNPMlhEOU9wVlhwVlk4YTZEQVZVeEhxTEd5a3Budkh6azlSSThHV2hfWFhhVDdGTnhTalB2dE1EWExHSmlCbmY3aG9CN3FGc2V2RUQxWG5WVnp1U1plTEg5Q3NUTUcxRXM0YUlHck5uVFpnaTFmaTltRWFpLVdidTZTWGlJTjI1bHBPVUVJYkhWN1V5YU5SU2s5ZktQRzdsc3FWdU8wczVzTTV5YTRUWGvSAeABQVVfeXFMTm45ajYxX3BGZkpJSXNhc0E1LUc0bmZXZmoyUjdlY1JIUnBvZzEtbkFUcTdTWlczLW5Sd0ttZ3BiaEtiaUtoTG1RLVNJVHlBV1FNMEd1ZUkxUndFSU9BVkU3aU1JODBDcWwwSnlzQXpBWENzT1d4OC1sUEVfblU4SXF1UjRkWVp6RDVWTVBNbXFTbmQxQkRlSmE1ckV6S2lnbDl3Zm5Oa1RpY2xEZ2l5bVZodmVad1hoRl9iR1JVTFg5Q2tEX2E4LVZyY2hqcGpJX2w5UWZ2Uzltajh5djhiT0Q?oc=5",
    "source": "7NEWS",
    "region": "AU",
-   "published": "2026-12-22T02:30:32Z",
+   "published": "2026-12-23T06:59:00Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -48,42 +65,26 @@
    "summary": ""
   },
   {
-   "id": "21c8e6d324ff",
-   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTUhzMnVTRUZrMWNvZjZRdDMyeXBmUkxyTWhqSWVJS21uMnNwOHB1QWwyVkZHUk52TjNldm05am4tOTBvcWNXbnJVY1NoTkpoQ0xGNk0weFVGWGxIRmI3R011MG96NTBtOXlOR3E0SmZkc19BNFNNaS1lYzJaU2h4c2s1WVhXVTNnbXFtY293ZnlnZnIzQUR6QUxHRWxjSEZVMG55WmFYbmtPZGk3MndNR3VocmU5YlNDblBrTXJRcjM5NG8wVWZhclZn?oc=5",
-   "source": "The Straits Times",
-   "region": "AU",
-   "published": "2026-12-22T01:57:00Z",
-   "score": 13,
+   "id": "009d39de6b7c",
+   "title": "When the systems go down: Commercial real estate transactions in an era of digital outages and AI-enabled cyber-attacks",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmtNMWVLUEdLMmxBX2QtdW1sQUJVbHpRaGZsZzZsUExkdGJpZ2lDNUpfd09VbC1IbDYwTEY3WWF0RnhlcmxwUmVqNGtXRUxuSUNleE1hVjZIWVpaYzB3SmFaWVd4T3RsVEh3RkZpMVlqX21fSTJBT3h4bUpMWG9zQ0themhMQ2V0RzlBeg?oc=5",
+   "source": "Dentons",
+   "region": "Global",
+   "published": "2026-12-23T20:43:07Z",
+   "score": 10,
    "tags": [
-    "Australia",
-    "SaaS / cloud"
+    "Real estate"
    ],
    "summary": ""
-  },
-  {
-   "id": "4e3d83064b28",
-   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "source": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-22T17:31:20Z",
-   "score": 11,
-   "tags": [
-    "Phishing",
-    "Microsoft 365",
-    "Identity"
-   ],
-   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it…"
   }
  ],
  "stats": {
   "recent": 60,
-  "au": 5,
-  "kev": 2
+  "au": 2,
+  "kev": 4
  },
  "lesson": {
-  "id": "2.2",
-  "title": "Reading scan output and CVSS"
+  "id": "2.3",
+  "title": "Common vulnerability types"
  }
 }
