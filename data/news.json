@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:46:25Z",
+ "generated": "2026-12-24T23:09:05Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": null
   },
   {
@@ -112,29 +112,44 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-24T18:46:25Z",
+   "published": "2026-12-24T23:09:05Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
   },
   {
+   "id": "ffab61f442dd",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-24T20:35:45Z",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "c56c5ab286a0",
-   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
    "source": "The Hacker News",
    "feed": "The Hacker News",
    "region": "Global",
    "published": "2026-12-24T16:02:30Z",
-   "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being…",
-   "score": 5,
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received…",
+   "score": 4,
    "tags": [
-    "Data breach",
-    "AI threats"
+    "Actively exploited"
    ],
    "why": [
-    "Data breach",
-    "AI threats"
+    "Actively exploited"
    ]
   },
   {
@@ -224,7 +239,7 @@
    "id": "bc37fcb92764",
    "title": "Kaliti Hacked: Homebuyers' Data Exposed",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVTFHamdJVU5maFRDb0FmMk9mUXJtb2VzaEhoSVNNejdOQ0JQaTk2d2NzQlZPQWR0MzI5ZGpKSlVpUkVLbW9MX2xtLXBwRTBBZjZTbkw0eEVTMW54RkI4UmZzZm1nTS1PVDFrWEgxNVlGMmZpOUxKdDQwUmg4aTd5Nm02S1JyUExEbjdqWmhiUUNwSms4R2FVNE80Q29ONnFKcGN2Uw?oc=5",
-   "source": "French Breaches",
+   "source": "FrenchBreaches",
    "feed": "Real estate cyber news",
    "region": "Global",
    "published": "2026-12-24T13:44:00Z",
@@ -337,13 +352,13 @@
    ]
   },
   {
-   "id": "6022ed2056d0",
+   "id": "93c5cb365776",
    "title": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM01oUnpQNUZBZWdWMUhIdjJLQXY4RTNwUGY5UnpxalIweVEyU1d1TDVuUm9ZcWY0Vk5QZGkzVWlwdmU1OHdYM2w5NWR4MkRQN2RBemZEN3dVVGNCaU8xZWJCSm12ODdUcmZqTGZCTnc2Z3JKc3pYUDFoR09iS1drczhNQ3h1ckxVamtzZkprZHZYQzhxcXlYZzZGaUhidEZ1TVV6V2FiNlZ4T1dnOHBvQWNjNTh0cG1FT2s4?oc=5",
-   "source": "meadowlakeNOW",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamNjX0ZxQmtNZGlJTEIxNGJkNmNEc0V4N0FGZUd5XzBjTDc0cHl0QzlkeUZFZXJfNmcxSjRQSjNCbzJ3SUt6dzNEck95TnVUQzQtRHFhUmYwSExmeUVJbGpXVjBQUXYycURheFdKNWNBNGdKOTZPQnJGWFp1cm1sMXAwdmY0bzVfVHhCZ3BIOFRta0NfRkVjYWhuSXE5cWJ5ZGxndWt6UlhWbzVaeWR1bUY2ck05Zw?oc=5",
+   "source": "CFJC Today Kamloops",
    "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-12-24T09:56:46Z",
+   "published": "2026-12-24T09:56:47Z",
    "summary": "",
    "score": 7,
    "tags": [
@@ -356,6 +371,10 @@
     {
      "source": "Medicine Hat News",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2thYW03TlNId2Y4WVhJbzlyZGR6TGhyQnIxUzU0WUVCYUt2dEw0UDZ6cVc2TXl5LTlyMmZxRy1reThNU1hLZUFpdkNSVTNJZ2pkNS1PTlVvRUtZaEhjTEM4blgydnItUmRTY3QyOU5MSkVhNHBhNkhhYThVV1dvR1d5TkFkYnVZaENyZG15QzZCcE5maG4zc0ZWaTgwUWtqdUxEZGI3dTJVTXpxRmM3ZEVQUDJJbF9GakliUTVja2RHWkp2b2YwLUJKRjFoUWVFeXNSaWJKMA?oc=5"
+    },
+    {
+     "source": "meadowlakeNOW",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM01oUnpQNUZBZWdWMUhIdjJLQXY4RTNwUGY5UnpxalIweVEyU1d1TDVuUm9ZcWY0Vk5QZGkzVWlwdmU1OHdYM2w5NWR4MkRQN2RBemZEN3dVVGNCaU8xZWJCSm12ODdUcmZqTGZCTnc2Z3JKc3pYUDFoR09iS1drczhNQ3h1ckxVamtzZkprZHZYQzhxcXlYZzZGaUhidEZ1TVV6V2FiNlZ4T1dnOHBvQWNjNTh0cG1FT2s4?oc=5"
     }
    ]
   },
@@ -1200,6 +1219,18 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
     }
    ]
   },
@@ -2331,37 +2362,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "dfc95b7439e7",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-21T18:53:31Z",
-   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer…",
-   "score": 10,
-   "tags": [
-    "Microsoft 365",
-    "Identity",
-    "Edge devices"
-   ],
-   "why": [
-    "Microsoft 365",
-    "Identity",
-    "Edge devices"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-    }
    ]
   },
   {
