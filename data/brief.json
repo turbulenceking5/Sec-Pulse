@@ -1,62 +1,29 @@
 {
- "date": "2026-12-24",
- "generated": "2026-12-23T23:21:48+00:00",
- "title": "Sec-Pulse brief - Thu 24 Dec",
+ "date": "2026-12-25",
+ "generated": "2026-12-24T23:09:13+00:00",
+ "title": "Sec-Pulse brief - Fri 25 Dec",
  "items": [
   {
-   "id": "d99de7097230",
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "source": "The Hacker News",
+   "id": "bc37fcb92764",
+   "title": "Kaliti Hacked: Homebuyers' Data Exposed",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVTFHamdJVU5maFRDb0FmMk9mUXJtb2VzaEhoSVNNejdOQ0JQaTk2d2NzQlZPQWR0MzI5ZGpKSlVpUkVLbW9MX2xtLXBwRTBBZjZTbkw0eEVTMW54RkI4UmZzZm1nTS1PVDFrWEgxNVlGMmZpOUxKdDQwUmg4aTd5Nm02S1JyUExEbjdqWmhiUUNwSms4R2FVNE80Q29ONnFKcGN2Uw?oc=5",
+   "source": "FrenchBreaches",
    "region": "Global",
-   "published": "2026-12-23T08:06:55Z",
-   "score": 18,
-   "tags": [
-    "Real estate",
-    "Data breach",
-    "Identity",
-    "Edge devices",
-    "SaaS / cloud"
-   ],
-   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way…"
-  },
-  {
-   "id": "9a35b8d8d09e",
-   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-   "source": "Microsoft Security Blog",
-   "region": "Global",
-   "published": "2026-12-23T03:35:12Z",
-   "score": 16,
-   "tags": [
-    "Real estate",
-    "Microsoft 365",
-    "Identity",
-    "Edge devices"
-   ],
-   "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first…"
-  },
-  {
-   "id": "ced231c21a4e",
-   "title": "Scammers impersonating the ASD's ACSC",
-   "link": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
-   "source": "ACSC Alerts",
-   "region": "AU",
-   "published": "2026-12-23T04:33:25Z",
+   "published": "2026-12-24T13:44:00Z",
    "score": 14,
    "tags": [
-    "Australia",
-    "Phishing"
+    "Real estate",
+    "Data breach"
    ],
-   "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information."
+   "summary": ""
   },
   {
-   "id": "18ff7833a74a",
-   "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWl9RV01vcGwybzh3UHcwZkpDVmU2NjUwbVpVRFVidFg4UWJzXzhFOFVmVHNPMlhEOU9wVlhwVlk4YTZEQVZVeEhxTEd5a3Budkh6azlSSThHV2hfWFhhVDdGTnhTalB2dE1EWExHSmlCbmY3aG9CN3FGc2V2RUQxWG5WVnp1U1plTEg5Q3NUTUcxRXM0YUlHck5uVFpnaTFmaTltRWFpLVdidTZTWGlJTjI1bHBPVUVJYkhWN1V5YU5SU2s5ZktQRzdsc3FWdU8wczVzTTV5YTRUWGvSAeABQVVfeXFMTm45ajYxX3BGZkpJSXNhc0E1LUc0bmZXZmoyUjdlY1JIUnBvZzEtbkFUcTdTWlczLW5Sd0ttZ3BiaEtiaUtoTG1RLVNJVHlBV1FNMEd1ZUkxUndFSU9BVkU3aU1JODBDcWwwSnlzQXpBWENzT1d4OC1sUEVfblU4SXF1UjRkWVp6RDVWTVBNbXFTbmQxQkRlSmE1ckV6S2lnbDl3Zm5Oa1RpY2xEZ2l5bVZodmVad1hoRl9iR1JVTFg5Q2tEX2E4LVZyY2hqcGpJX2w5UWZ2Uzltajh5djhiT0Q?oc=5",
-   "source": "7NEWS",
+   "id": "365e7b1141af",
+   "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjJRRHg5RHVhRmQ3STgwOGN4NE5seGJjNHlNRUUwcG9sSEUySFR3N0hjcDNrMVdzNzdRQzRIbjlIc1ItNlpHZDB5aXFrVWhqeG4tZzJlWkxncmZUbl96Sm0tS25aSW5Qbms2YXZIOFY4QklWNU9mN2Rxa3NYME5pN3plM0c4YmFKcnY0RzhvTzhpR3preUI3NzhEY3JoSWdQN28tVGVyYk91MTI1VlF5VHNHdExMZFU?oc=5",
+   "source": "The Guardian",
    "region": "AU",
-   "published": "2026-12-23T06:59:00Z",
+   "published": "2026-12-24T04:57:00Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -65,12 +32,40 @@
    "summary": ""
   },
   {
+   "id": "8a487ca889fa",
+   "title": "Hanyang Cyber University combines real estate education with AI training",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2ZnSGZ2NlpiZmNueFRBaENNUWY1VzRzVzBwcXM2ME1lV2pjclJGX0tfMUM4SHE3N1J0cTVEd1JsODhJNGJpeGpvZkZ1eHRDQmpoVDhWMkloMWtTNXI3dkIxVFkwUEUtMXZJbThsQWxTenptME9DbUpuU0pCa1JmQtIBlAFBVV95cUxNekdZaWc2YkRTQlBPLWQzdTN0c0xEWGgyd3FvRWpPQXVGd2dqWE9HcXI2LUtrc1U4LUl6dTJIbDdsSkY5NUJPRkFMd0J1UlRXRzdlVTNsaEpKOFFjU1I3T2tzVy1tMmNoRTJuZ1E4QjZCcHc5YUtDalJnSXpjbFV0Rlp4MTJVSFZZN2pjWFJDQ29RekVz?oc=5",
+   "source": "Chosunbiz",
+   "region": "Global",
+   "published": "2026-12-24T07:08:00Z",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "4586c4d4f4e2",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "source": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-24T12:19:04Z",
+   "score": 9,
+   "tags": [
+    "Actively exploited",
+    "Data breach",
+    "Vulnerability"
+   ],
+   "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek ."
+  },
+  {
    "id": "009d39de6b7c",
    "title": "When the systems go down: Commercial real estate transactions in an era of digital outages and AI-enabled cyber-attacks",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmtNMWVLUEdLMmxBX2QtdW1sQUJVbHpRaGZsZzZsUExkdGJpZ2lDNUpfd09VbC1IbDYwTEY3WWF0RnhlcmxwUmVqNGtXRUxuSUNleE1hVjZIWVpaYzB3SmFaWVd4T3RsVEh3RkZpMVlqX21fSTJBT3h4bUpMWG9zQ0themhMQ2V0RzlBeg?oc=5",
    "source": "Dentons",
    "region": "Global",
-   "published": "2026-12-23T20:43:07Z",
+   "published": "2026-12-23T21:56:35Z",
    "score": 10,
    "tags": [
     "Real estate"
@@ -79,12 +74,12 @@
   }
  ],
  "stats": {
-  "recent": 60,
-  "au": 2,
-  "kev": 4
+  "recent": 32,
+  "au": 1,
+  "kev": 0
  },
  "lesson": {
-  "id": "2.3",
-  "title": "Common vulnerability types"
+  "id": "2.4",
+  "title": "Controls, mitigation and risk"
  }
 }
