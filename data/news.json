@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:26:52Z",
+ "generated": "2026-12-24T18:46:25Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,19 +16,19 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
    "name": "ASD / ACSC in the news",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": null
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 51,
+   "count": 49,
    "error": null
   }
  ],
@@ -112,20 +112,238 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-24T10:26:52Z",
+   "published": "2026-12-24T18:46:25Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
   },
   {
-   "id": "bdbb5f157fac",
-   "title": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2thYW03TlNId2Y4WVhJbzlyZGR6TGhyQnIxUzU0WUVCYUt2dEw0UDZ6cVc2TXl5LTlyMmZxRy1reThNU1hLZUFpdkNSVTNJZ2pkNS1PTlVvRUtZaEhjTEM4blgydnItUmRTY3QyOU5MSkVhNHBhNkhhYThVV1dvR1d5TkFkYnVZaENyZG15QzZCcE5maG4zc0ZWaTgwUWtqdUxEZGI3dTJVTXpxRmM3ZEVQUDJJbF9GakliUTVja2RHWkp2b2YwLUJKRjFoUWVFeXNSaWJKMA?oc=5",
-   "source": "Medicine Hat News",
+   "id": "c56c5ab286a0",
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-24T16:02:30Z",
+   "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being…",
+   "score": 5,
+   "tags": [
+    "Data breach",
+    "AI threats"
+   ],
+   "why": [
+    "Data breach",
+    "AI threats"
+   ]
+  },
+  {
+   "id": "fa02de0bf3ed",
+   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+   "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-24T14:30:00Z",
+   "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "36b882b9de62",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-24T14:09:37Z",
+   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News…",
+   "score": 2,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "85146fb91c01",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-24T14:06:20Z",
+   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea…",
+   "score": 4,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "0bdc250ceaea",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-24T14:00:43Z",
+   "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "score": 6,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "bd6b6eeac872",
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-24T14:00:33Z",
+   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "bc37fcb92764",
+   "title": "Kaliti Hacked: Homebuyers' Data Exposed",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVTFHamdJVU5maFRDb0FmMk9mUXJtb2VzaEhoSVNNejdOQ0JQaTk2d2NzQlZPQWR0MzI5ZGpKSlVpUkVLbW9MX2xtLXBwRTBBZjZTbkw0eEVTMW54RkI4UmZzZm1nTS1PVDFrWEgxNVlGMmZpOUxKdDQwUmg4aTd5Nm02S1JyUExEbjdqWmhiUUNwSms4R2FVNE80Q29ONnFKcGN2Uw?oc=5",
+   "source": "French Breaches",
    "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-12-24T09:56:05Z",
+   "published": "2026-12-24T13:44:00Z",
+   "summary": "",
+   "score": 14,
+   "tags": [
+    "Real estate",
+    "Data breach"
+   ],
+   "why": [
+    "Real estate",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a6c398fd2238",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-24T13:02:50Z",
+   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "score": 5,
+   "tags": [
+    "Actively exploited"
+   ],
+   "why": [
+    "Actively exploited"
+   ]
+  },
+  {
+   "id": "b43b7dbabbc0",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-24T12:34:14Z",
+   "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+   "score": 5,
+   "tags": [
+    "Actively exploited"
+   ],
+   "why": [
+    "Actively exploited"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    }
+   ]
+  },
+  {
+   "id": "d701f336a61a",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-24T12:25:47Z",
+   "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "4586c4d4f4e2",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-24T12:19:04Z",
+   "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+   "score": 9,
+   "tags": [
+    "Actively exploited",
+    "Data breach",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Data breach",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "d46863fba7ac",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-24T10:50:25Z",
+   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "score": 2,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    }
+   ]
+  },
+  {
+   "id": "6022ed2056d0",
+   "title": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM01oUnpQNUZBZWdWMUhIdjJLQXY4RTNwUGY5UnpxalIweVEyU1d1TDVuUm9ZcWY0Vk5QZGkzVWlwdmU1OHdYM2w5NWR4MkRQN2RBemZEN3dVVGNCaU8xZWJCSm12ODdUcmZqTGZCTnc2Z3JKc3pYUDFoR09iS1drczhNQ3h1ckxVamtzZkprZHZYQzhxcXlYZzZGaUhidEZ1TVV6V2FiNlZ4T1dnOHBvQWNjNTh0cG1FT2s4?oc=5",
+   "source": "meadowlakeNOW",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-24T09:56:46Z",
    "summary": "",
    "score": 7,
    "tags": [
@@ -133,6 +351,12 @@
    ],
    "why": [
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Medicine Hat News",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2thYW03TlNId2Y4WVhJbzlyZGR6TGhyQnIxUzU0WUVCYUt2dEw0UDZ6cVc2TXl5LTlyMmZxRy1reThNU1hLZUFpdkNSVTNJZ2pkNS1PTlVvRUtZaEhjTEM4blgydnItUmRTY3QyOU5MSkVhNHBhNkhhYThVV1dvR1d5TkFkYnVZaENyZG15QzZCcE5maG4zc0ZWaTgwUWtqdUxEZGI3dTJVTXpxRmM3ZEVQUDJJbF9GakliUTVja2RHWkp2b2YwLUJKRjFoUWVFeXNSaWJKMA?oc=5"
+    }
    ]
   },
   {
@@ -159,7 +383,7 @@
      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
     }
    ],
-   "epss": 0.005
+   "epss": 0.0053
   },
   {
    "id": "5d6d007f96a1",
@@ -227,36 +451,6 @@
    ]
   },
   {
-   "id": "380b317eaf55",
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-24T06:32:03Z",
-   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read,…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "c3b19866b4e3",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-24T05:48:28Z",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -…",
-   "score": 5,
-   "tags": [
-    "Actively exploited"
-   ],
-   "why": [
-    "Actively exploited"
-   ]
-  },
-  {
    "id": "365e7b1141af",
    "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjJRRHg5RHVhRmQ3STgwOGN4NE5seGJjNHlNRUUwcG9sSEUySFR3N0hjcDNrMVdzNzdRQzRIbjlIc1ItNlpHZDB5aXFrVWhqeG4tZzJlWkxncmZUbl96Sm0tS25aSW5Qbms2YXZIOFY4QklWNU9mN2Rxa3NYME5pN3plM0c4YmFKcnY0RzhvTzhpR3preUI3NzhEY3JoSWdQN28tVGVyYk91MTI1VlF5VHNHdExMZFU?oc=5",
@@ -280,6 +474,19 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUdFUFd3eVlOd2hMSWw1SUp5ZWxzYUF3eTNNak1XRTkzeVRJNnFWV2p4M1lFNUdmUGJxLTA2X19TcjVmVzdtNFVOVXhaNjJlcUhrUkhuTTJfNjUxd080Mm1OcU1PRG5KbkFNamJxQW9YaUhkQ0Z0WlhzZjFYTm1sZnRxNjdvWnVhbWVPOEU3azlaRHJMQkluYg?oc=5"
     }
    ]
+  },
+  {
+   "id": "330d95eb94a7",
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+   "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-23T22:51:14Z",
+   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+   "score": 0,
+   "tags": [],
+   "why": []
   },
   {
    "id": "a6dd26e2925d",
@@ -399,6 +606,19 @@
      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
     }
    ]
+  },
+  {
+   "id": "b2ee2c5edb0a",
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-23T18:49:38Z",
+   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+   "score": 0,
+   "tags": [],
+   "why": []
   },
   {
    "id": "c14f20ea4642",
@@ -1032,7 +1252,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0046
+   "epss": 0.0087
   },
   {
    "id": "5cbba082294e",
@@ -1052,7 +1272,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0082
+   "epss": 0.014
   },
   {
    "id": "2a20004da432",
@@ -1072,7 +1292,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.2641
+   "epss": 0.7463
   },
   {
    "id": "8ff3fb6a3268",
@@ -1092,7 +1312,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0076
+   "epss": 0.0117
   },
   {
    "id": "39db7c2adc0e",
@@ -3972,7 +4192,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0169
+   "epss": 0.113
   },
   {
    "id": "f23de44869f1",
@@ -5251,7 +5471,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.7592,
+   "epss": 0.7191,
    "also": [
     {
      "source": "SecurityWeek",
@@ -5399,7 +5619,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0169
+   "epss": 0.113
   },
   {
    "id": "549ea2e5d4c9",
@@ -5590,7 +5810,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0061
+   "epss": 0.0063
   },
   {
    "id": "d48dfdfb3e97",
@@ -6192,7 +6412,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.7592
+   "epss": 0.7191
   },
   {
    "id": "d4855f4b064e",
@@ -7072,237 +7292,6 @@
    ],
    "why": [
     "Ransomware"
-   ]
-  },
-  {
-   "id": "c6540ec126c0",
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-15T11:14:19Z",
-   "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-   "score": 4,
-   "tags": [
-    "Australia"
-   ],
-   "why": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "62a49de440a9",
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-15T11:00:00Z",
-   "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone…",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "8a136bc71d88",
-   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-15T09:54:27Z",
-   "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "97523fa24044",
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-15T09:27:30Z",
-   "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated…",
-   "score": 7,
-   "tags": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "why": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "epss": 0.9984,
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
-    },
-    {
-     "source": "Microsoft Security Blog",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
-    },
-    {
-     "source": "ACSC Alerts",
-     "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework"
-    },
-    {
-     "source": "Cyber.gov.au",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmpLRVIxUHl0WnpDTjZXazdEWGFNeXI1ZnVzbTJKZmpjU0xIcWFzNG5mYjluWGZDVlFYMmlpdk1kUzNoYXpicktmQk1pekpOc3lNZ215WkJPaFJLVUc0SDc4THh2QTR2dkhUMGszVnRqMkIyaDd6akFCbmNPMnJ5UXA2WTN1OFU?oc=5"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
-    }
-   ]
-  },
-  {
-   "id": "b45df9eb9880",
-   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-15T08:47:51Z",
-   "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "c3ab90fb3a92",
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-15T08:46:42Z",
-   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them,…",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "0d9b87f7da1c",
-   "title": "‘Major incident’: NSW Police and Legal Aid confirm data breaches on websites",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaFFuRWJlRnBTVUhyQUdyUV9IZGFjbzEyZEZpb3Z5VUY3b3BKcUhHUzFjN2k1ZHJmdnhpV21lNmN4SEpoMERSUTJyTHp3OFNHUlp3QUVyUFBTbE1xV0hyc256c29LTUVYRkxwX3JGZ3lYWWt0dDdENVJUaTVvb1ZtVVk3RS16WXJmMlp0cTdRdHBtcy1WSUFHaWR6VmNYRk9IMXVpeW5oN0FSYjQ5T3NsWFcxSTVSSnBZN193aUhrLTJJM3hpYjdlZk1Eb0dZd2EtaTcxRVBsVnhWeWRiZ2hDc2x2c0RkZm9sOEdpZW5jYm9IWWF6VWdj0gH8AUFVX3lxTE1XSkJtNE8xQVZpWFVhT01aVzFaV2hUV2EwWmx5VzN6MVItVFZfTDV2X3ktb3F6XzcwZV9QN21kRTRKOHhKRW1SbDg4YldmejRweGhfT0Q4Y3J5SnNhYjRzYkFZMmV3OEZDbjVKYmlCN0NxMk04UVlYb3hILTNvdHpjXzA2TFh0UnVjUlNGT2ctSEJLRkFWRU5CYWZFU2VOX0d5YXdrbGdPUndrZGR3M3p3MjB6dnhXOFF1T3FZbjRMYmJacEp4LXZNS0lvWC1aVm9kRUtBLWpHZ0RITlJfX2xHUjViaktjYm1GTWZjSnNQWEdPSzQtazZYY0JGSg?oc=5",
-   "source": "News24",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-15T08:00:26Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "c5bd04e3d0a0",
-   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-   "link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-15T07:56:38Z",
-   "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "088208b1e502",
-   "title": "NSW Police confirms data breach on force’s website",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSkwwa1c5d01rWDdDOTdaeUZrS1R1QXRreS1NU2lyU2hRMjdPX19mSklIc0VNYmtuTV9OblVFbjJQYmQwMjItOEpINnRTN2hZNlM3WWpreHVEZDR4OHhhMGhMR0hDQm5neUx1MzBTaThGXzIwZ05IQ0dzSkk5SEFxRDNwZGVTc08yamxzRFYzVXNvSVpHU1hxU3RuWUhxUDlHdkFuUU81ckhvajRmMjh0Nm5pbS1VR1FGel93SHZyVmJPZ9IBxwFBVV95cUxQbHlsb21OWUhSQVNhcDNUMUpWQzdaODVtOEdQa1JnRUdfOUp2U2tfM2gyVU5KQ0JIOWowcnVzTHFoNkFKaVFxbnFXUTdGSHZCUU85NEtRRVdVeDEzS3Yza0gyNzFpRFFTc1pDb0FCLXRBSFlXV0JndWZ0OVlLMFA5RU53aUNXdWVYWWJqdFBpcl9uNDBUem5HY0Y5M3U1OG5yTC1hbC1ael9pell1Sm9wNXFzU3Jnbjk1YXFwb2NnQWRMTDRsVUM0?oc=5",
-   "source": "News24",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-15T07:33:11Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "4941ee6ec476",
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-15T07:29:12Z",
-   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "78bc1e7ac4a6",
-   "title": "New York Real Estate Financier Arrested in ₹3,686 Crore Investment Fraud Case",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iQmF1dnBpdzlYVUdHUFVLVVVjZmVWZ3B1NVlRMkpWVFU4aFVmd2o2TFFJX0puaUY0OTRSdjFEekhVZW9zYnBkN2M4QTIzdUZwSll3UERxaGk?oc=5",
-   "source": "The 420.in",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-15T03:53:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "1942fab5e0b7",
-   "title": "Threat (malware, phishing, ransomware, vulnerability, intelligence, malicious actor) | cyber.gov.au",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFV5LU5RYnp0RDZNYjBrdjhJeGprWDllSFlLMDRhQ0J4TWdhODB2V0RweDJJVG5SdFB1Vk54SzBGX3pENFBsTWpOTG5BSllLMVZSSUl0YU5FYUwzanJvem9TOXBUVnhEcFVRSXVna1FBbGc5VUtON2t2WmxJVDVTWlZ0MlJhSFJFSWMtSC1LQXJJSm9VamtQVXdTS3E5LUpNM0h4MlhyR2hOZnQ2QWpaelJPNzBkaXhNeFpURWdB?oc=5",
-   "source": "Cyber.gov.au",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-15T02:41:43Z",
-   "summary": "",
-   "score": 20,
-   "tags": [
-    "Australia",
-    "Phishing",
-    "Ransomware",
-    "Vulnerability"
-   ],
-   "why": [
-    "Australia",
-    "Phishing",
-    "Ransomware",
-    "Vulnerability"
    ]
   }
  ]
