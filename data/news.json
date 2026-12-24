@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:29:32Z",
+ "generated": "2026-12-24T10:26:52Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -21,14 +21,14 @@
   },
   {
    "name": "ASD / ACSC in the news",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 50,
+   "count": 51,
    "error": null
   }
  ],
@@ -112,11 +112,174 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-24T01:29:32Z",
+   "published": "2026-12-24T10:26:52Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "bdbb5f157fac",
+   "title": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2thYW03TlNId2Y4WVhJbzlyZGR6TGhyQnIxUzU0WUVCYUt2dEw0UDZ6cVc2TXl5LTlyMmZxRy1reThNU1hLZUFpdkNSVTNJZ2pkNS1PTlVvRUtZaEhjTEM4blgydnItUmRTY3QyOU5MSkVhNHBhNkhhYThVV1dvR1d5TkFkYnVZaENyZG15QzZCcE5maG4zc0ZWaTgwUWtqdUxEZGI3dTJVTXpxRmM3ZEVQUDJJbF9GakliUTVja2RHWkp2b2YwLUJKRjFoUWVFeXNSaWJKMA?oc=5",
+   "source": "Medicine Hat News",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-24T09:56:05Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "880d98c082a8",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-24T09:49:51Z",
+   "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+   "score": 4,
+   "tags": [
+    "Identity",
+    "Vulnerability"
+   ],
+   "why": [
+    "Identity",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    }
+   ],
+   "epss": 0.005
+  },
+  {
+   "id": "5d6d007f96a1",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-24T09:24:19Z",
+   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "d888781c5acc",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-24T09:24:16Z",
+   "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection…",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.007
+  },
+  {
+   "id": "96e5a290c4bb",
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-24T08:59:53Z",
+   "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+   "score": 3,
+   "tags": [
+    "Edge devices"
+   ],
+   "why": [
+    "Edge devices"
+   ]
+  },
+  {
+   "id": "8a487ca889fa",
+   "title": "Hanyang Cyber University combines real estate education with AI training",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2ZnSGZ2NlpiZmNueFRBaENNUWY1VzRzVzBwcXM2ME1lV2pjclJGX0tfMUM4SHE3N1J0cTVEd1JsODhJNGJpeGpvZkZ1eHRDQmpoVDhWMkloMWtTNXI3dkIxVFkwUEUtMXZJbThsQWxTenptME9DbUpuU0pCa1JmQtIBlAFBVV95cUxNekdZaWc2YkRTQlBPLWQzdTN0c0xEWGgyd3FvRWpPQXVGd2dqWE9HcXI2LUtrc1U4LUl6dTJIbDdsSkY5NUJPRkFMd0J1UlRXRzdlVTNsaEpKOFFjU1I3T2tzVy1tMmNoRTJuZ1E4QjZCcHc5YUtDalJnSXpjbFV0Rlp4MTJVSFZZN2pjWFJDQ29RekVz?oc=5",
+   "source": "Chosunbiz",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-24T07:08:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "380b317eaf55",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-24T06:32:03Z",
+   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read,…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "c3b19866b4e3",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-24T05:48:28Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -…",
+   "score": 5,
+   "tags": [
+    "Actively exploited"
+   ],
+   "why": [
+    "Actively exploited"
+   ]
+  },
+  {
+   "id": "365e7b1141af",
+   "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjJRRHg5RHVhRmQ3STgwOGN4NE5seGJjNHlNRUUwcG9sSEUySFR3N0hjcDNrMVdzNzdRQzRIbjlIc1ItNlpHZDB5aXFrVWhqeG4tZzJlWkxncmZUbl96Sm0tS25aSW5Qbms2YXZIOFY4QklWNU9mN2Rxa3NYME5pN3plM0c4YmFKcnY0RzhvTzhpR3preUI3NzhEY3JoSWdQN28tVGVyYk91MTI1VlF5VHNHdExMZFU?oc=5",
+   "source": "The Guardian",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-24T04:57:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "www.dukagjini.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUdFUFd3eVlOd2hMSWw1SUp5ZWxzYUF3eTNNak1XRTkzeVRJNnFWV2p4M1lFNUdmUGJxLTA2X19TcjVmVzdtNFVOVXhaNjJlcUhrUkhuTTJfNjUxd080Mm1OcU1PRG5KbkFNamJxQW9YaUhkQ0Z0WlhzZjFYTm1sZnRxNjdvWnVhbWVPOEU3azlaRHJMQkluYg?oc=5"
+    }
+   ]
   },
   {
    "id": "a6dd26e2925d",
@@ -130,6 +293,23 @@
    "score": 1,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "009d39de6b7c",
+   "title": "When the systems go down: Commercial real estate transactions in an era of digital outages and AI-enabled cyber-attacks",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmtNMWVLUEdLMmxBX2QtdW1sQUJVbHpRaGZsZzZsUExkdGJpZ2lDNUpfd09VbC1IbDYwTEY3WWF0RnhlcmxwUmVqNGtXRUxuSUNleE1hVjZIWVpaYzB3SmFaWVd4T3RsVEh3RkZpMVlqX21fSTJBT3h4bUpMWG9zQ0themhMQ2V0RzlBeg?oc=5",
+   "source": "Dentons",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-23T21:56:35Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
   },
   {
    "id": "213f4ab6d70f",
@@ -148,23 +328,6 @@
    "why": [
     "Data breach",
     "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "009d39de6b7c",
-   "title": "When the systems go down: Commercial real estate transactions in an era of digital outages and AI-enabled cyber-attacks",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmtNMWVLUEdLMmxBX2QtdW1sQUJVbHpRaGZsZzZsUExkdGJpZ2lDNUpfd09VbC1IbDYwTEY3WWF0RnhlcmxwUmVqNGtXRUxuSUNleE1hVjZIWVpaYzB3SmFaWVd4T3RsVEh3RkZpMVlqX21fSTJBT3h4bUpMWG9zQ0themhMQ2V0RzlBeg?oc=5",
-   "source": "Dentons",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-23T20:43:07Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
    ]
   },
   {
@@ -229,6 +392,12 @@
    ],
    "why": [
     "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+    }
    ]
   },
   {
@@ -300,26 +469,6 @@
    "why": [
     "Identity"
    ]
-  },
-  {
-   "id": "280c9be8135b",
-   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-23T16:09:00Z",
-   "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations…",
-   "score": 4,
-   "tags": [
-    "Identity",
-    "Vulnerability"
-   ],
-   "why": [
-    "Identity",
-    "Vulnerability"
-   ],
-   "epss": 0.005
   },
   {
    "id": "def381b68415",
@@ -397,6 +546,25 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "03c71509b90c",
+   "title": "Australia blames 'criminal syndicates' as Fidelity confirms a breach",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRzFBalpKZkotSXVEbF9YWjk1T2VPUEhtVmU3VjJUY3huczVFS1hRSGtKQ3F0LVFMRGJVcS1Va3RYaVBHSDFGZkNXclpyR1A3UmFwYU90dEhJelRiQjlGNnJibm5IQkc0SzZMNklSVERadmZtMFpZWTM3dlk4ZjcyMmwwY1pva18zRlQ4TFd3?oc=5",
+   "source": "The Next Web",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-23T13:44:27Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
   },
   {
    "id": "09d44830e466",
@@ -537,6 +705,25 @@
    ]
   },
   {
+   "id": "d4b7e7c996af",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-23T09:34:17Z",
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "score": 6,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ]
+  },
+  {
    "id": "38749b4077a4",
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
    "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
@@ -660,25 +847,6 @@
    ]
   },
   {
-   "id": "18ff7833a74a",
-   "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWl9RV01vcGwybzh3UHcwZkpDVmU2NjUwbVpVRFVidFg4UWJzXzhFOFVmVHNPMlhEOU9wVlhwVlk4YTZEQVZVeEhxTEd5a3Budkh6azlSSThHV2hfWFhhVDdGTnhTalB2dE1EWExHSmlCbmY3aG9CN3FGc2V2RUQxWG5WVnp1U1plTEg5Q3NUTUcxRXM0YUlHck5uVFpnaTFmaTltRWFpLVdidTZTWGlJTjI1bHBPVUVJYkhWN1V5YU5SU2s5ZktQRzdsc3FWdU8wczVzTTV5YTRUWGvSAeABQVVfeXFMTm45ajYxX3BGZkpJSXNhc0E1LUc0bmZXZmoyUjdlY1JIUnBvZzEtbkFUcTdTWlczLW5Sd0ttZ3BiaEtiaUtoTG1RLVNJVHlBV1FNMEd1ZUkxUndFSU9BVkU3aU1JODBDcWwwSnlzQXpBWENzT1d4OC1sUEVfblU4SXF1UjRkWVp6RDVWTVBNbXFTbmQxQkRlSmE1ckV6S2lnbDl3Zm5Oa1RpY2xEZ2l5bVZodmVad1hoRl9iR1JVTFg5Q2tEX2E4LVZyY2hqcGpJX2w5UWZ2Uzltajh5djhiT0Q?oc=5",
-   "source": "7NEWS",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-23T06:59:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
    "id": "8e0376cbfef9",
    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
    "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
@@ -745,6 +913,25 @@
     "Data breach"
    ],
    "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "18ff7833a74a",
+   "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWl9RV01vcGwybzh3UHcwZkpDVmU2NjUwbVpVRFVidFg4UWJzXzhFOFVmVHNPMlhEOU9wVlhwVlk4YTZEQVZVeEhxTEd5a3Budkh6azlSSThHV2hfWFhhVDdGTnhTalB2dE1EWExHSmlCbmY3aG9CN3FGc2V2RUQxWG5WVnp1U1plTEg5Q3NUTUcxRXM0YUlHck5uVFpnaTFmaTltRWFpLVdidTZTWGlJTjI1bHBPVUVJYkhWN1V5YU5SU2s5ZktQRzdsc3FWdU8wczVzTTV5YTRUWGvSAeABQVVfeXFMTm45ajYxX3BGZkpJSXNhc0E1LUc0bmZXZmoyUjdlY1JIUnBvZzEtbkFUcTdTWlczLW5Sd0ttZ3BiaEtiaUtoTG1RLVNJVHlBV1FNMEd1ZUkxUndFSU9BVkU3aU1JODBDcWwwSnlzQXpBWENzT1d4OC1sUEVfblU4SXF1UjRkWVp6RDVWTVBNbXFTbmQxQkRlSmE1ckV6S2lnbDl3Zm5Oa1RpY2xEZ2l5bVZodmVad1hoRl9iR1JVTFg5Q2tEX2E4LVZyY2hqcGpJX2w5UWZ2Uzltajh5djhiT0Q?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-23T04:51:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
     "Data breach"
    ]
   },
@@ -1168,9 +1355,9 @@
    ]
   },
   {
-   "id": "c5ec0464847c",
+   "id": "e840194f1a30",
    "title": "Glenview Ex-Attorney Convicted In Real Estate Investment Scam",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHJ1UFpqc1dYX3ItUUhVQTg2TlRBOThacHFUcWJ1TklLM1NxWm1IQ3JuaWl4SVhvaEhoenQ2VnJxNlhzOGVReURvdTBNRXVSTnlUQmpDMFN6UGZsdDFhekRybzVMWkZXYkVwZktmLU9sX0JxLTZpSmlVN3EtRW4wTXZtMkZPbWc5U1N2TUpVNEpaOTRrMkZmMkVR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHJ1UFpqc1dYX3ItUUhVQTg2TlRBOThacHFUcWJ1TklLM1NxWm1IQ3JuaWl4SVhvaEhoenQ2VnJxNlhzOGVReURvdTBNRXVSTnlUQmpDMFN6UGZsdDFhekRybzVMWkZXYkVwZktmLU9sX0JxLTZpSmlVN3EtRW4wTXZtMkZPbWc5U1N2TUpVNEpaOTRrMkZmMkVR0gGvAUFVX3lxTE53Q0lRLXhrV09qOXNMeTZfNnczeE90RDNxb2lUSURiNmM5VE4zMTdJM2hNWlVCbXNCV0kyb0VhWGd4MmJnREpheWYwZnV5ZjQzN1lQdWQ4c0ZPNGIzQmVVekR4djVZWjdGenM5YlNQUzQtLThIMGdtS1h3c0IxMmM5RjJMOHlJbzg1Qkc1S1FmZHd5c0tEZjVSSGlzSW10Q3A1RDVraEJtODNhcWwwSk0?oc=5",
    "source": "Patch",
    "feed": "Real estate cyber news",
    "region": "Global",
@@ -7116,188 +7303,6 @@
     "Phishing",
     "Ransomware",
     "Vulnerability"
-   ]
-  },
-  {
-   "id": "0719894727bc",
-   "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-   "link": "https://isc.sans.edu/diary/rss/33624",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-15T02:00:03Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "6f70c6caf2e6",
-   "title": "Opportunities for AI in cyber defence",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcURjUllaLXFMdF9PUklnRUVORUdTRkZFazlGdk95QzJjZkppRlNBclQ0NG1oT2xlNUtQSXh2bXpZTWp2RXYzWmpHSFV5NFVfTHlaaENJcmZsUnJlMkY3SDZob19rbG1jOVZJOE1nak9RYjZldTZCWEw5WlR5dDRqa2NybnI5YzY2ZFY2ZXREcmtaV0FmXzczbGRrRm5zYTI3VDJVMjJmNA?oc=5",
-   "source": "Cyber.gov.au",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-15T01:53:44Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "Australia"
-   ],
-   "why": []
-  },
-  {
-   "id": "15e1ef6055d6",
-   "title": "Australia Post data breach raises concerns for retailers",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1h2c09Bc0psbi1tRTBRaFBjOUFqclZGblZIMU9XTTVkRVhYWU9CVzlscklOamNXdTEtU19qWFJ0aldIQXUzMTl5VjktNV9ud0ZxdWsxeElYSjFXQ0dSOXlzYjVzSXFWUHNJUGhPYmFFVlc4M0lNazZFazhINXFFSW91ZmJDelJaOXdYSTlGanpzN1Rydjg0MEZmdWNNUjlLaUc4Sjl3?oc=5",
-   "source": "Jeweller Magazine",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-15T01:23:07Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "400e1ff3e5ed",
-   "title": "Adelaide real estate scam: Buyer almost loses $30k, agency loses $80k",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNel9Dak5uNFBiXzd0anNKaktUMUlHT2kxX1FXeTNaaktwNEJzN1Mycjl1QUtJUHVsUUswelZZeTRHU25BanZvcC03VHRqbGlyaEZHVHFzaHNjOEJpbnd2TXlmUmpNTm5KZFhUX0lrVjE3Z1VKUVNDVndTb0lxMExvdkpOVWtyaWtBZWk5Z1FzLUNWN0tMakZkRjk5dEJrNUppajNJ?oc=5",
-   "source": "Real Estate",
-   "feed": "Real estate cyber news",
-   "region": "AU",
-   "published": "2026-12-15T00:03:21Z",
-   "summary": "",
-   "score": 17,
-   "tags": [
-    "Real estate",
-    "Australia"
-   ],
-   "why": [
-    "Real estate",
-    "Australia"
-   ]
-  },
-  {
-   "id": "f5158196084b",
-   "title": "CVE-2026-142119: ONLYOFFICE Workspace — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-15T00:00:00Z",
-   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote… CISA remediation due 2026-12-18.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.3409
-  },
-  {
-   "id": "135baa98ecaf",
-   "title": "CVE-2026-123903: Broadcom VMware vCenter Server — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-15T00:00:00Z",
-   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged… CISA remediation due 2026-12-18.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.8605
-  },
-  {
-   "id": "c7754dc74a77",
-   "title": "Bunnings confirms further data breach affecting Kiwi customers",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTU1Uc1Z1ZzRMcnZZV0twOV94ZlNzVzFjVFR1cmR2ZFBKeHBHeUR4Z3Z0Vm96bHJSdVk2YlVUNm51R3htbTA1Zzh3UmxRdWFpVk9DMVJQN3JEd1k3TUJjZEcxdkVDZFo0UXg4Q3h3cG5nbml3RU9GSlVzM3BKSmY1aHQ4Rmk5V2xmcVZrT1U1UnNKdThZMy0xbUdzbV9MT3c?oc=5",
-   "source": "1News",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-14T23:33:02Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "7NEWS",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEp5ek8wTDAyX3FOTTRDZGVrSFV5OUpXVWtoTW5FM243bDg1SFc1Qk1aaTJfd01wVnZjTGlTc0YzVGd5eWNmWGdTVFhuai1hQkx4TUF6OVN4Q0tMN1hFRmtSeGlwUXJWbUQydFZEZVlJc2dOVTY0VXo5c2hqZDZFOUEtdVNSYVZGTnc1b3FPd1VWRWgyODBsSG9sM0l6MFltLUtkRE1tazBpZUJKMWJWc0RwRnJvU3NOSk8wQkJtUk8tR056T08zSDVQVzUyU2vSAdQBQVVfeXFMTXhlU1IyMEQtVkVFR3lrVGhEcjdqNmQ1M0ZWTGptVTFZZGl4SjlFa2wxNEMxNVAtZC1jcnJTekFpYTBMd0dSeXd6ajVUNDhNUEdqT2Jkc21oNHhBNFRNX0M4Skp2Q0EtUmdpeTdwUmNOTk1Ma1NxVDNVQlk5Vkw4V0RuczJ4UXNMZXJPQWlJS1AyRjE0aG5icTlqY3E2TG80WVEtbXk2SFRKeUU0R2twWlBKaTlLNUpfVEdtU3NScFpQOHF5dFFCSXc2ejZ4UEVXN0JTVFA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "e9cf0cba0ea1",
-   "title": "Sensitive health information accessed in another Australian data breach",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRkRpa2JnT01HV2RxQXJKcWxEc1ZfaUFNa1U3SXVMaGV3a1o1N2RTMWxXNXNZTE5PdERQT3pBUm81VU50SWpYdUdhWlgwV1BZTFFVcDJ4VER5YUxrZVJUX2xQbDJWU0dGT01icWlUdUJKN2RYSmI4LTNUMU1xVVlHQnFUNjBSbkxfQ3AwQg?oc=5",
-   "source": "Daily Mail",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-14T22:42:48Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "6cecefca5d0b",
-   "title": "Controls - December 2026 - Australian Cyber Security Centre",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2l3RTlsdVJ3Q3ktRmV4akJHcE9QODlPREJER3NnU292TEVOYVh0UW9GcU9nVVROUVA1WHJtaUk0a1ZxRjdYUXdQS2V1ZWp4a3FFVnE0dVFKcnRFVWptWkx3aUNNVEZ4YXhKNXI4S3hKV1UzTTNSbkpFS0h3RFpIOUJ0VGJrdzc4T1JMN0xoTG9YOFFENFdKTVZkeXdKZlZXS3p0dXJxTXVjXzRmV21NMw?oc=5",
-   "source": "Cyber.gov.au",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-14T22:38:32Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Australia"
-   ],
-   "why": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "1b776928d35f",
-   "title": "Spokane Colleges take systems offline following Monday morning breach",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnJXWkpNZVVSdlpjdC1seXRIOGlzYTdnYW5odUtyV2NrX212QkZOdzZXaWp1Vl9lRUFxaGh2eVYtQ280SmMxVTQxb2tmRE9tNVlpNFB2eHNOTlpNYjVFUVBaUUQyeE5UTXM4YjBZaGJxbTlCd0x5S3lRSHlYc1E5aFNGRC1Pb2tfVXZCWDVFSDlqaU4weC13M28tWDlsdw?oc=5",
-   "source": "The Spokesman-Review",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-14T22:04:00Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
    ]
   }
  ]
