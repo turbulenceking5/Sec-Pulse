@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:38:57Z",
+ "generated": "2026-12-25T18:44:32Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,7 +16,7 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
@@ -45,9 +45,9 @@
   },
   {
    "name": "iTnews Security",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 1,
+   "error": null
   },
   {
    "name": "CISA KEV",
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 49,
+   "count": 48,
    "error": null
   }
  ],
@@ -112,11 +112,144 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-25T10:38:57Z",
+   "published": "2026-12-25T18:44:32Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "e24ba72ff7ed",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-25T18:28:52Z",
+   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian…",
+   "score": 3,
+   "tags": [
+    "Edge devices"
+   ],
+   "why": [
+    "Edge devices"
+   ]
+  },
+  {
+   "id": "89c144aa7398",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-25T17:19:21Z",
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds…",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "f099e70494b5",
+   "title": "Nexity: customer data leak after Kaliti hack",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN3JNVlZxc2UtNVBKRzRJUzNnU3IydzJCZHVJV21XZHliSGFoam85WWprRnB3VmZ5T2U2MW9mUl9Qbk4xMjBrMFNFUDlWaXpPNnhOVWhmNjFxd1Zrb01Jank0YVAxSzM0bnh6ZkRadzZvQ2hKYWluRkpqX1VNMGF5ejI1RmZHM2h4WEZZcUhmODJrQkZNX3ZBOEI3RmNFMmV6VWp3enkteVlXZw?oc=5",
+   "source": "FrenchBreaches",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-25T17:17:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e0673355fb32",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-25T15:53:47Z",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "4a3ad37d1c0f",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-25T15:21:32Z",
+   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "score": 0,
+   "tags": [],
+   "why": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    }
+   ]
+  },
+  {
+   "id": "be3ffb03e2ea",
+   "title": "Ahmedabad Father-Son Duo Booked For Rs 96.50 Lakh Real Estate Investment Fraud",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWGtxVnlKODJCOXM2V1FpU3hMTnczOG5KLW5zRzhDVFVMa1d2OFZJbDRobXBoYUFYUHFteWpqSnJkU2V1UzBKUEZCVmhwN05sNFhhV0xZSUhNcXlUXzVEQTBDOHJ1QWNoZjhTaEg0TEdjZDdFR1RJXzRZVFEzZkhoYm9JbU1rU0xWVGhZUmhHbllCTkVnTGpmZ2JfR2luY2ZNRk1sN1lzN3M5VTNCREp6dTAxNXFaNF9pZE5BU3U0WXQyenlI?oc=5",
+   "source": "News Mobile",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-25T12:46:03Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ],
+   "also": [
+    {
+     "source": "Gujarat Samachar",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSzNJR3ZiWlZ1SW9nTGRRNUhVUE04T0hXSTFnT1BVMU42eGV0a2c1eEZKaHB1d2VNQ3VFbUdBbXYyNFBpdnJfa19Bd1RjWUhYTVk5VENDS25UalVPcmZHckNnLUxwUVl6Q2pLM0lTcTZxY04teEpyN2xLdGd2WFl4UGY0eFVmbzUzRTNKTnNYWlFNVExkRGdtZmE1T3hrODdkSFI4aTg2ZERNT0o0NmF0cFJRcmFuZmtFYVM5MmY0dENsYzhGVF8ySm9CUWpQWl9LZG05SmpKRXNKSnBTNTBNQXZIQUxFU1RHQ0JuN1lrZmdtaTBPT1NRcnRn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d40cf565d754",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-25T12:33:46Z",
+   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on…",
+   "score": 0,
+   "tags": [],
+   "why": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    }
+   ]
   },
   {
    "id": "cde9df20e81e",
@@ -130,6 +263,40 @@
    "score": 1,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "ae09608f5ff7",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-25T10:01:01Z",
+   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its…",
+   "score": 3,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "97f72a19083b",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-25T09:15:38Z",
+   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
   },
   {
    "id": "7c882282404a",
@@ -147,7 +314,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0089
+   "epss": 0.0113
   },
   {
    "id": "352d4106f9cb",
@@ -165,19 +332,6 @@
    "why": [
     "Data breach"
    ]
-  },
-  {
-   "id": "ed64ef5091a0",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-25T05:46:28Z",
-   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security…",
-   "score": 0,
-   "tags": [],
-   "why": []
   },
   {
    "id": "58f00e959706",
@@ -407,29 +561,6 @@
    ]
   },
   {
-   "id": "d46863fba7ac",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-24T10:50:25Z",
-   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-   "score": 2,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
-    }
-   ]
-  },
-  {
    "id": "93c5cb365776",
    "title": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamNjX0ZxQmtNZGlJTEIxNGJkNmNEc0V4N0FGZUd5XzBjTDc0cHl0QzlkeUZFZXJfNmcxSjRQSjNCbzJ3SUt6dzNEck95TnVUQzQtRHFhUmYwSExmeUVJbGpXVjBQUXYycURheFdKNWNBNGdKOTZPQnJGWFp1cm1sMXAwdmY0bzVfVHhCZ3BIOFRta0NfRkVjYWhuSXE5cWJ5ZGxndWt6UlhWbzVaeWR1bUY2ck05Zw?oc=5",
@@ -480,7 +611,7 @@
      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
     }
    ],
-   "epss": 0.0053
+   "epss": 0.0883
   },
   {
    "id": "5d6d007f96a1",
@@ -511,7 +642,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.007
+   "epss": 0.0081
   },
   {
    "id": "96e5a290c4bb",
@@ -1328,7 +1459,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.1767
+   "epss": 0.1771
   },
   {
    "id": "7e57e0a631b6",
@@ -1361,7 +1492,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0087
+   "epss": 0.0114
   },
   {
    "id": "5cbba082294e",
@@ -1381,7 +1512,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.014
+   "epss": 0.0162
   },
   {
    "id": "2a20004da432",
@@ -1401,7 +1532,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.7463
+   "epss": 0.8246
   },
   {
    "id": "8ff3fb6a3268",
@@ -1421,7 +1552,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0117
+   "epss": 0.013
   },
   {
    "id": "39db7c2adc0e",
@@ -2156,7 +2287,7 @@
     "Actively exploited",
     "Vulnerability"
    ],
-   "epss": 0.0057,
+   "epss": 0.0184,
    "also": [
     {
      "source": "SecurityWeek",
@@ -2313,7 +2444,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0284
+   "epss": 0.0313
   },
   {
    "id": "02695a13cdad",
@@ -2333,7 +2464,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0057
+   "epss": 0.0184
   },
   {
    "id": "cf3c713a18ac",
@@ -4399,7 +4530,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0284
+   "epss": 0.0313
   },
   {
    "id": "7ad7d1ad5b67",
@@ -5677,7 +5808,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0278
+   "epss": 0.0726
   },
   {
    "id": "b31336a0b80f",
@@ -6143,7 +6274,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0119
+   "epss": 0.1129
   },
   {
    "id": "55f7efff6057",
@@ -6512,7 +6643,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0985
+   "epss": 0.1547
   },
   {
    "id": "4838910f9160",
@@ -6636,7 +6767,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.013
+   "epss": 0.0129
   },
   {
    "id": "bb4f55c437f4",
@@ -7163,123 +7294,6 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
     }
-   ]
-  },
-  {
-   "id": "b5ee0d0d921d",
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-15T15:01:11Z",
-   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships.…",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
-   ]
-  },
-  {
-   "id": "16cdedc1bf5d",
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-15T14:27:17Z",
-   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "a4359fabca1b",
-   "title": "Australia is suffering a massive wave of cybersecurity breaches. Here are some of the most significant.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeGVQVzd2TzYta3JHN0RvQ3JobG5VQlBXRnVXOW5TNEdta1dJMDVmT0ZOSS1LaEl2ZURPV0RHWkI4aHVtR2tseG9JM3BhMncyZ1NIdU1wMUhmYnFfRVZVUzJIOFc3NmRfaUcwU20wWTRVQ3lqV3NUaDN2UFpOMl8zS2luMUZZSjM0Qmg0ZDdFZExJYWM?oc=5",
-   "source": "Mashable",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-15T14:11:52Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "690619d9124c",
-   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-   "link": "https://isc.sans.edu/diary/rss/33626",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-15T13:33:19Z",
-   "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
-   "score": 3,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "7b41a388b859",
-   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-   "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-15T13:24:51Z",
-   "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .",
-   "score": 8,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "5ace6f632b7e",
-   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-   "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-15T13:19:29Z",
-   "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "d1fe99877d8e",
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-15T12:40:00Z",
-   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an…",
-   "score": 5,
-   "tags": [
-    "Phishing",
-    "Identity"
-   ],
-   "why": [
-    "Phishing",
-    "Identity"
    ]
   }
  ]
