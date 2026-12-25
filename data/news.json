@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T18:44:32Z",
+ "generated": "2026-12-25T23:06:33Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 4,
+   "count": 2,
    "error": null
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -112,8 +112,21 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-25T18:44:32Z",
+   "published": "2026-12-25T23:06:33Z",
    "summary": "",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "c160a64b505c",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-25T22:10:54Z",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026…",
    "score": 0,
    "tags": [],
    "why": []
@@ -170,6 +183,23 @@
    ]
   },
   {
+   "id": "bc422abb302a",
+   "title": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNDBuU2pMNk9KUzh2QVFVOV9XQzhNbXZNZkZGejluT2hib241WDZCVXhGUXpKTTlrRVMxUXAydWNfZWcxcmVwOHgwSkFTYThQeHhrT01LeUhTMUZYREtpd3NONVlLNGd5bkZQQWFVdl8xVG9MbHF0YTBrV0dRMU11cUZzbjhGMkk5UE9mWUo2NlowRU5L?oc=5",
+   "source": "Yahoo Finance Australia",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-25T16:26:28Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "e0673355fb32",
    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -212,7 +242,7 @@
    "source": "News Mobile",
    "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-12-25T12:46:03Z",
+   "published": "2026-12-25T13:00:57Z",
    "summary": "",
    "score": 10,
    "tags": [
@@ -2167,7 +2197,18 @@
    "why": [
     "Actively exploited",
     "Vulnerability"
-   ]
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+    }
+   ],
+   "epss": 0.0184
   },
   {
    "id": "506eef2f3ff9",
@@ -2267,32 +2308,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "faf1780da4d8",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-22T02:39:40Z",
-   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a…",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "epss": 0.0184,
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
-    }
    ]
   },
   {
@@ -7268,33 +7283,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "af19ba0e8c96",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-15T16:00:30Z",
-   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-   "score": 7,
-   "tags": [
-    "Data breach",
-    "Identity",
-    "Vulnerability"
-   ],
-   "why": [
-    "Data breach",
-    "Identity",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
-    }
-   ]
   }
  ]
 }
