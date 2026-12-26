@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T23:06:33Z",
+ "generated": "2026-12-26T01:13:12Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,13 +22,13 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 2,
+   "count": 4,
    "error": null
   },
   {
@@ -45,9 +45,9 @@
   },
   {
    "name": "iTnews Security",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "CISA KEV",
@@ -112,7 +112,7 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-25T23:06:33Z",
+   "published": "2026-12-26T01:13:12Z",
    "summary": "",
    "score": 0,
    "tags": [],
@@ -377,6 +377,25 @@
     "Data breach"
    ],
    "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "3f69c864c6c6",
+   "title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcnRXcjZ6SUg4TmtqRUlVa0tmcmt5R0Z5V3VYWGhUTWdtX2Z4ektPWkY5X3hNTjFjeVJKNDlVejZkZ1YxNVdFRG1hRnNsZ2t3X2ZxUldFMHlzdm54Nzd3aV9hVnV0aVN6djdYOWpwc0x6a0wxLUw4aTVIczBXdVZSMHdrZHFZSnBWcEtwN2FmQ2s2UDJGMS1ONjVHODBSU2hZUlQzTjJ3UlRRcElwbHV1UHI2bDJtNWFDVFloeVVMQWQtZWM0d0FGeDNNcXhoSVRkSUxlRzNORlRJMVdJc2Z5T2tJTFpkZw?oc=5",
+   "source": "The Guardian",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-24T22:38:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
     "Data breach"
    ]
   },
@@ -730,6 +749,10 @@
     {
      "source": "www.dukagjini.com",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUdFUFd3eVlOd2hMSWw1SUp5ZWxzYUF3eTNNak1XRTkzeVRJNnFWV2p4M1lFNUdmUGJxLTA2X19TcjVmVzdtNFVOVXhaNjJlcUhrUkhuTTJfNjUxd080Mm1OcU1PRG5KbkFNamJxQW9YaUhkQ0Z0WlhzZjFYTm1sZnRxNjdvWnVhbWVPOEU3azlaRHJMQkluYg?oc=5"
+    },
+    {
+     "source": "www.mojkraj.hr",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXo4Q09aX3VQTTQ4cjBGRHptUFVzeXBDOHlRcEhadWUtclZwdXpzUEN5VWxxNkRkMXBnRDJzc1RYUVBxMFlTU0kxUzNscUVoV2o4ZVBSUnhCVWl0R1VJY0MxZ0tZYnNHd28yU0pRSFRJU1p6bFpzZ0lvbE90SWR1RVNjMTk3Rll2NTgzVkJlTnhQcmFSMEoyTm51Q1ZIRktOblg4UzRIU2hhOEE?oc=5"
     }
    ]
   },
@@ -1056,6 +1079,35 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "65040ad4ad2c",
+   "title": "Anthony Albanese leads National Cabinet drive to strengthen Australia's cyber defences and protect supply chains",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaVpVM3ZzQ2ozMEppbGR2NTFCT0owTmFibl9HY0NiektkVEs1OW5zNEJqYmpQWVM2UGNNLWxLaHFTUFFjWnZHM052Y3pLamZ5ajJqM242NDlhV3d0aEdqSEFiVUYwd0RuYnFFWHdtUEgtNWZzM2ZlSWJKSVYyZXdvaTB5Z0VDbF9kXzBrS2FhZjRNWXlzaGhFUEJTNnVGRHRhWmNrSHcyZHJVdmphUjc1aTk1T051OGVRQ0lRcWx6c3ZqMUw5OHJrYU5lbnRhWm8wUGhSSzlkOA?oc=5",
+   "source": "www.labourhome.co.uk",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-23T12:32:40Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Australia",
+    "SaaS / cloud"
+   ],
+   "also": [
+    {
+     "source": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTUhzMnVTRUZrMWNvZjZRdDMyeXBmUkxyTWhqSWVJS21uMnNwOHB1QWwyVkZHUk52TjNldm05am4tOTBvcWNXbnJVY1NoTkpoQ0xGNk0weFVGWGxIRmI3R011MG96NTBtOXlOR3E0SmZkc19BNFNNaS1lYzJaU2h4c2s1WVhXVTNnbXFtY293ZnlnZnIzQUR6QUxHRWxjSEZVMG55WmFYbmtPZGk3MndNR3VocmU5YlNDblBrTXJRcjM5NG8wVWZhclZn?oc=5"
+    },
+    {
+     "source": "Internazionale",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX1kwNk9ScEVwakNBTUZ1V2R4R1A2MFVfTUQ5Q296S19mTXBsLU52TVVyRFpnZG9jUmF2ZUg1OWR0UzYzeFktSWllM1RrMkZHV2VXQTJJdjhHSzBKNVNNYTIzQkw0dGE3WmU0a3ZtZUwxS2dMRkU3eFVtWTM2MHJPRmQ1YXZHOUxUMTBMdlpZUncwNnBnQUNDaV9lbGRwOWdGYXZJazZRWWJJcUlZY3J4VVNNTnE0N1hHMnlUcmg3MHR0d3Vidm13UzM3cG5Tdm9yV0RMT0p5VQ?oc=5"
+    }
+   ]
   },
   {
    "id": "56c3806de4bc",
@@ -2207,8 +2259,7 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
     }
-   ],
-   "epss": 0.0184
+   ]
   },
   {
    "id": "506eef2f3ff9",
@@ -2396,31 +2447,6 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
-    }
-   ]
-  },
-  {
-   "id": "21c8e6d324ff",
-   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTUhzMnVTRUZrMWNvZjZRdDMyeXBmUkxyTWhqSWVJS21uMnNwOHB1QWwyVkZHUk52TjNldm05am4tOTBvcWNXbnJVY1NoTkpoQ0xGNk0weFVGWGxIRmI3R011MG96NTBtOXlOR3E0SmZkc19BNFNNaS1lYzJaU2h4c2s1WVhXVTNnbXFtY293ZnlnZnIzQUR6QUxHRWxjSEZVMG55WmFYbmtPZGk3MndNR3VocmU5YlNDblBrTXJRcjM5NG8wVWZhclZn?oc=5",
-   "source": "The Straits Times",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-22T01:57:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Australia",
-    "SaaS / cloud"
-   ],
-   "also": [
-    {
-     "source": "Internazionale",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX1kwNk9ScEVwakNBTUZ1V2R4R1A2MFVfTUQ5Q296S19mTXBsLU52TVVyRFpnZG9jUmF2ZUg1OWR0UzYzeFktSWllM1RrMkZHV2VXQTJJdjhHSzBKNVNNYTIzQkw0dGE3WmU0a3ZtZUwxS2dMRkU3eFVtWTM2MHJPRmQ1YXZHOUxUMTBMdlpZUncwNnBnQUNDaV9lbGRwOWdGYXZJazZRWWJJcUlZY3J4VVNNTnE0N1hHMnlUcmg3MHR0d3Vidm13UzM3cG5Tdm9yV0RMT0p5VQ?oc=5"
     }
    ]
   },
@@ -7270,19 +7296,6 @@
     "Phishing",
     "Microsoft 365"
    ]
-  },
-  {
-   "id": "5276f906dc4f",
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-15T16:10:25Z",
-   "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it…",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
