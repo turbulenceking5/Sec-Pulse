@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T21:53:25Z",
+ "generated": "2026-12-26T22:13:29Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -34,7 +34,7 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": null
   },
   {
@@ -112,11 +112,28 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-26T21:53:25Z",
+   "published": "2026-12-26T22:13:29Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "d02515e8c79f",
+   "title": "Tel Aviv protests turn violent as rioters breach police barriers",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXFGcU9veEpNNmxEVEhaS0ZiXzZ1cC1MNVdTQVRPUmgxUlJuNjJKRWRreU5pNXkwb0UzWkFleHZuRWNyYm4xb3p5RXJRSDltWFhUR211MTFNUmRqcVdYTk9rSTRTVzdEY0MzWk5mUV9SdXR1QUZhZGp4dm13UU5BR1dJN1cxVXlWZ0c3V3EyeEdqS0lMdl9KQXZNZnhaQQ?oc=5",
+   "source": "The Spokesman-Review",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-26T20:53:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "ada30f1d438a",
@@ -7294,23 +7311,6 @@
    ],
    "why": [
     "Real estate"
-   ]
-  },
-  {
-   "id": "44d51d4265d8",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-15T20:00:03Z",
-   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "score": 3,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
    ]
   }
  ]
