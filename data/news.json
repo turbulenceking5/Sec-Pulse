@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:04:44Z",
+ "generated": "2026-12-26T17:41:16Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,20 +28,20 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
    "name": "Real estate cyber news",
-   "ok": true,
-   "count": 7,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "OAIC / Privacy news",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "iTnews Security",
@@ -70,7 +70,7 @@
   {
    "name": "Krebs on Security",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -112,11 +112,58 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-26T10:04:44Z",
+   "published": "2026-12-26T17:41:16Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "ada30f1d438a",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-26T16:49:38Z",
+   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "17a9de14ad22",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-26T15:32:34Z",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "a4d4eb392296",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-26T14:31:40Z",
+   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
   },
   {
    "id": "9ffba771c388",
@@ -181,6 +228,31 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "20914dacd7cb",
+   "title": "Electrolux Australia Hit By Cyberattack, Five Appliance Websites Compromised As Earlier Ransomware Claims Emerge",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmNRcFFRSHY2eFBTaDg2NEVvLUw2TDVBT01oc04yUU1FeWV5TVV5Rkhua09vY0FxMnV6cUJfZHRaMWtKckRGbDkwamJrVXVrTWM5TEwyNHhkMWEzNHNjQTAzbHJpcXhfc0dMZ2RxTGZjb2M1bjRfWkVhTWd4cWxDUG9wamVnaGN0SXdYUmZBaEQyY0VyVVVFejJjWWNBbDNFZFJkTkxMRW9HaVJZNWVuNFVzdmwtZ0t4X2RGV1ZQbk1WOE1waURFU3Z4eUN3QlNIcmZFckdEdnZ5OGs?oc=5",
+   "source": "channelnews.com.au",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-25T21:59:18Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Ransomware"
+   ],
+   "why": [
+    "Australia",
+    "Ransomware"
+   ],
+   "also": [
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcnRXcjZ6SUg4TmtqRUlVa0tmcmt5R0Z5V3VYWGhUTWdtX2Z4ektPWkY5X3hNTjFjeVJKNDlVejZkZ1YxNVdFRG1hRnNsZ2t3X2ZxUldFMHlzdm54Nzd3aV9hVnV0aVN6djdYOWpwc0x6a0wxLUw4aTVIczBXdVZSMHdrZHFZSnBWcEtwN2FmQ2s2UDJGMS1ONjVHODBSU2hZUlQzTjJ3UlRRcElwbHV1UHI2bDJtNWFDVFloeVVMQWQtZWM0d0FGeDNNcXhoSVRkSUxlRzNORlRJMVdJc2Z5T2tJTFpkZw?oc=5"
+    }
+   ]
   },
   {
    "id": "e24ba72ff7ed",
@@ -395,7 +467,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0113
+   "epss": 0.0153
   },
   {
    "id": "352d4106f9cb",
@@ -428,25 +500,6 @@
     "Data breach"
    ],
    "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "3f69c864c6c6",
-   "title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcnRXcjZ6SUg4TmtqRUlVa0tmcmt5R0Z5V3VYWGhUTWdtX2Z4ektPWkY5X3hNTjFjeVJKNDlVejZkZ1YxNVdFRG1hRnNsZ2t3X2ZxUldFMHlzdm54Nzd3aV9hVnV0aVN6djdYOWpwc0x6a0wxLUw4aTVIczBXdVZSMHdrZHFZSnBWcEtwN2FmQ2s2UDJGMS1ONjVHODBSU2hZUlQzTjJ3UlRRcElwbHV1UHI2bDJtNWFDVFloeVVMQWQtZWM0d0FGeDNNcXhoSVRkSUxlRzNORlRJMVdJc2Z5T2tJTFpkZw?oc=5",
-   "source": "The Guardian",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-24T22:38:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
     "Data breach"
    ]
   },
@@ -2540,7 +2593,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0313
+   "epss": 0.0333
   },
   {
    "id": "02695a13cdad",
@@ -4497,7 +4550,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.113
+   "epss": 0.2396
   },
   {
    "id": "f23de44869f1",
@@ -4626,7 +4679,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0313
+   "epss": 0.0333
   },
   {
    "id": "7ad7d1ad5b67",
@@ -4775,7 +4828,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.01
+   "epss": 0.0092
   },
   {
    "id": "79661c01de94",
@@ -4795,7 +4848,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0346
+   "epss": 0.0317
   },
   {
    "id": "a228ddf7f386",
@@ -4855,7 +4908,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0316
+   "epss": 0.0556
   },
   {
    "id": "557b52738726",
@@ -4875,7 +4928,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0149
+   "epss": 0.0163
   },
   {
    "id": "c07c7ad7a3f6",
@@ -5776,7 +5829,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.7191,
+   "epss": 0.7819,
    "also": [
     {
      "source": "SecurityWeek",
@@ -5924,7 +5977,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.113
+   "epss": 0.2396
   },
   {
    "id": "549ea2e5d4c9",
@@ -6717,7 +6770,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.7191
+   "epss": 0.7819
   },
   {
    "id": "d4855f4b064e",
@@ -6783,7 +6836,7 @@
     "Identity",
     "Vulnerability"
    ],
-   "epss": 0.2001
+   "epss": 0.8011
   },
   {
    "id": "2a02a15b304f",
@@ -6883,7 +6936,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.997
+   "epss": 0.9903
   },
   {
    "id": "5427cf537344",
@@ -6963,7 +7016,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.2579
+   "epss": 0.2887
   },
   {
    "id": "3d7fd68f46cc",
@@ -7063,7 +7116,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0445
+   "epss": 0.0502
   },
   {
    "id": "499025077024",
@@ -7103,7 +7156,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.2781
+   "epss": 0.3546
   },
   {
    "id": "54f4c34892ca",
@@ -7252,53 +7305,6 @@
    ],
    "why": [
     "Identity"
-   ]
-  },
-  {
-   "id": "84dc40921549",
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "source": "Microsoft Security Blog",
-   "feed": "Microsoft Security Blog",
-   "region": "Global",
-   "published": "2026-12-15T19:15:00Z",
-   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts…",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "6c61da19378c",
-   "title": "‘No plan B’: Cyber attack exposes food supply chain fragilities",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFFJZTMxX2JIRU14NzFyU2Y1aW9vc0pNYnBQeFNEaDRLdmhhOWJhdkRZcENNa3gwV0FEeDVMNkpXeXZRYnpNdFZRWVpnT0FOWlJDckswd0RrNmJCMDU5bnM4bURtRjdMUDZhWXBLemFzdU1ZMlMwbDFYU2k5TFdUekhtWGYzTEdpc29hY3FNQ1FLakZhaXZIVVo0Yi03UUlWQ1BjaW5WeDNuajhtVUpsRllSQmk0b2dqazVmN2xVQjVuYmI3LU9pbElLVmZ5dnJwOWJUbWl3anpERGt4V19GcTE4MEFpM2xJQmZva0l4S3dOZDNoWHFwaWgtSQ?oc=5",
-   "source": "The Weekly Times",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-15T18:02:42Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "7a0e6cce6bf1",
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-15T17:26:33Z",
-   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
-   "score": 3,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
    ]
   }
  ]
