@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-26T01:13:12Z",
+ "generated": "2026-12-26T10:04:44Z",
  "sources": [
   {
    "name": "ACSC Alerts",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 9,
+   "count": 7,
    "error": null
   },
   {
@@ -45,9 +45,9 @@
   },
   {
    "name": "iTnews Security",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 1,
+   "error": null
   },
   {
    "name": "CISA KEV",
@@ -112,11 +112,62 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-26T01:13:12Z",
+   "published": "2026-12-26T10:04:44Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "9ffba771c388",
+   "title": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMjYwek8wX1VlMDFnVVltTzJOeno4WmF6aXdWVTl4N1ZwckZ4ZzJrX2lESFpYcmlHcktweVRNa0lZMnplM0hpRTBEMHo3X2pSTmdSbndRb2RVNlV4VnFST0xiZFFnVkc2TENPeFI4WEpHSHZlUmZYSE55OVg1VGtRWjRCY28xQmQtcjJuTGxQNHpQVE1kNnZ1ampLejVRUkRYazRQT0VJS0M?oc=5",
+   "source": "The Boston Globe",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-26T09:43:45Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "b9394972bca7",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-26T08:47:44Z",
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain…",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "90da9cebf1c7",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-26T06:46:11Z",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November…",
+   "score": 4,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
+   ]
   },
   {
    "id": "c160a64b505c",
@@ -610,33 +661,6 @@
    ]
   },
   {
-   "id": "93c5cb365776",
-   "title": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamNjX0ZxQmtNZGlJTEIxNGJkNmNEc0V4N0FGZUd5XzBjTDc0cHl0QzlkeUZFZXJfNmcxSjRQSjNCbzJ3SUt6dzNEck95TnVUQzQtRHFhUmYwSExmeUVJbGpXVjBQUXYycURheFdKNWNBNGdKOTZPQnJGWFp1cm1sMXAwdmY0bzVfVHhCZ3BIOFRta0NfRkVjYWhuSXE5cWJ5ZGxndWt6UlhWbzVaeWR1bUY2ck05Zw?oc=5",
-   "source": "CFJC Today Kamloops",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-24T09:56:47Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Medicine Hat News",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2thYW03TlNId2Y4WVhJbzlyZGR6TGhyQnIxUzU0WUVCYUt2dEw0UDZ6cVc2TXl5LTlyMmZxRy1reThNU1hLZUFpdkNSVTNJZ2pkNS1PTlVvRUtZaEhjTEM4blgydnItUmRTY3QyOU5MSkVhNHBhNkhhYThVV1dvR1d5TkFkYnVZaENyZG15QzZCcE5maG4zc0ZWaTgwUWtqdUxEZGI3dTJVTXpxRmM3ZEVQUDJJbF9GakliUTVja2RHWkp2b2YwLUJKRjFoUWVFeXNSaWJKMA?oc=5"
-    },
-    {
-     "source": "meadowlakeNOW",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM01oUnpQNUZBZWdWMUhIdjJLQXY4RTNwUGY5UnpxalIweVEyU1d1TDVuUm9ZcWY0Vk5QZGkzVWlwdmU1OHdYM2w5NWR4MkRQN2RBemZEN3dVVGNCaU8xZWJCSm12ODdUcmZqTGZCTnc2Z3JKc3pYUDFoR09iS1drczhNQ3h1ckxVamtzZkprZHZYQzhxcXlYZzZGaUhidEZ1TVV6V2FiNlZ4T1dnOHBvQWNjNTh0cG1FT2s4?oc=5"
-    }
-   ]
-  },
-  {
    "id": "880d98c082a8",
    "title": "MongoDB warns of critical flaw enabling admin password resets",
    "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
@@ -661,6 +685,37 @@
     }
    ],
    "epss": 0.0883
+  },
+  {
+   "id": "56ac04e5d64c",
+   "title": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUxGOGJPYjNzMWRQR3JWUkotWXZqSU8zR0NYTmVkLUN2TXZOa3RJcHVlVVA5WVV4cHBwU3JQdFoxcGRubnU4MXRrTWF3aVIxRGpBblh4amdhLWgzZ05zb001eEo5WEpqeTRkeEpGdldSZmVWdWpaYjFiam94Z1pCaHFOWGZHd3ZubmZtWU0zWVVWWUZ3eXJYa1lYdG9jU1BCY1lFLWU2TlAzWkpUMUd1RWQzT0lyQQ?oc=5",
+   "source": "iNFOnews.ca",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-24T09:49:04Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Medicine Hat News",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2thYW03TlNId2Y4WVhJbzlyZGR6TGhyQnIxUzU0WUVCYUt2dEw0UDZ6cVc2TXl5LTlyMmZxRy1reThNU1hLZUFpdkNSVTNJZ2pkNS1PTlVvRUtZaEhjTEM4blgydnItUmRTY3QyOU5MSkVhNHBhNkhhYThVV1dvR1d5TkFkYnVZaENyZG15QzZCcE5maG4zc0ZWaTgwUWtqdUxEZGI3dTJVTXpxRmM3ZEVQUDJJbF9GakliUTVja2RHWkp2b2YwLUJKRjFoUWVFeXNSaWJKMA?oc=5"
+    },
+    {
+     "source": "meadowlakeNOW",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM01oUnpQNUZBZWdWMUhIdjJLQXY4RTNwUGY5UnpxalIweVEyU1d1TDVuUm9ZcWY0Vk5QZGkzVWlwdmU1OHdYM2w5NWR4MkRQN2RBemZEN3dVVGNCaU8xZWJCSm12ODdUcmZqTGZCTnc2Z3JKc3pYUDFoR09iS1drczhNQ3h1ckxVamtzZkprZHZYQzhxcXlYZzZGaUhidEZ1TVV6V2FiNlZ4T1dnOHBvQWNjNTh0cG1FT2s4?oc=5"
+    },
+    {
+     "source": "CFJC Today Kamloops",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamNjX0ZxQmtNZGlJTEIxNGJkNmNEc0V4N0FGZUd5XzBjTDc0cHl0QzlkeUZFZXJfNmcxSjRQSjNCbzJ3SUt6dzNEck95TnVUQzQtRHFhUmYwSExmeUVJbGpXVjBQUXYycURheFdKNWNBNGdKOTZPQnJGWFp1cm1sMXAwdmY0bzVfVHhCZ3BIOFRta0NfRkVjYWhuSXE5cWJ5ZGxndWt6UlhWbzVaeWR1bUY2ck05Zw?oc=5"
+    }
+   ]
   },
   {
    "id": "5d6d007f96a1",
@@ -1087,7 +1142,7 @@
    "source": "www.labourhome.co.uk",
    "feed": "ASD / ACSC in the news",
    "region": "AU",
-   "published": "2026-12-23T12:32:40Z",
+   "published": "2026-12-23T12:32:34Z",
    "summary": "",
    "score": 13,
    "tags": [
@@ -7244,57 +7299,6 @@
    ],
    "why": [
     "Phishing"
-   ]
-  },
-  {
-   "id": "5e88928fac88",
-   "title": "Aurascape Raises $55 Million in Series B Funding",
-   "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-15T16:32:56Z",
-   "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "9381a719dcc6",
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-15T16:22:43Z",
-   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and…",
-   "score": 5,
-   "tags": [
-    "Identity",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Identity",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "1e485053084d",
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-15T16:18:25Z",
-   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "score": 8,
-   "tags": [
-    "Phishing",
-    "Microsoft 365"
-   ],
-   "why": [
-    "Phishing",
-    "Microsoft 365"
    ]
   }
  ]
