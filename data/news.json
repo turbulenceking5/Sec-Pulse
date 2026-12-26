@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:41:16Z",
+ "generated": "2026-12-26T21:53:25Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -33,15 +33,15 @@
   },
   {
    "name": "Real estate cyber news",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4,
+   "error": null
   },
   {
    "name": "OAIC / Privacy news",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1,
+   "error": null
   },
   {
    "name": "iTnews Security",
@@ -112,7 +112,7 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-26T17:41:16Z",
+   "published": "2026-12-26T21:53:25Z",
    "summary": "",
    "score": 0,
    "tags": [],
@@ -166,20 +166,26 @@
    ]
   },
   {
-   "id": "9ffba771c388",
-   "title": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMjYwek8wX1VlMDFnVVltTzJOeno4WmF6aXdWVTl4N1ZwckZ4ZzJrX2lESFpYcmlHcktweVRNa0lZMnplM0hpRTBEMHo3X2pSTmdSbndRb2RVNlV4VnFST0xiZFFnVkc2TENPeFI4WEpHSHZlUmZYSE55OVg1VGtRWjRCY28xQmQtcjJuTGxQNHpQVE1kNnZ1ampLejVRUkRYazRQT0VJS0M?oc=5",
-   "source": "The Boston Globe",
-   "feed": "Real estate cyber news",
+   "id": "0a53bfb1867a",
+   "title": "Supré Data Breach: 32,462 Shoppers’ Cards at Risk",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3JBYXhDYk1GS19TaGExbnpGclpLYVotcEx0ZDhVVlVIQjVsR204a19GZkNsaDV3UWljUFJHRGQyV2xNSHM1ejdodnY4S2ZkbTVYRTRMUm9MblNxckYxNFZuWlM1bjVsZ1N6UEx4Q2dUOGxBLXY5UXBwTDgycm1iNmc0MUV0T1Y3T1A5ZQ?oc=5",
+   "source": "shattered.io",
+   "feed": "OAIC / Privacy news",
    "region": "Global",
-   "published": "2026-12-26T09:43:45Z",
+   "published": "2026-12-26T13:33:42Z",
    "summary": "",
-   "score": 7,
+   "score": 6,
    "tags": [
     "Data breach"
    ],
    "why": [
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    }
    ]
   },
   {
@@ -200,20 +206,20 @@
    ]
   },
   {
-   "id": "90da9cebf1c7",
-   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
+   "id": "9ffba771c388",
+   "title": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMjYwek8wX1VlMDFnVVltTzJOeno4WmF6aXdWVTl4N1ZwckZ4ZzJrX2lESFpYcmlHcktweVRNa0lZMnplM0hpRTBEMHo3X2pSTmdSbndRb2RVNlV4VnFST0xiZFFnVkc2TENPeFI4WEpHSHZlUmZYSE55OVg1VGtRWjRCY28xQmQtcjJuTGxQNHpQVE1kNnZ1ampLejVRUkRYazRQT0VJS0M?oc=5",
+   "source": "The Boston Globe",
+   "feed": "Real estate cyber news",
    "region": "Global",
-   "published": "2026-12-26T06:46:11Z",
-   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November…",
-   "score": 4,
+   "published": "2026-12-26T07:16:00Z",
+   "summary": "",
+   "score": 7,
    "tags": [
-    "Australia"
+    "Data breach"
    ],
    "why": [
-    "Australia"
+    "Data breach"
    ]
   },
   {
