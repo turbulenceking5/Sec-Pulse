@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:13:29Z",
+ "generated": "2026-12-27T05:49:41Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,19 +28,19 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -112,11 +112,79 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-26T22:13:29Z",
+   "published": "2026-12-27T05:49:41Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "8163956c4d96",
+   "title": "Bunnings cyberattack deepens as Electrolux warns of credit card breach",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGQxUWt2WDFiQUNIbVRWWUVNN0R1QS1RVXYwaDA5ekxnR09Oa2FsZmpldVV2OC1faDd0LWZMdUdYanczOFoxMjVKSVRjc3VqM2tET1pDeGtaS09oOXphb1g1cDRQUHB0andfY3Jnbnd0dkdQQTRiNVp5dVpxdFgwZnQ1MXY4U2Y1ZXJkaVhkbm1MeFFKT19tOXBsbGtydTBoOGo3U21FeVo5RTlZWmEzRGxB?oc=5",
+   "source": "Daily Mail",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-27T05:07:26Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "b1c10f2e23e3",
+   "title": "Naver Cloud Breach Affects 200 Clients; Attacker to Face Criminal Complaint",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVVSSm5Fdm45QUhiMU5JamlFV3FKNUJ5eUxLMDhESnVNSm5rcFdmWmlwb0w5TFFtRC1DS1FSdFJQMEdtY3d6dEF5cGUtY0tZSmloZDhLdEZUZ0trQ0ltOFp5cGlUS091dHVacTNNd0hzd1c2bDlCb1VHVmhxbjVSby1iNjY4VmhIaXZxT0t0WlNoRHVVTm8xRE9rUmZyNFU?oc=5",
+   "source": "Seoul Economic Daily",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-27T04:46:57Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "1f0ab9c467fa",
+   "title": "Bunnings Facial Recognition Goes On After 70,000 Breach",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVE9GaTVCUnFxY2dQbHV3bkNOWjBRVUpKaWZvQVdialZ1UUhQdDl2c1ZKYVduSEVPVHdudVN5SnVHWWpoMC1iTmo1eFJreUtCMnpzYWhGNWR5eHQ5amlicjFjSk8zbHV4LUlSZTA2WWI2YVpWX3g3dGp5aTNPNHltX1ZRNA?oc=5",
+   "source": "shattered.io",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-27T04:02:19Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "35ddffa56b70",
+   "title": "Bunnings email raises possibility data breach is larger than first thought",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR01BTElaa2NSY3JhZ3QwbklMWWkzaW9ydGNtRXVTYkt3TkF6ODgtYTFESml6Z25NdG5XSEZDeEdXamNaM3JTR0Y1S05sbjZNLTBIX2Y4NnRyU2J1aVBGOHRPbHdZZmVsbEhvM2JpVEMtVFVMU1Bld0tTU3BhYjh1bGhlRjY0OWJEdnpKN25aY0QwT1hrLUtPTk9GVUEtcnEtR1BvTEozOG4ydlA3Um5oUw?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-27T02:37:11Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "d02515e8c79f",
@@ -128,6 +196,46 @@
    "published": "2026-12-26T20:53:00Z",
    "summary": "",
    "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "7b07d2b5e80c",
+   "title": "Rogers Cyber Attack: What Customer Data May Have Been Exposed and What to Know",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1F5WmsxNWN4SHhTLTNIcUZyUGhGRS1kajBlVEN0RFJVRXBzUHc0cTU4aXZhSFRmRmc0aG5ySEkyY0hLUUZobkJud2RqOU1QRzQtaWQwb1VZWDA1UW5WYzY0SUc1WDJPRXhod0FqQ1ROa0dzLXNkT1FTWFRHSG9xbVRQLUFnQ1A0VkdlZlcwZHgyT2lQRllwXzBpZ0pNWVBqdHNLMkU1MjdLYW0wc01KVlRram9ubmZpNzA3dA?oc=5",
+   "source": "Around Prague",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-26T20:04:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    }
+   ]
+  },
+  {
+   "id": "b2b20c727622",
+   "title": "Iberia confirms data breach, ticket numbers and routes exposed",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlFZNS1VY0RpTERyMEJkbGZneW9GZC1EZEVjVlNraUVCVlBfVnpxWkMyVDA0VUZRZy10UEZyVGVpUWg1Y3dXM08xTEJBVVZwMVF1VkEwa29yQ1V1a3VENWFWRVpxeThTRXRQMVc0dVFFTUlyLVBxN1ItTGpTaVZvOEliVTJ3NXM5TzBtVA?oc=5",
+   "source": "Pasquale Pillitteri",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-26T19:00:17Z",
+   "summary": "",
+   "score": 6,
    "tags": [
     "Data breach"
    ],
@@ -7200,118 +7308,6 @@
     "Vulnerability"
    ],
    "epss": 0.8079
-  },
-  {
-   "id": "8909b3729689",
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-15T22:27:20Z",
-   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-   "score": 3,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "fd16184607fc",
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-15T22:23:42Z",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "0197306210e4",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-15T22:06:45Z",
-   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-   "score": 5,
-   "tags": [
-    "Identity",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Identity",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "3f511570b672",
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-15T21:06:58Z",
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "score": 6,
-   "tags": [
-    "Microsoft 365",
-    "Edge devices"
-   ],
-   "why": [
-    "Microsoft 365",
-    "Edge devices"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
-    }
-   ]
-  },
-  {
-   "id": "6ffc6b38cf17",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-15T20:53:52Z",
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "f4c6fde157a6",
-   "title": "Real estate scam costs victims $225K, Middleton police say",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVTBPajNRVnNmeXpPcW9XTktpZmN0Ym81UlJsMktodXNzdHZPeElBSzVwQ1NMeHE1QndPOV9GbTB4WTZxa3hpUmZrOWZKOUpWWlE4N2UzLUN6ZFJRbzRWUElUeDVWSlh3b2d1TGRzS2pYWnpXQ2dfTW83WUhPaDJNS1N4N0F5MlNLTWdLX3VXMmwzX3QxNElKcV9vbXF3YjZEUUd6UkVxb2UtVEtEb2lhNnhZYjQwWldhRDdKSklfRTVFZ29wdHU2U3ZtN3BmUTl3dTdMMQ?oc=5",
-   "source": "WKOW",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-15T20:49:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
   }
  ]
 }
