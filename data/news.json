@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:23:24Z",
+ "generated": "2026-12-27T14:58:01Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 48,
+   "count": 45,
    "error": null
   }
  ],
@@ -112,7 +112,7 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-27T13:23:24Z",
+   "published": "2026-12-27T14:58:01Z",
    "summary": "",
    "score": 0,
    "tags": [],
@@ -183,6 +183,23 @@
    ]
   },
   {
+   "id": "8bad83cd514c",
+   "title": "Yonsei University apologizes for \"unexpected\" data breach",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YYnJfaHZhQXRObjNUMEY1aTJycWgxWm9Ia01FLXlJVU1TT1M4S196M28yeExfN1ZhaW5LbVl6aVNkcXFnZGhqR09Pcld6VTBmU0E0d2txQURveVV2OUViSGRR?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-27T07:05:04Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "e468ab89f231",
    "title": "Cards leaked in Electrolux hack, Bunnings buyers warned",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9CdnVGOU8xelEtZi1tdHdMTHNRVnFlT2F2TmVhdS0xaWpPZjE1NUtXLWlZbElVcVM5Y2laYXRieGZQR2NmMm1ybldwTHhwV0NMZ1JWV3YzdjhaZnJsb1JuZTNEWWhhcDY4R1RKMjZPa2pQZHRwUGtDWjlLcThvVFBB?oc=5",
@@ -237,6 +254,12 @@
    ],
    "why": [
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc29KUEgyZ1BLbjVsc2tMdFZibGVfY2ZsRlhHVF9hQ1pBSGlPNzF5cWhwN29oR0lDMVZ2YXJteUx6Y2gwZE5rZ3BXZVlGNU8wdENERGhfMXowZ3hJS18xYjJkWFJ3cy1QSzdWcXJvSlVGQ05WTXVyNGl5cHd2aks2N0tSZ1haaGJtWVB0bnNmeW5NdjlVUDJYOHFtM0Z6ZEpvVG5IcWdaVlZqLTExcDBrMQ?oc=5"
+    }
    ]
   },
   {
@@ -7278,26 +7301,6 @@
     "Vulnerability"
    ],
    "epss": 0.1714
-  },
-  {
-   "id": "00ffb54b3673",
-   "title": "CVE-2025-46337: ADOdb ADOdb — ADOdb SQL Injection Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method. CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.016
   }
  ]
 }
