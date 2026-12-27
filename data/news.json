@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:58:01Z",
+ "generated": "2026-12-27T19:49:31Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 8,
+   "count": 10,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 45,
+   "count": 44,
    "error": null
   }
  ],
@@ -112,11 +112,95 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-27T14:58:01Z",
+   "published": "2026-12-27T19:49:31Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "a4a73c60f5ca",
+   "title": "Twimmo: 1.2 million real estate records claimed",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQamIxMWE1ZzRTZ0JBYXdqdjdLUXM4MHVoSW5SQmxMNlNWWlZ4VzhrejNRNDlrbHJ3dmdNVWFyUWVkc1RRN3FfM0NHeFlUU2RHR1RoWkFEWndJVHNPR2hkeEtSZndCNDgycHBjY25FY2p1bFFhdjc4dTJwM0gyWU95WDdiaTdZbEFSLTNGczE4NUN5YmpxWHl3UFRKREVrY2Zpd3VCZEFXNEljOHZTQnc?oc=5",
+   "source": "French Breaches",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-27T17:39:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "7159ae83f9f0",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-27T16:40:59Z",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "5b681e89c940",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-27T15:37:46Z",
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "54721473277f",
+   "title": "Electrolux Australia Online Stores Hit by Hackers, Credit Card Data of About 18,000 Customers Potentially Leaked",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12elp5QzAwSUthclBDSFYzRGM1aHVfQkNJZ2xCbmc5MFI4U0pGNVRtV0Z0U2F6c3hZTFphRWc0NWJhbVA2aVgwSFhNSFdXTzVRaWdLNk5hSmFWcXBJNjdZeXB4ZnZqMWRpQWpTTmp1eEpZLU93R1E?oc=5",
+   "source": "BigGo Finance",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-27T15:05:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdEptZUpIMVczN2Vrb0lvVlpKcjBuQllsXzFSS1Iwc2lXYkFjclZZMEJ1UTVBRVlqVEtLNUJwOXVkYjhxYkc0a2NDNEJpa00xdExtSGJkaGxxU19pSHV4V1hJSkNYV2FVVGJyODdKc25lekJha3U0MzE0a1FlY2xON1ZXeElxWWh0cVR2ZlJVejl0UzEyaWgtRGFqTDlKWGhqdzBTeU1oVUhpZkE0UmRTYmhrQ1hIUVJnOVVFXw?oc=5"
+    },
+    {
+     "source": "Yahoo News Australia",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9CdnVGOU8xelEtZi1tdHdMTHNRVnFlT2F2TmVhdS0xaWpPZjE1NUtXLWlZbElVcVM5Y2laYXRieGZQR2NmMm1ybldwTHhwV0NMZ1JWV3YzdjhaZnJsb1JuZTNEWWhhcDY4R1RKMjZPa2pQZHRwUGtDWjlLcThvVFBB?oc=5"
+    },
+    {
+     "source": "Daily Mail",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGQxUWt2WDFiQUNIbVRWWUVNN0R1QS1RVXYwaDA5ekxnR09Oa2FsZmpldVV2OC1faDd0LWZMdUdYanczOFoxMjVKSVRjc3VqM2tET1pDeGtaS09oOXphb1g1cDRQUHB0andfY3Jnbnd0dkdQQTRiNVp5dVpxdFgwZnQ1MXY4U2Y1ZXJkaVhkbm1MeFFKT19tOXBsbGtydTBoOGo3U21FeVo5RTlZWmEzRGxB?oc=5"
+    }
+   ]
   },
   {
    "id": "06d5eb1365a2",
@@ -128,23 +212,6 @@
    "published": "2026-12-27T10:35:00Z",
    "summary": "",
    "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "88494aa58aae",
-   "title": "Electrolux Data Leak: BeefEater, AEG and Unilux Stores Hit, 18,000 Customers May Be Affected",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdEptZUpIMVczN2Vrb0lvVlpKcjBuQllsXzFSS1Iwc2lXYkFjclZZMEJ1UTVBRVlqVEtLNUJwOXVkYjhxYkc0a2NDNEJpa00xdExtSGJkaGxxU19pSHV4V1hJSkNYV2FVVGJyODdKc25lekJha3U0MzE0a1FlY2xON1ZXeElxWWh0cVR2ZlJVejl0UzEyaWgtRGFqTDlKWGhqdzBTeU1oVUhpZkE0UmRTYmhrQ1hIUVJnOVVFXw?oc=5",
-   "source": "Around Prague",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-27T10:14:30Z",
-   "summary": "",
-   "score": 6,
    "tags": [
     "Data breach"
    ],
@@ -200,13 +267,13 @@
    ]
   },
   {
-   "id": "e468ab89f231",
-   "title": "Cards leaked in Electrolux hack, Bunnings buyers warned",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9CdnVGOU8xelEtZi1tdHdMTHNRVnFlT2F2TmVhdS0xaWpPZjE1NUtXLWlZbElVcVM5Y2laYXRieGZQR2NmMm1ybldwTHhwV0NMZ1JWV3YzdjhaZnJsb1JuZTNEWWhhcDY4R1RKMjZPa2pQZHRwUGtDWjlLcThvVFBB?oc=5",
-   "source": "Yahoo News Australia",
+   "id": "25fc3252837f",
+   "title": "Rogers Data Breach: What Customers in Ontario, New Brunswick and Newfoundland Should Know",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPREN5NHhoSVpJcWJkdWdDZVA4ZlJESFo1TFpZLUxmVHIzTTFxVmdSVzRrZWlSLXRPRHlpM0xGaFNxaWlNMml5TTZMUjBNUUFpbGlIYlVPUnpPVjk4RnJOc3VUYTlkQnFlbHg2ckFHNXk0Y2JGS1lOV3RDUGNfWUlwOEFXWnBmeTZReERiLV9IX3p3ejRhQVBMajRsYjVJb3h4QWtLNG03TFZpTHRva19mZGFaZ0VWMEFTM1E?oc=5",
+   "source": "Around Prague",
    "feed": "AU breach news",
    "region": "Global",
-   "published": "2026-12-27T06:15:00Z",
+   "published": "2026-12-27T06:02:47Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -214,12 +281,6 @@
    ],
    "why": [
     "Data breach"
-   ],
-   "also": [
-    {
-     "source": "Daily Mail",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGQxUWt2WDFiQUNIbVRWWUVNN0R1QS1RVXYwaDA5ekxnR09Oa2FsZmpldVV2OC1faDd0LWZMdUdYanczOFoxMjVKSVRjc3VqM2tET1pDeGtaS09oOXphb1g1cDRQUHB0andfY3Jnbnd0dkdQQTRiNVp5dVpxdFgwZnQ1MXY4U2Y1ZXJkaVhkbm1MeFFKT19tOXBsbGtydTBoOGo3U21FeVo5RTlZWmEzRGxB?oc=5"
-    }
    ]
   },
   {
@@ -7241,66 +7302,6 @@
     "Vulnerability"
    ],
    "epss": 0.2887
-  },
-  {
-   "id": "3d7fd68f46cc",
-   "title": "CVE-2025-4576: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a… CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0351
-  },
-  {
-   "id": "7da3b9434a82",
-   "title": "CVE-2025-4123: Grafana Grafana — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s… CISA remediation due 2026-12-30.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.9881
-  },
-  {
-   "id": "b383867a6517",
-   "title": "CVE-2025-4388: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser. CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.1714
   }
  ]
 }
