@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T05:49:41Z",
+ "generated": "2026-12-27T13:23:24Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 5,
+   "count": 7,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": null
   },
   {
@@ -112,20 +112,37 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-27T05:49:41Z",
+   "published": "2026-12-27T13:23:24Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
   },
   {
-   "id": "8163956c4d96",
-   "title": "Bunnings cyberattack deepens as Electrolux warns of credit card breach",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGQxUWt2WDFiQUNIbVRWWUVNN0R1QS1RVXYwaDA5ekxnR09Oa2FsZmpldVV2OC1faDd0LWZMdUdYanczOFoxMjVKSVRjc3VqM2tET1pDeGtaS09oOXphb1g1cDRQUHB0andfY3Jnbnd0dkdQQTRiNVp5dVpxdFgwZnQ1MXY4U2Y1ZXJkaVhkbm1MeFFKT19tOXBsbGtydTBoOGo3U21FeVo5RTlZWmEzRGxB?oc=5",
-   "source": "Daily Mail",
+   "id": "06d5eb1365a2",
+   "title": "French Company Accuses You of Breaching an NDA: Contest the Breach, Cut the Penalty and Limit the Damages",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWdoLUp2eWtjNTNPWmRDMHJ4dERLNHktdngtNGJkUXl4d1d1bXAtWm81aW13TzRxZHVDSlotbGd4Y1d4YnIxOTBqeno3T21Vd085UkZ1VjVsVF91dXNjMlN1UzhNTkVGa3h5d0hJSDVaVldFQ04yRTI0OW1mb1JfS2NwRm5NdzlndTFYNDItZDZzX3N2aW1jMEFsdnA0RDFWLVZRM3pyelI4Nk44RTBpMHRob1lBV3BKbU9ieg?oc=5",
+   "source": "Reda KOHEN",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-27T10:35:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "88494aa58aae",
+   "title": "Electrolux Data Leak: BeefEater, AEG and Unilux Stores Hit, 18,000 Customers May Be Affected",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdEptZUpIMVczN2Vrb0lvVlpKcjBuQllsXzFSS1Iwc2lXYkFjclZZMEJ1UTVBRVlqVEtLNUJwOXVkYjhxYkc0a2NDNEJpa00xdExtSGJkaGxxU19pSHV4V1hJSkNYV2FVVGJyODdKc25lekJha3U0MzE0a1FlY2xON1ZXeElxWWh0cVR2ZlJVejl0UzEyaWgtRGFqTDlKWGhqdzBTeU1oVUhpZkE0UmRTYmhrQ1hIUVJnOVVFXw?oc=5",
+   "source": "Around Prague",
    "feed": "AU breach news",
    "region": "Global",
-   "published": "2026-12-27T05:07:26Z",
+   "published": "2026-12-27T10:14:30Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -133,6 +150,59 @@
    ],
    "why": [
     "Data breach"
+   ]
+  },
+  {
+   "id": "4e6c566bfdcc",
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "link": "https://isc.sans.edu/diary/rss/33656",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-27T09:37:43Z",
+   "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "a9c8406d28e8",
+   "title": "Russian Missiles and Drones Breach NATO Airspace, Rattling Europe",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbGc2dTQ5Q2lZdzJIQkFJblA0SHhrd2htMDVOekFIVVZCUVE3ZHU0SVNuLVJTVEJsRm5aa1J0V3NjakZMdGd1dWQ2Tm9BUHQ1X011YjhMNGV3NjlaUmIwVjdhcDk2bnNOQ3VSNnVQMjRVcHlVc09IaGliSDRCY096ZWJ4UVlSN083UjUwVWM4MTR2Z25WVFBZZy1mcWJfQQ?oc=5",
+   "source": "Seoul Economic Daily",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-27T08:29:41Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e468ab89f231",
+   "title": "Cards leaked in Electrolux hack, Bunnings buyers warned",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9CdnVGOU8xelEtZi1tdHdMTHNRVnFlT2F2TmVhdS0xaWpPZjE1NUtXLWlZbElVcVM5Y2laYXRieGZQR2NmMm1ybldwTHhwV0NMZ1JWV3YzdjhaZnJsb1JuZTNEWWhhcDY4R1RKMjZPa2pQZHRwUGtDWjlLcThvVFBB?oc=5",
+   "source": "Yahoo News Australia",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-27T06:15:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Daily Mail",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGQxUWt2WDFiQUNIbVRWWUVNN0R1QS1RVXYwaDA5ekxnR09Oa2FsZmpldVV2OC1faDd0LWZMdUdYanczOFoxMjVKSVRjc3VqM2tET1pDeGtaS09oOXphb1g1cDRQUHB0andfY3Jnbnd0dkdQQTRiNVp5dVpxdFgwZnQ1MXY4U2Y1ZXJkaVhkbm1MeFFKT19tOXBsbGtydTBoOGo3U21FeVo5RTlZWmEzRGxB?oc=5"
+    }
    ]
   },
   {
@@ -159,7 +229,7 @@
    "source": "shattered.io",
    "feed": "OAIC / Privacy news",
    "region": "Global",
-   "published": "2026-12-27T04:02:19Z",
+   "published": "2026-12-27T04:08:44Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -176,7 +246,7 @@
    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "feed": "AU breach news",
    "region": "Global",
-   "published": "2026-12-27T02:37:11Z",
+   "published": "2026-12-27T02:36:05Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -7228,86 +7298,6 @@
     "Vulnerability"
    ],
    "epss": 0.016
-  },
-  {
-   "id": "7359311e6545",
-   "title": "CVE-2024-38474: Apache HTTP Server — Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the… CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0502
-  },
-  {
-   "id": "499025077024",
-   "title": "CVE-2024-25608: Liferay Portal and DXP — Liferay Portal and DXP Open Redirect Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL. CISA remediation due 2026-12-30.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0206
-  },
-  {
-   "id": "07d9ece68d60",
-   "title": "CVE-2023-45648: Apache Tomcat — Apache Tomcat Improper Input Validation Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple… CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.3546
-  },
-  {
-   "id": "54f4c34892ca",
-   "title": "CVE-2026-145705: Microsoft Windows — Microsoft Windows Out-of-bounds Read Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.8079
   }
  ]
 }
