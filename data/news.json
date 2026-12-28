@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:09:46Z",
+ "generated": "2026-12-28T11:36:49Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,26 +28,26 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 6,
+   "count": 8,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
    "name": "iTnews Security",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 1,
+   "error": null
   },
   {
    "name": "CISA KEV",
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 42,
+   "count": 41,
    "error": null
   }
  ],
@@ -112,11 +112,213 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-28T01:09:46Z",
+   "published": "2026-12-28T11:36:49Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "d95980e376c1",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-28T09:57:23Z",
+   "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "c15e472621d7",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-28T09:04:53Z",
+   "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "61e4b3dd6f8e",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-28T07:50:08Z",
+   "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+   "score": 3,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e8b4068bee21",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-28T07:27:09Z",
+   "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+   "score": 6,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "ebbd21dbb85f",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T05:46:55Z",
+   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "b8ecf05da1d9",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T04:34:56Z",
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an…",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "28c1c0e3862a",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T04:16:20Z",
+   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend,…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "094d79210624",
+   "title": "CU data breach: Why you should be wary of text messages about your salary",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBodllfSDVhR0hyOUtlbnBnVVROSC1YbjlrYXJlVzFMUGdiSER5SFJiZ2N3cUN5UlhPRWNiQ1BrdmxSSEVmNnZpVmhOelB1RmxjQmJuY1h3cFhBM2w5eHRnTlVB?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-28T03:55:03Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e0e651f89c24",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T03:49:24Z",
+   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "1535b36aa7ac",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T03:04:29Z",
+   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "6423f956e42f",
+   "title": "Bunnings Advances Facial Recognition Rollout Despite Data Breach",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82b0FtMFFxZ1hRNWhESUJlY0JNNEw2LVUwbTVFN3JMYk9PYk0yUm5hd3lzVGVLckYzeHdCZ19RekFqU1psZFU5MW9VcVQ2a0dBTmJqSXJ2NmdTbWRlbUxWajNxTGd3SnI0SmU2U0VGMkh1QlprN2tr?oc=5",
+   "source": "www.suaralandak.co.id",
+   "feed": "OAIC / Privacy news",
+   "region": "Global",
+   "published": "2026-12-28T01:32:39Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVE9GaTVCUnFxY2dQbHV3bkNOWjBRVUpKaWZvQVdialZ1UUhQdDl2c1ZKYVduSEVPVHdudVN5SnVHWWpoMC1iTmo1eFJreUtCMnpzYWhGNWR5eHQ5amlicjFjSk8zbHV4LUlSZTA2WWI2YVpWX3g3dGp5aTNPNHltX1ZRNA?oc=5"
+    },
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc29KUEgyZ1BLbjVsc2tMdFZibGVfY2ZsRlhHVF9hQ1pBSGlPNzF5cWhwN29oR0lDMVZ2YXJteUx6Y2gwZE5rZ3BXZVlGNU8wdENERGhfMXowZ3hJS18xYjJkWFJ3cy1QSzdWcXJvSlVGQ05WTXVyNGl5cHd2aks2N0tSZ1haaGJtWVB0bnNmeW5NdjlVUDJYOHFtM0Z6ZEpvVG5IcWdaVlZqLTExcDBrMQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "840b26afe4cb",
+   "title": "Australia's Home Affairs Breach Shows Why APAC Public and Private Sectors Must Treat Every Public-Facing System as Critical",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMWVsQkZOUHRIeklFWkdSQU94RmVhM2lueDhkY3B1cnZfWWZlNlRTNVdEclI3Z2JSSENTZXBFWEZhTXRJLS1PTWZoZTU3bzRIdHBWLTV4QXJVdVZfQzBHSzdjM2lGRER3RnFVSEZRVktwelNYVzNWUWpUaFduNTBlT3I1RDJMREE3cXVldzBVcF9lb19zXzZnUWFNZ3JldzZYR2UyTnczZlhfWG5RTkpQTEdxV0xWTjR2YnFSTHgzdEdXUDVCUHZMNlZHQmRBMnBncWo1bTJHMFlLZzlBX1hGaFRYcG1nUUpxZ1dUS2NsMA?oc=5",
+   "source": "SecurityBrief Australia",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-28T01:11:00Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
   },
   {
    "id": "85a19ca2c368",
@@ -150,6 +352,29 @@
    ],
    "why": [
     "Data breach"
+   ]
+  },
+  {
+   "id": "cd5e62aa3872",
+   "title": "Yonsei University Data Breach Exposes IDs, Bank Info",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQblBjUlJHUmRLMkRXZ3RiNFRFSndOUWIwTHBxS29WaE81akJ4VkowaXBQUE9yX3kxYVBZSEZWMlk4ZUJUNjRkeUpuenhGbnhmQ3ZweUNUUHRXcjVMMURfTmdJQmlvdklBczUyaV8wcGVmWURlTjNKQ2E1VVBjZkE2MGxFSFR4aURzOVZZSg?oc=5",
+   "source": "Briefs Finance",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-27T18:10:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YYnJfaHZhQXRObjNUMEY1aTJycWgxWm9Ia01FLXlJVU1TT1M4S196M28yeExfN1ZhaW5LbVl6aVNkcXFnZGhqR09Pcld6VTBmU0E0d2txQURveVV2OUViSGRR?oc=5"
+    }
    ]
   },
   {
@@ -187,6 +412,29 @@
    ]
   },
   {
+   "id": "dc5c02a163af",
+   "title": "Telecoms giant warns customer data breached in cyber attack",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmFkTVpRdHJjcEo1LTN5S1VXN1VpdlV4QWdoUVdJX2pSdEdockRfNUtEblBHQVg2NExFVDJiQk1Pdllid2g3LXl1N2hiazlQZDk1UDlkdi1jNFhwblB6T3NnOU45Y1F3YVhvdXlkWm9JVUx0LVdOOXNiYVhEOE1JOWpiY1VIUWZjV3VkM21DUUFlTk1lNHFaUVUwUVd1M1FKS0E?oc=5",
+   "source": "Newswav",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-27T16:53:56Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+    }
+   ]
+  },
+  {
    "id": "7159ae83f9f0",
    "title": "Vodafone data breach exposes banking details of some UK customers",
    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -201,6 +449,23 @@
    ],
    "why": [
     "Data breach"
+   ]
+  },
+  {
+   "id": "019a809b7537",
+   "title": "Rajasthan Police warns against cybercriminals impersonating senior officials, colleagues using AI-generated voices | India News",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZ2xFZy12cXExVjY0ZTNGaEhqb2VXNDNIc04tam5oUW5vcGNWLWdkeURyQ082M1c5aTBOS2l1QjhVQVdjS2ZRRHdBUUZscWtfbjVDcmdNT1dsRWJCb0Nrc1oxQThzSzdmSXlLTG5vem9LaEdmNThEbVpYUzk5S1BaemJaREZWQWdMSjgyWlNuMjA3SEtyekJ5LXhNTEdmSWVQZ29uenF5SEFOWW9NYUpmbXhLVmFESGVaSXdhc2VCa2dhM0dUNEtXc1FNZEZVYnpRem5tUnFWVmNqc190XzF0emVkb21rbGltRXFvS1Z0M29mRXJvZURncXRjSkVMelR3Ni1LenEtT0NHOGZJ0gGMAkFVX3lxTFBnbEVnLXZxcTFWNjRlM0ZoSGpvZVc0M0hzTi1qbmhRbm9wY1YtZ2R5RHJDTzYzVzlpME5LaXVCOFVBV2NLZlFEd0FRRmxxa19uNUNyZ01PV2xFYkJvQ2tzWjFBOHNLN2ZJeUtMbm96b0toR2Y1OERtWlhTOTlLUFp6YlpERlZBZ0xKODJaU24yMDdIS3J6QnkteE1MR2ZJZVBnb256cXlIQU5Zb01hSmZteEtWYURIZVpJd2FzZUJrZ2EzR1Q0S1dzUU1kRlVielF6bm1ScVZWY2pzX3RfMXR6ZWRvbWtsaW1FcW9LVnQzb2ZFcm9lRGdxdGNKRUx6VHc2LUt6cS1PQ0c4Zkk?oc=5",
+   "source": "Hindustan Times",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-27T16:39:22Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "AI threats"
+   ],
+   "why": [
+    "AI threats"
    ]
   },
   {
@@ -250,6 +515,30 @@
     {
      "source": "Daily Mail",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGQxUWt2WDFiQUNIbVRWWUVNN0R1QS1RVXYwaDA5ekxnR09Oa2FsZmpldVV2OC1faDd0LWZMdUdYanczOFoxMjVKSVRjc3VqM2tET1pDeGtaS09oOXphb1g1cDRQUHB0andfY3Jnbnd0dkdQQTRiNVp5dVpxdFgwZnQ1MXY4U2Y1ZXJkaVhkbm1MeFFKT19tOXBsbGtydTBoOGo3U21FeVo5RTlZWmEzRGxB?oc=5"
+    },
+    {
+     "source": "www.mcgoo.com.au",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTENLTjNSMVZBbHFRdk9vVl9LbTU5clEtd21ZRDg1NEcyX2JhNnVGc3hUd3g1VVFrZEpQSjFBZ1oyVkhObWVnNjQ0SE03djNGdk1hZUlqUFpUcE5IMW5tamwxcU9abXVrTXFRaUlmRnRURV9CaFpQMWh0cjU4TXh1eDQ0ZEpEeDhDMVliaEJQUWpQOHNWdTEtSjJpZVAxQkNkRVo3bV83aXRpM2NHbzJvdnVrd1Zac2paYTRYWWw0NHRBdnhGdHpJNnlCUUpIRGdmUG5YTDA3SklZcklDd2cxSjNqUHc4SXN6a05KN01Wc3NGNU0?oc=5"
+    },
+    {
+     "source": "www.mltzm.com",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1KeXdGRXEyQ2VyYXA3bmZLSzBWQ0FWY3RHSHQ5Ri1MYnVlcFJVOGtKSkZwSzhtX0VrSlhKMkctTHZwbWZJ?oc=5"
+    },
+    {
+     "source": "News24",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMUdnN2pfTGxOZEZOWUdUbmFUU0pzd0l2N1ZZM21sbmVacjRpSTQ1V1NWUUdpVlg1aUpTYXRYTjZucFdHLWUtQUZRaTlqRE1yQ3RNMUQ3Q21hUFZIdEJwUXpJVTNqMnpUdFVkREhoTzRDSXRoQmc3ZUp3MWNxaUJFTzVGTHlOQTVsdkpibkhSOU5FQWdQUWhINXB6R01uZTR0Q09sMzY3b2JpSjJISGRiQ3dmQnBkc1ZJRTBVVVBRX05JaWRTX21IelJ4cVhHQko2U0h6OU85bFFrSk5sM1HSAeMBQVVfeXFMTnA1VmhoVjZ1TUkwNXExYm16OVl5UjZxcU1vOGFLd20yMm9OZEZKOHBsU3kxTUdKTGtYSU5uMk92QnZnRDl1MGRDTDF2WDlqMm9MdlhLaEhtTkNkaWxNYURubzl6TXVLZkNCU0UzWlJ3amtKcjY4SFlDMFFBZUNISmVsODZFekhENXp4N3VoZVV2TE1JN0d0eVNHaUZuV2hwYjcwVnNaMlV5SU0xNlRBb2owWlA0SUJYdDRsclcwQ2RIVi0wNVlyWnR0eUFuVDQzU3Z6Q3g0ZnpZcnV3NmlUaEdBZ3M?oc=5"
+    },
+    {
+     "source": "SMH.com.au",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZWlCS3llc290bFY5cmlYanBOb2E5bWdkVDNTeHhkR0N4NXdDaTljekVqUzAtMkhWUjhVdWNyWmYtUmc1cDY4YXFjZWlodW4wTGZjNzRQYkl6WGtlMDY1YWlDakcxYjVkOFNhRnFMR041a0tZaFRJbmRoZTBVX1BLbi1kbm00SjZlNURYXzRMX25URDhSb0Vra282Q0pvLWlicmtieC1ZbkZkakxlSWhJQXlfMVBlZFk0UHlBcVhYOGtzNGFmclNiaA?oc=5"
+    },
+    {
+     "source": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1F5WmsxNWN4SHhTLTNIcUZyUGhGRS1kajBlVEN0RFJVRXBzUHc0cTU4aXZhSFRmRmc0aG5ySEkyY0hLUUZobkJud2RqOU1QRzQtaWQwb1VZWDA1UW5WYzY0SUc1WDJPRXhod0FqQ1ROa0dzLXNkT1FTWFRHSG9xbVRQLUFnQ1A0VkdlZlcwZHgyT2lQRllwXzBpZ0pNWVBqdHNLMkU1MjdLYW0wc01KVlRram9ubmZpNzA3dA?oc=5"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
     }
    ]
   },
@@ -301,23 +590,6 @@
    ]
   },
   {
-   "id": "8bad83cd514c",
-   "title": "Yonsei University apologizes for \"unexpected\" data breach",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YYnJfaHZhQXRObjNUMEY1aTJycWgxWm9Ia01FLXlJVU1TT1M4S196M28yeExfN1ZhaW5LbVl6aVNkcXFnZGhqR09Pcld6VTBmU0E0d2txQURveVV2OUViSGRR?oc=5",
-   "source": "재경일보",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-27T07:05:04Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
    "id": "25fc3252837f",
    "title": "Rogers Data Breach: What Customers in Ontario, New Brunswick and Newfoundland Should Know",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPREN5NHhoSVpJcWJkdWdDZVA4ZlJESFo1TFpZLUxmVHIzTTFxVmdSVzRrZWlSLXRPRHlpM0xGaFNxaWlNMml5TTZMUjBNUUFpbGlIYlVPUnpPVjk4RnJOc3VUYTlkQnFlbHg2ckFHNXk0Y2JGS1lOV3RDUGNfWUlwOEFXWnBmeTZReERiLV9IX3p3ejRhQVBMajRsYjVJb3h4QWtLNG03TFZpTHRva19mZGFaZ0VWMEFTM1E?oc=5",
@@ -352,29 +624,6 @@
    ]
   },
   {
-   "id": "1f0ab9c467fa",
-   "title": "Bunnings Facial Recognition Goes On After 70,000 Breach",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVE9GaTVCUnFxY2dQbHV3bkNOWjBRVUpKaWZvQVdialZ1UUhQdDl2c1ZKYVduSEVPVHdudVN5SnVHWWpoMC1iTmo1eFJreUtCMnpzYWhGNWR5eHQ5amlicjFjSk8zbHV4LUlSZTA2WWI2YVpWX3g3dGp5aTNPNHltX1ZRNA?oc=5",
-   "source": "shattered.io",
-   "feed": "OAIC / Privacy news",
-   "region": "Global",
-   "published": "2026-12-27T04:08:44Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc29KUEgyZ1BLbjVsc2tMdFZibGVfY2ZsRlhHVF9hQ1pBSGlPNzF5cWhwN29oR0lDMVZ2YXJteUx6Y2gwZE5rZ3BXZVlGNU8wdENERGhfMXowZ3hJS18xYjJkWFJ3cy1QSzdWcXJvSlVGQ05WTXVyNGl5cHd2aks2N0tSZ1haaGJtWVB0bnNmeW5NdjlVUDJYOHFtM0Z6ZEpvVG5IcWdaVlZqLTExcDBrMQ?oc=5"
-    }
-   ]
-  },
-  {
    "id": "35ddffa56b70",
    "title": "Bunnings email raises possibility data breach is larger than first thought",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR01BTElaa2NSY3JhZ3QwbklMWWkzaW9ydGNtRXVTYkt3TkF6ODgtYTFESml6Z25NdG5XSEZDeEdXamNaM3JTR0Y1S05sbjZNLTBIX2Y4NnRyU2J1aVBGOHRPbHdZZmVsbEhvM2JpVEMtVFVMU1Bld0tTU3BhYjh1bGhlRjY0OWJEdnpKN25aY0QwT1hrLUtPTk9GVUEtcnEtR1BvTEozOG4ydlA3Um5oUw?oc=5",
@@ -384,6 +633,23 @@
    "published": "2026-12-27T02:36:05Z",
    "summary": "",
    "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "1f6a0ea43be2",
+   "title": "Japan My Number Data Breach Affects 300,000",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnAyR2Q5OVloTDlrcXdVcFJjTDYzdEZ2eEZ5NjZQdzZCVkgtaHNYc2dlcGdMYkoyM1JtcV85eGVST0J4aWxJT0xHZTJtOG9TcTAzbHBJMGtYTW8wWEMyS2lKUkFEVUU1N0RiaTl2S2R1QWJTNW10TThQZENNYWNyc0R2M3JuSHUzM2FnUzhmazBBZw?oc=5",
+   "source": "Briefs Finance",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-26T23:08:00Z",
+   "summary": "",
+   "score": 7,
    "tags": [
     "Data breach"
    ],
@@ -406,29 +672,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "7b07d2b5e80c",
-   "title": "Rogers Cyber Attack: What Customer Data May Have Been Exposed and What to Know",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1F5WmsxNWN4SHhTLTNIcUZyUGhGRS1kajBlVEN0RFJVRXBzUHc0cTU4aXZhSFRmRmc0aG5ySEkyY0hLUUZobkJud2RqOU1QRzQtaWQwb1VZWDA1UW5WYzY0SUc1WDJPRXhod0FqQ1ROa0dzLXNkT1FTWFRHSG9xbVRQLUFnQ1A0VkdlZlcwZHgyT2lQRllwXzBpZ0pNWVBqdHNLMkU1MjdLYW0wc01KVlRram9ubmZpNzA3dA?oc=5",
-   "source": "Around Prague",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-26T20:04:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-    }
    ]
   },
   {
@@ -1072,8 +1315,7 @@
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
     }
-   ],
-   "epss": 0.0883
+   ]
   },
   {
    "id": "56ac04e5d64c",
@@ -7033,266 +7275,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "1c0c35c40236",
-   "title": "LIVE UPDATE on cybersecurity incidents and breaches on December 16",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMmFCYmNJU2tMMWdrT2ljei0yb1N6VEk5eFlTX01Ba1lsdGdBWERNc19hOEFsbDl2RGxhNDNNWmtiZThRTXAtelU4ZUhQR2w0QWR5SDgxd3VnZndlSUVWTGxfQW93TUNOd2ltRUFfSjlGcUEtTXJ4Y0NvMm5JQW9iaUJ4Z1pKbUtaSl9yWnBhNTgxb2FUdTZjWU9NOEJaczdoZXRzOWM3U1ZzZ3d4YmtRT2pSdFdRWkU?oc=5",
-   "source": "SmartCompany",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-16T00:27:49Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "0a626900c90a",
-   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-   "link": "https://isc.sans.edu/diary/rss/33628",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-16T00:11:40Z",
-   "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "a530433f1d74",
-   "title": "CVE-2022-0342: Zyxel Multiple Firewalls — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to… CISA remediation due 2026-12-19.",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "epss": 0.9984
-  },
-  {
-   "id": "acb8aa587192",
-   "title": "CVE-2026-142383: Fortinet FortiWeb — Fortinet FortiWeb Path Traversal Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. CISA remediation due 2026-12-19.",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "epss": 0.7819
-  },
-  {
-   "id": "d4855f4b064e",
-   "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software — Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. CISA remediation due 2026-12-19.",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "epss": 0.1547
-  },
-  {
-   "id": "4838910f9160",
-   "title": "CVE-2026-58073: Veeam Service Provider Console — Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials. CISA remediation due 2026-12-19.",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Identity",
-    "Vulnerability"
-   ],
-   "why": [
-    "Identity",
-    "Vulnerability"
-   ],
-   "epss": 0.0163
-  },
-  {
-   "id": "14fef82b5667",
-   "title": "CVE-2024-37152: Argo Project Argo CD — Argo Project Argo CD Improper Authentication Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting. CISA remediation due 2026-12-19.",
-   "score": 6,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Identity",
-    "Vulnerability"
-   ],
-   "why": [
-    "Identity",
-    "Vulnerability"
-   ],
-   "epss": 0.8011
-  },
-  {
-   "id": "2a02a15b304f",
-   "title": "CVE-2022-32793: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0225
-  },
-  {
-   "id": "0f731787a29b",
-   "title": "CVE-2022-26771: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.028
-  },
-  {
-   "id": "846f3acb0d10",
-   "title": "CVE-2024-3157: Google Chromium — Google Chromium Out-of-Bounds Write Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect… CISA remediation due 2026-12-30.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0189
-  },
-  {
-   "id": "520c88bbbf9d",
-   "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged… CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0129
-  },
-  {
-   "id": "bb4f55c437f4",
-   "title": "CVE-2025-29927: Vercel Next.js — Vercel Next.js Improper Authorization Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application… CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.9903
-  },
-  {
-   "id": "5427cf537344",
-   "title": "CVE-2026-86934: Claris FileMaker Server — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-16T00:00:00Z",
-   "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. CISA remediation due 2026-12-19.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.1049
   }
  ]
 }
