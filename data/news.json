@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:36:49Z",
+ "generated": "2026-12-28T22:31:04Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -15,9 +15,9 @@
   },
   {
    "name": "ACSC (via Google News)",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "ASD / ACSC in the news",
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 11,
+   "count": 8,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 8,
+   "count": 5,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 41,
+   "count": 37,
    "error": null
   }
  ],
@@ -112,11 +112,287 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-28T11:36:49Z",
+   "published": "2026-12-28T22:31:04Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "4d67993bdc1e",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-28T21:37:41Z",
+   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+    }
+   ]
+  },
+  {
+   "id": "769f87ec4ab5",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-28T19:59:35Z",
+   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "score": 6,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "7eaa7eb58abd",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T17:00:39Z",
+   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started…",
+   "score": 14,
+   "tags": [
+    "BEC / payment fraud",
+    "Actively exploited",
+    "Data breach"
+   ],
+   "why": [
+    "BEC / payment fraud",
+    "Actively exploited",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "127ab55bdd32",
+   "title": "Consumer Commission Dismisses Man’s ₹3.87 Lakh Buy-Back Claim Against Real Estate Firm Over Failure To",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVlZuUlpEeTBkRXVETm96UWV6OTEwQnFYeUdMTFpKby1zamZ2VUU0YlBKQ3J6dy1oVUZqUHZGeGRUOTJPdEtpOHF0TlZ2aDE5VEdhUDNOMUwxWFZSZVRmUHg4V0hCdnJqOUxJYTFBeGFrWWpSNzg2NjZqRnFoVkx6SWxOWnRVTnZTcFhZNG9aNW5xVV9HWnBBZmhDWlBTcXZDMGRmdE1DYTJLYXgwLVVhSHBqcHl1ZEtsWnNzNXZRZWlvakprSHNBQ3M0R2htTFplR19HTFo0eG5weVdaYjVSVFZCTGN6azdTaWdVbWtwLXZGZ9IB9wFBVV95cUxNb1pfNjVQY3M3Q09iWTZaUTRFSmFyOXZNbGlqZUZnYnJHMUpkYmNPVks0UWFLVGJUbklabHpCeGV3ekZEMnItWnpESkhpNS1QdEluMEJQcmJjekJpdy0wdi1kdUJxWFZHOWg1amN1Y2c0NjlaLWw4UFhCejQ2eDJKZkJJWnpCbER3OGJBcDJSbndpcDRkMm5nUGxxZUd4d05zdl9FN3ZTUkQzTm1BYWhfY2U3bkFBMVdyQU5JWEdzTzlpdVdoLVZPZkFJWkhDZzBvYjU3Q1ozLXltR2hxWDczN05qRF9MNjI0TzBoNlZQSXpPR2JmWXdv?oc=5",
+   "source": "Free Press Journal",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-28T16:42:17Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "9a1e48027e23",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T16:27:40Z",
+   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's…",
+   "score": 2,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "b206140faaa4",
+   "title": "Lojii (Neoteem) hacked: warning over fake bank details and rent payments",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjduZmxCZGdOb0syZXpTWU5KcjNxZkpVYnhWZmtrNUNkclc4elJUb0VsQ2FneEd3MW1YejVJLVBPOUpzOEl4ZjNlbHk4SWVHZ2FCa2NsSHY5cXV5MkNybjkzRGlNUzBPNzZ1Zmw1b2YtS0hGQUZfcEN6UG1mamhrcEpyZEZEeDFuVlQtT3lvNWlaSVZJN3FzUUZYakVVWktzRlVOeVJlQzVrOFdqdDllY2NB?oc=5",
+   "source": "French Breaches",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-28T16:26:00Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "BEC / payment fraud"
+   ],
+   "why": [
+    "BEC / payment fraud"
+   ]
+  },
+  {
+   "id": "9b7b9b9f1b1d",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T16:09:24Z",
+   "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that…",
+   "score": 3,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "79314947bbb5",
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T16:04:50Z",
+   "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "ef7a1a5b4d10",
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T15:47:05Z",
+   "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI…",
+   "score": 1,
+   "tags": [
+    "AI threats"
+   ],
+   "why": [
+    "AI threats"
+   ]
+  },
+  {
+   "id": "9f189192657b",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-28T15:45:22Z",
+   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "score": 7,
+   "tags": [
+    "Data breach",
+    "Identity"
+   ],
+   "why": [
+    "Data breach",
+    "Identity"
+   ]
+  },
+  {
+   "id": "90f9ffd6b604",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-28T15:23:54Z",
+   "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "f6608a40dea3",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-28T14:39:18Z",
+   "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+   "score": 4,
+   "tags": [
+    "Microsoft 365"
+   ],
+   "why": [
+    "Microsoft 365"
+   ]
+  },
+  {
+   "id": "97aaab849b25",
+   "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+   "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-28T14:00:00Z",
+   "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "3f75a4622725",
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-28T13:28:56Z",
+   "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+   "score": 4,
+   "tags": [
+    "Microsoft 365"
+   ],
+   "why": [
+    "Microsoft 365"
+   ]
+  },
+  {
+   "id": "c16969f7c5b6",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-28T12:23:41Z",
+   "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "1ebbb40dc603",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-28T12:15:22Z",
+   "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    }
+   ]
   },
   {
    "id": "d95980e376c1",
@@ -130,23 +406,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "c15e472621d7",
-   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-28T09:04:53Z",
-   "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
   },
   {
    "id": "61e4b3dd6f8e",
@@ -196,23 +455,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "b8ecf05da1d9",
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-28T04:34:56Z",
-   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an…",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
   },
   {
    "id": "28c1c0e3862a",
@@ -336,6 +578,68 @@
    "why": [
     "Data breach"
    ]
+  },
+  {
+   "id": "fe58b6acde62",
+   "title": "CVE-2026-152654: SonicWall SMA1000 Appliances — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-28T00:00:00Z",
+   "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and… CISA remediation due 2026-12-31.",
+   "score": 7,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "epss": 0.0199
+  },
+  {
+   "id": "51a3dc889938",
+   "title": "CVE-2026-139968: Six Apart Movable Type — Six Apart Movable Type Code Injection Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-28T00:00:00Z",
+   "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code. CISA remediation due 2026-12-31.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.0223
+  },
+  {
+   "id": "b00665d20cca",
+   "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-28T00:00:00Z",
+   "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections… CISA remediation due 2026-12-31.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.0058
   },
   {
    "id": "a1aede6d6665",
@@ -2260,7 +2564,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0114
+   "epss": 0.0217
   },
   {
    "id": "5cbba082294e",
@@ -2280,7 +2584,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0162
+   "epss": 0.0303
   },
   {
    "id": "2a20004da432",
@@ -6981,297 +7285,6 @@
    "region": "Global",
    "published": "2026-12-16T11:31:30Z",
    "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "bcce8936e7bf",
-   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-16T11:24:34Z",
-   "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.1129
-  },
-  {
-   "id": "55f7efff6057",
-   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-   "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-16T11:08:31Z",
-   "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "caa85775738d",
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T10:54:04Z",
-   "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "a8fd15d0d409",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T09:34:00Z",
-   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "5f79b1219512",
-   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-16T09:30:43Z",
-   "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "77566191247b",
-   "title": "Woolworths says it has emergency court order as stolen data allegedly shared online",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXBDQU0tUlE1bTV4NkpWdk1FRXVtOVV2VURTdk5JbEN0d0syYzdxNzNfeWZOWFpFX05jdmlLT0l2VTNxUDEyUFhjTERVbUpzM19KdHM5ZGgwLW0xUUd5blk0M2pKQzh6LThPNDBVVlNiZmViN0ZpQUJnT3lZTlkzRURoZTR4RXJKYktGUmhXNkY5b1ZsdDlhdTdHUHNpVTJ1WE9tTnRB?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-16T09:20:41Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "cebddd228adc",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T08:29:14Z",
-   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-   "score": 4,
-   "tags": [
-    "Ransomware"
-   ],
-   "why": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "6b939f496b73",
-   "title": "Your web agency's patch speed is now your security. 33 Australian incidents in 18 days, and what to ask the people who run your site.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0pKdVdFSWloRi04UDJMU2NhZURjZ2lrb05FNWpaMHM0U2h3X21pSWxZTXZOUHlEQVluSEZtYlFHS3FJeW5rOWJnbDVjaU5Dbm9jQS1BSV92MTJoeEtra2h5VVdSYkU3cy03VUFQMnZVdHc1cXlCd2wyZ3BESTdvMzUzN3Q3bE5KaVRSbW5mU0c0NVl2YmhuR0h1YWtZbjlVeTlfclc0NV9NcDQ?oc=5",
-   "source": "Webcoda",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-16T07:50:33Z",
-   "summary": "",
-   "score": 12,
-   "tags": [
-    "Australia",
-    "Vulnerability"
-   ],
-   "why": [
-    "Australia",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "1a7483ef2441",
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T07:19:18Z",
-   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "7241a00f6fb4",
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-16T05:46:48Z",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -…",
-   "score": 4,
-   "tags": [
-    "Actively exploited"
-   ],
-   "why": [
-    "Actively exploited"
-   ],
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
-    }
-   ]
-  },
-  {
-   "id": "69e90b72d239",
-   "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-   "link": "https://isc.sans.edu/diary/rss/33630",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-16T04:25:11Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "8d286c5d2a39",
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "Krebs on Security",
-   "feed": "Krebs on Security",
-   "region": "Global",
-   "published": "2026-12-16T03:00:29Z",
-   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that…",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "63d3209b6a73",
-   "title": "NSW Police takes online services offline following suspected third-party data breach",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUYyMGwtRmstdnUxbHZuZGFCZ3h1dU5TZHBhNDZCa3FYaUxuWTRzRFdOZWl5VmlJVjkybndtMHNXWFlXNHdjTDhaRUN0WjNfYUFNT0lDc1FYd2toRkp5SFFDVXNuTk5zd3dIOXJGZXBCTGRfTTJsVmluSzR4akxGUnpKN0JlZGFlVm5qVjFvNVFOeXRJZVpla3ZPRGNWdzFMQm1SNjRnVE1HYnNOMzRzZWJac3R2SzBPSGk5UktTUXk0d0dsMGJPZGZILXI?oc=5",
-   "source": "Australian Cyber Security Magazine",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-16T02:04:07Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "5a785ecfea46",
-   "title": "Private legal files exposed in second government hack",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMS00QU41aTh4NUpCb1dsMmNyMWdSbjZ1NG9iMm9mUDVkeUd3T2Nra1FqUG5kaWVpS3ZjaHdOLXVSenZ5VEVfa0JFdjB3TFVDNU83eXota2RwTDhHMkdPeGJtWko4VzY2MEQ5a0VmVEd1bkhEalJGcFRLVkhOWXo4OHdtWWNSbGRfVGdkRG5UOE1sOHdYUXhLVjdZUDhJWkU?oc=5",
-   "source": "The Courier | Ballarat, VIC",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-16T01:41:48Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "b769ab42da49",
-   "title": "Hazel Health breach exposed data on most ACPS students, division says",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOak9MdXVybXZhOWJPbUlURHUtamFsVXRDYWk3eEdNRTFRUzUxbUhTbjVHRENfcmFhSFFLNVNoOGFXLU1NbkotNk9rRlBVeW5xd0JHQTNIQ1BsblJzSkRaN2NmUE9aNldfSmQ2dDMtMF9xUHdWejYzZ2c0b3ZTZXQ4akM3QUx3Q25qNDJhUW9nV0hKMzdjeXlnZXBqS0gzTEpXR3Nj?oc=5",
-   "source": "The Alexandria Brief",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-16T01:27:12Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "1b8d872a3346",
-   "title": "Criminal gang links probed in Woolworths data breach",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ3dMT0ZBdTIwMEpiY3JjSzhjek5qYW9lZFpmZDFmRXlVQTNINDNRTzNsaGtMNU9xSFlPWVdWOHkwYXhPaGVKOTE3UkRnT3FEbWxiSWN0b3JwbGFxRVVDOFVWUGw1STR0UTZOMmVtdjRRU0hsTjh2ZW9LeG5sWUFjWlhPajRnYmhUN21WY2FVSE5XWjh5QjhMOFF3?oc=5",
-   "source": "Retailbiz",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-16T01:07:22Z",
-   "summary": "",
-   "score": 9,
-   "tags": [
-    "Data breach",
-    "Australia"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "46a428503bb9",
-   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-16T01:00:00Z",
-   "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
    "score": 0,
    "tags": [],
    "why": []
