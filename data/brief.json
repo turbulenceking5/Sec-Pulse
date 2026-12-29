@@ -1,84 +1,86 @@
 {
- "date": "2026-12-29",
- "generated": "2026-12-29T02:01:28+00:00",
- "title": "Sec-Pulse brief - Tue 29 Dec",
+ "date": "2026-12-30",
+ "generated": "2026-12-29T23:50:13+00:00",
+ "title": "Sec-Pulse brief - Wed 30 Dec",
  "items": [
   {
-   "id": "7eaa7eb58abd",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "source": "The Hacker News",
+   "id": "524da6f3b0aa",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
    "region": "Global",
-   "published": "2026-12-28T17:00:39Z",
-   "score": 14,
+   "published": "2026-12-29T08:14:58Z",
+   "score": 12,
    "tags": [
-    "BEC / payment fraud",
+    "Data breach",
+    "Identity",
+    "Edge devices",
+    "SaaS / cloud"
+   ],
+   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]"
+  },
+  {
+   "id": "f5ccb0b9996f",
+   "title": "Holland & Knight Adds Real Estate Partner John Lerner in Boston",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU1JYZnVQQUpiVVRGdWZDMUpJc0U0Q2x1N0Q1NWNLM1NvQk9QV19hNkJ3X1MyRVpLNm5Qd0dBLTJJeFR6UUZXZEU4ZHY3cy01NHBVVFhHT21kT05nOVlIYkQyOV9qTjJZWmZkR0V4b0ZOdWUyaTUyaEhjMGk0ZkxzWkZLMFpYV0V5VmpTWGYxc0RkTU02Sm9JRmVpY3NudjN4TmxNQ2k0ZHdaSjhHandpMERGc2JUQi1k?oc=5",
+   "source": "Bloomberg Law News",
+   "region": "Global",
+   "published": "2026-12-29T21:57:00Z",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "d93ab8ba10c8",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-29T20:36:45Z",
+   "score": 10,
+   "tags": [
     "Actively exploited",
-    "Data breach"
+    "Data breach",
+    "Vulnerability"
    ],
-   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started…"
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
   },
   {
-   "id": "840b26afe4cb",
-   "title": "Australia's Home Affairs Breach Shows Why APAC Public and Private Sectors Must Treat Every Public-Facing System as Critical",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMWVsQkZOUHRIeklFWkdSQU94RmVhM2lueDhkY3B1cnZfWWZlNlRTNVdEclI3Z2JSSENTZXBFWEZhTXRJLS1PTWZoZTU3bzRIdHBWLTV4QXJVdVZfQzBHSzdjM2lGRER3RnFVSEZRVktwelNYVzNWUWpUaFduNTBlT3I1RDJMREE3cXVldzBVcF9lb19zXzZnUWFNZ3JldzZYR2UyTnczZlhfWG5RTkpQTEdxV0xWTjR2YnFSTHgzdEdXUDVCUHZMNlZHQmRBMnBncWo1bTJHMFlLZzlBX1hGaFRYcG1nUUpxZ1dUS2NsMA?oc=5",
-   "source": "SecurityBrief Australia",
-   "region": "AU",
-   "published": "2026-12-28T01:11:00Z",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "127ab55bdd32",
-   "title": "Consumer Commission Dismisses Man’s ₹3.87 Lakh Buy-Back Claim Against Real Estate Firm Over Failure To",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVlZuUlpEeTBkRXVETm96UWV6OTEwQnFYeUdMTFpKby1zamZ2VUU0YlBKQ3J6dy1oVUZqUHZGeGRUOTJPdEtpOHF0TlZ2aDE5VEdhUDNOMUwxWFZSZVRmUHg4V0hCdnJqOUxJYTFBeGFrWWpSNzg2NjZqRnFoVkx6SWxOWnRVTnZTcFhZNG9aNW5xVV9HWnBBZmhDWlBTcXZDMGRmdE1DYTJLYXgwLVVhSHBqcHl1ZEtsWnNzNXZRZWlvakprSHNBQ3M0R2htTFplR19HTFo0eG5weVdaYjVSVFZCTGN6azdTaWdVbWtwLXZGZ9IB9wFBVV95cUxNb1pfNjVQY3M3Q09iWTZaUTRFSmFyOXZNbGlqZUZnYnJHMUpkYmNPVks0UWFLVGJUbklabHpCeGV3ekZEMnItWnpESkhpNS1QdEluMEJQcmJjekJpdy0wdi1kdUJxWFZHOWg1amN1Y2c0NjlaLWw4UFhCejQ2eDJKZkJJWnpCbER3OGJBcDJSbndpcDRkMm5nUGxxZUd4d05zdl9FN3ZTUkQzTm1BYWhfY2U3bkFBMVdyQU5JWEdzTzlpdVdoLVZPZkFJWkhDZzBvYjU3Q1ozLXltR2hxWDczN05qRF9MNjI0TzBoNlZQSXpPR2JmWXdv?oc=5",
-   "source": "Free Press Journal",
-   "region": "Global",
-   "published": "2026-12-28T16:42:17Z",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "eaa4753627f1",
-   "title": "Bollywood Real Estate Investments 2026: From John Abraham’s ₹84 Crore Bungalow To Shah Rukh Khan’s ₹37",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcloyYXpITThyWFhlVXRWMUlqd0hSYVdsb0pzdUZCOTlKWkkybFJ2VGNpc2hkUkthVTlJWE1veWttT3hTdnNpTjY1a1dvdnFBSTBzejRpZ2MzdFhtUWZ6c25kMy01NWd5TGdoZ2w1SVBxMXk4VmtRLTE2TEs2b1Bhb19GcWVQcHpWV1BmMEZNcjFNM2g0LXkzcFEzVm1fdnJzdERjTUw2d3BTYTR6ZTVJUDN2SUNtclk1TU03SVVXTU81VnZuUm5JR05HWnd0b0RCTGlFRW9JMEVTNFZCelJIUkpIRkdfUzZYUC1wRzJ4YmhqSnZkcHFJ0gH8AUFVX3lxTE1KeUxzRGJIVXc1dEJBbG5OQ1hpeEtFcHNISHZlZDdfODdQZTFmeDNYQVJMUFo5ZWVkYWM3ZGNtcVBYbmZfTHhSbS14UVJIaTdFV3JxOEVNM1BKMVRPbzJCZThwa3BJQzcyMWhhMGs1Q2hLaHhlSEFPc2hfRGVjd01KQ1NuUVRVYnZoQWdBcW5mTmpZLXppSHhGNUZsOFdJaXlEOUExTmRzSjI3SHFTWXpEa1NZVlRqOWN6SjlBS05mX3ZqdndBQUFYdkowSFNjMXlkN1M3Y2IzSW04NWc2S0VQQm55el9pVnRYSlpQcXQ2Y3pIbGNnbURDUVRjaA?oc=5",
-   "source": "Free Press Journal",
-   "region": "Global",
-   "published": "2026-12-28T15:30:00Z",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "b206140faaa4",
-   "title": "Lojii (Neoteem) hacked: warning over fake bank details and rent payments",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjduZmxCZGdOb0syZXpTWU5KcjNxZkpVYnhWZmtrNUNkclc4elJUb0VsQ2FneEd3MW1YejVJLVBPOUpzOEl4ZjNlbHk4SWVHZ2FCa2NsSHY5cXV5MkNybjkzRGlNUzBPNzZ1Zmw1b2YtS0hGQUZfcEN6UG1mamhrcEpyZEZEeDFuVlQtT3lvNWlaSVZJN3FzUUZYakVVWktzRlVOeVJlQzVrOFdqdDllY2NB?oc=5",
+   "id": "2723fc99c5e3",
+   "title": "Real Estate: Icade Promotion alerts its customers after its provider Kaliti was hacked",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdF9aYlduWE1Fb3RleTRWTmtHZHF5UG52cU50dnVWaFNKLUpoemZVY1UtZHZRbmlnVlJNMDRUSTdzTldtblFqbjRDejM1cGI2QkdVbjVWUkVsaHB4X0ZNWkhhTzRUR0VNMFV6a1VFTVdfYjZGM3JvbGo3Q1dQYmZPaEptXzBtMXFTMmJGREZITnJrbldpcklTcXRCTjg1bDRIb3ZZNDh5bWtHQQ?oc=5",
    "source": "French Breaches",
    "region": "Global",
-   "published": "2026-12-28T16:26:00Z",
-   "score": 9,
+   "published": "2026-12-29T13:40:00Z",
+   "score": 10,
    "tags": [
-    "BEC / payment fraud"
+    "Real estate"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "79b5997b2ed2",
+   "title": "Cyber Stocks Spike After Alphabet Discloses Gemini Testing-environment Breach",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1hhMXgyX2dwRGhGRzctaFVpTTBQeVNCdS1nSlNpbGpzdFBYa01ITF9aY0xQTVB2YjhvbjBjS2RTX3RDb01vRmloMllkVlk2bEZOMnRsRnhCQTFhNE9rS2dWTUtfaTluZUZqcEtyUm9FaEtmejJVZ1Z2Z2h6R1lwel9mUkdxbTI2b3RudmpuLXYzZw?oc=5",
+   "source": "Briefs Finance",
+   "region": "Global",
+   "published": "2026-12-29T22:37:00Z",
+   "score": 7,
+   "tags": [
+    "Data breach"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 37,
-  "au": 1,
-  "kev": 3
+  "recent": 44,
+  "au": 0,
+  "kev": 4
  },
  "lesson": {
-  "id": "3.1",
-  "title": "The incident response lifecycle"
+  "id": "3.2",
+  "title": "Detection, analysis and evidence handling"
  }
 }
