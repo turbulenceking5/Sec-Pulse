@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:12:07Z",
+ "generated": "2026-12-29T17:17:44Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,25 +16,25 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 36,
+   "count": 38,
    "error": null
   }
  ],
@@ -112,22 +112,359 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-29T07:12:07Z",
+   "published": "2026-12-29T17:17:44Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
   },
   {
-   "id": "e81137fbc70d",
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "id": "739dd3f2351d",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-29T16:32:43Z",
+   "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "93d3745f65dc",
+   "title": "Macfarlan Capital Partners Data Breach Lawsuit Investigation",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX21hQ2cyMUhEQWstQTF3WGlDNGROMWZid09Edm5XcXV0ZUtXTzBJTUZGSC01QjQ0MXR4T0NFaFZtNkt1NExvMjFvV3kxNldtLWxXd3ZUWVV3cVlsZGUweUo3YjdzckdtSGFEVFhqMDhUSzk3eEZkN1lYcVREc0VUcHVhR280VHJJbkNoUVln?oc=5",
+   "source": "Claim Depot",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-29T16:18:37Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "248e80a20b90",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
    "source": "The Hacker News",
    "feed": "The Hacker News",
    "region": "Global",
-   "published": "2026-12-29T04:18:04Z",
-   "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted…",
+   "published": "2026-12-29T16:11:48Z",
+   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing…",
    "score": 5,
+   "tags": [
+    "Data breach",
+    "Identity"
+   ],
+   "why": [
+    "Data breach",
+    "Identity"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    }
+   ]
+  },
+  {
+   "id": "c8ea47fc7227",
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T16:11:45Z",
+   "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described…",
+   "score": 0,
+   "tags": [],
+   "why": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    }
+   ]
+  },
+  {
+   "id": "42c3c152ce0f",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T16:07:53Z",
+   "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "32a89286cd29",
+   "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33660",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-29T15:39:31Z",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "7e56ca990be0",
+   "title": "FIP Syndic: data leak at its IT provider",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkFvQVZsZ2pEVUZUdFBYRGNZNnVnQXZ4VWdKYlRlTnMwQWJXT3BpeU1ZUS1RQjlFYlFWQ2pKQmRiZzdnZnY2NDVreXd6WHNuN0lHY052bHQ3WWwtN2R5eXd0WExnYmFncmkzZmFxVnFqZE03N1E5dkV1S2YyQ3B6LWx2cjhJQ3o5aENYdHNRWGk2ZXFLTjRtZEZ6cF9CZ09CaUFMb1JoaHh3aEdtcUpiNUdrUHRTZnVaalo3eg?oc=5",
+   "source": "French Breaches",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-29T15:01:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "be34ea6aa5a9",
+   "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-29T14:30:00Z",
+   "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "b83171799849",
+   "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+   "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-29T14:00:00Z",
+   "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "2723fc99c5e3",
+   "title": "Real Estate: Icade Promotion alerts its customers after its provider Kaliti was hacked",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdF9aYlduWE1Fb3RleTRWTmtHZHF5UG52cU50dnVWaFNKLUpoemZVY1UtZHZRbmlnVlJNMDRUSTdzTldtblFqbjRDejM1cGI2QkdVbjVWUkVsaHB4X0ZNWkhhTzRUR0VNMFV6a1VFTVdfYjZGM3JvbGo3Q1dQYmZPaEptXzBtMXFTMmJGREZITnJrbldpcklTcXRCTjg1bDRIb3ZZNDh5bWtHQQ?oc=5",
+   "source": "French Breaches",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-29T13:40:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "00202d9beb96",
+   "title": "CISO Conversations: James Blake, CISO of CISOs",
+   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-29T13:02:30Z",
+   "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "bed8313f9c32",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T12:46:39Z",
+   "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix,…",
+   "score": 4,
+   "tags": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "epss": 0.0029
+  },
+  {
+   "id": "eae6832c990f",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T12:31:15Z",
+   "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "4370c708615b",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T12:15:11Z",
+   "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "5c20871dabb9",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T12:03:05Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV)…",
+   "score": 7,
+   "tags": [
+    "Actively exploited",
+    "Edge devices"
+   ],
+   "why": [
+    "Actively exploited",
+    "Edge devices"
+   ]
+  },
+  {
+   "id": "605100386dbc",
+   "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33658",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-29T11:22:43Z",
+   "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "e710ebdcd30a",
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-29T10:56:50Z",
+   "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+   "score": 4,
+   "tags": [
+    "Microsoft 365"
+   ],
+   "why": [
+    "Microsoft 365"
+   ]
+  },
+  {
+   "id": "935949db598d",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-29T10:25:43Z",
+   "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+   "score": 6,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    }
+   ]
+  },
+  {
+   "id": "2ef404408ed5",
+   "title": "South Korea says 398,000 foreigners' personal information leaked in website hacks",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjVHRG5qanVyWXhwcVc3NEM0ZXNydmtxbE1aOVZReXlTRUgzeG9xV3dqNnZwMnFINmYxbVRic2g5T0l0Q3hvdVFSQ1FtRjBPM19GWjhmQTFWNV9NV2JfVXE5V3Ftb0FsTU9NamhYOTA2dDY2UzYxaVFZUk5XaEc4V0pZLWtaSTNMN2VIODFzc2I0M1pPX0tUVm5pWDdiOWMxVmJHb9IBrAFBVV95cUxQWDd3LUpYVlBiWlVjcGIxb2xlVEhmdFJMUS1BR1VnTjhfRmt2V3N1VmJ1S2ROUkpQZXN6c1dFeWFpbHd6aWZhbzd0QlhPSmpsdVd3Z3pSaGlLSVdWb211ckZIeVBHWWkzcE4zUm1UTjJ5NWRTYVJVZ2NBcmxHOWxlMFpERW9yaUg0LWMzYVk4X002X0Q0cGQwX0RvWmhMTS1PaGVRQkVYSF9tbEs4?oc=5",
+   "source": "Khaleej Times",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-29T10:09:01Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "1f8a48d3aba0",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-29T09:16:32Z",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+   "score": 4,
+   "tags": [
+    "Edge devices",
+    "Vulnerability"
+   ],
+   "why": [
+    "Edge devices",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "365b839985a1",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-29T08:42:00Z",
+   "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+   "score": 7,
    "tags": [
     "Actively exploited",
     "Vulnerability"
@@ -136,6 +473,76 @@
     "Actively exploited",
     "Vulnerability"
    ]
+  },
+  {
+   "id": "4d9908f3ea52",
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-29T08:22:46Z",
+   "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+   "score": 3,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "524da6f3b0aa",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-29T08:14:58Z",
+   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+   "score": 12,
+   "tags": [
+    "Data breach",
+    "Identity",
+    "Edge devices",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "Identity",
+    "Edge devices",
+    "SaaS / cloud"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+    }
+   ]
+  },
+  {
+   "id": "10b019e7896d",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T07:50:25Z",
+   "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could…",
+   "score": 5,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "epss": 0.0055
   },
   {
    "id": "c9f91b395dcc",
@@ -154,29 +561,6 @@
    "why": [
     "Data breach",
     "Edge devices"
-   ]
-  },
-  {
-   "id": "94b0dd7a8d64",
-   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-29T03:48:40Z",
-   "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through…",
-   "score": 12,
-   "tags": [
-    "Data breach",
-    "Identity",
-    "Edge devices",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "Identity",
-    "Edge devices",
-    "SaaS / cloud"
    ]
   },
   {
@@ -234,6 +618,16 @@
    "why": [
     "Data breach",
     "Identity"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    }
    ]
   },
   {
@@ -347,7 +741,7 @@
   },
   {
    "id": "7eaa7eb58abd",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "source": "The Hacker News",
    "feed": "The Hacker News",
@@ -391,7 +785,7 @@
    "feed": "The Hacker News",
    "region": "Global",
    "published": "2026-12-28T16:27:40Z",
-   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's…",
+   "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different…",
    "score": 2,
    "tags": [
     "Identity"
@@ -516,19 +910,6 @@
    "why": [
     "Real estate"
    ]
-  },
-  {
-   "id": "90f9ffd6b604",
-   "title": "Anthropic removes Claude app system scanner after privacy backlash",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-28T15:23:54Z",
-   "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
   },
   {
    "id": "f6608a40dea3",
@@ -863,7 +1244,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0199
+   "epss": 0.0267
   },
   {
    "id": "51a3dc889938",
@@ -883,7 +1264,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0223
+   "epss": 0.0881
   },
   {
    "id": "b00665d20cca",
@@ -903,7 +1284,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0058
+   "epss": 0.014
   },
   {
    "id": "a1aede6d6665",
@@ -1508,6 +1889,30 @@
     {
      "source": "Gujarat Samachar",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSzNJR3ZiWlZ1SW9nTGRRNUhVUE04T0hXSTFnT1BVMU42eGV0a2c1eEZKaHB1d2VNQ3VFbUdBbXYyNFBpdnJfa19Bd1RjWUhYTVk5VENDS25UalVPcmZHckNnLUxwUVl6Q2pLM0lTcTZxY04teEpyN2xLdGd2WFl4UGY0eFVmbzUzRTNKTnNYWlFNVExkRGdtZmE1T3hrODdkSFI4aTg2ZERNT0o0NmF0cFJRcmFuZmtFYVM5MmY0dENsYzhGVF8ySm9CUWpQWl9LZG05SmpKRXNKSnBTNTBNQXZIQUxFU1RHQ0JuN1lrZmdtaTBPT1NRcnRn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "b91c8d5ed94d",
+   "title": "Dicker Data breach widens to 62 Microsoft cloud tenancies across 53 partners, company says",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlctRTBQcFZyNEh2SGZoUjFzeXhEZmFEYnB3TVhEYlM1eXhKT1NWX1RZSjFKdnhncWliblFqb2xmMTB5UU5pVDZWSDdCZ2w0Wk5HYzdaSVZKMEotWmE1a3N4ai1wQ1pqeVZmTURmdHB1VFA5V2lhNksxVU9lci1VaVpIRzE3WGJMUy1LMDhMdmE1X3UzNVMzX1ViSFVvUDhTM2FV?oc=5",
+   "source": "CEO Economy",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-25T12:43:29Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "Australia"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
     }
    ]
   },
@@ -2969,25 +3374,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "084bd074643d",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-22T21:25:12Z",
-   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-   "score": 8,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
   },
   {
    "id": "b872206fd043",
@@ -5830,7 +6216,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0199,
+   "epss": 0.0267,
    "also": [
     {
      "source": "SecurityWeek",
@@ -6910,433 +7296,6 @@
    "why": [
     "Actively exploited",
     "Vulnerability"
-   ]
-  },
-  {
-   "id": "abbda4a40d39",
-   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-17T06:00:00Z",
-   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "e46542bc369e",
-   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-17T05:31:30Z",
-   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "bd106659f970",
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-17T05:16:22Z",
-   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to…",
-   "score": 8,
-   "tags": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "epss": 0.7819,
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-    }
-   ]
-  },
-  {
-   "id": "b18e5591b53a",
-   "title": "What is Yotpo? Why Australian companies are naming it in data breach alerts",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONmd1NGEtdDB4WnFQSVFPVzY4YWJWNFl5NFcwekxTRVNJT0xhT0NqaHVEdnJTV3EtUDlubWFKb3Q2emZSb0VHUC1ENHBsOG94azR1d2pRTUhubDVndkJLYXU4MnI3V056ZmJDc1RKRHNMNUUtS0V0VjJ6bHcxUmRGeW5CUXlZVWFQWXJJ?oc=5",
-   "source": "SBS",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-17T04:42:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "eb8762c7dcea",
-   "title": "Australian fashion brands Hello Molly, Scanlan Theodore in international data breach after US tech provider hacked",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQU9hR0hMYVZSY1pnRm5PcG5Qa2dTWU5NbTdUOW5fbDJod2t1VUk0eDM3LS1kMjA4V1hzR0k0SGMzQXZHVElJLVlBOW1XRDd5dGd0SVczSUZQejJsZkZtekh3YnQ1VXNsYmg4aHA5WFBtZ0NRRUhCejlQUDJyZE12Tm9ZdWcyQmpHLVdVMTREdUJ3MnRTOTRudmlxWlZsVnZfeW1MTTFZc0ExTnZhd1IzckhsUnM3WTJlS3hDOHJJQW8yZTlRMnhjNmZWa2VIcW9wVmY2UzhiYVlmT1hjZ3pOUmdjXzRVMkExV1NEaU1jSjVrcFVnQ2fSAfsBQVVfeXFMTU5WQ0RTZzMyRE1iVXpsN3lDS3NZRFlEWGIzS3NxX1Zqb3luZDZwaDZGbEhPZGNBTDFYVDZOZnQwYW5MYTJkMS0wZWxtaUg4WEdvcFFEUEZ0Q1JGNlhzN1N3WExHcVlhSmwxZEpfcmFzOE1MV2J5TmdBN0UwM2JHR3ZFaGh2NEpoQmp5MVZPVFczeXZDLTJIVksyQTVTVUFiR0NaY1ZrX0d3a1l2R0lrVHpQS2dkQ3AxbTBhWXNLTDNrZlF4VE5QWU9VQ282MFQ3N1Qtd3NRak1ZelpMTEI0VFpYdmt5cUtHRVNiRjFXY0h0aXNSNXpCQk50Vmc?oc=5",
-   "source": "7NEWS",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-17T04:42:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "a4ba19512490",
-   "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33634",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-17T02:55:12Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "de13c31cef50",
-   "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
-   "link": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
-   "source": "ACSC Alerts",
-   "feed": "ACSC Alerts",
-   "region": "AU",
-   "published": "2026-12-17T02:21:32Z",
-   "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
-   "score": 14,
-   "tags": [
-    "Australia",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Australia",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "Cyber.gov.au",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWVIRWlFNVQxd1ZjMHc1UDBxbmRLNFZnZm5zc2R3TEc3emxxdHJuaElKWlJfc196YU5Nd0hGUTdlVzBuU0ZJeTcwOExkS252cUpvYXBOem1FQTdCanBfMlM0VUhrSGZtVTNHSnZVTnpZQ3hEUC1sWTR1WHJGRmpBbEhBQnN3bkJiUl9PWTNfWEdNQzNaQjZZ?oc=5"
-    },
-    {
-     "source": "Australian Cyber Security Magazine",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0U5RHVPa0hJczZuZVZhcndNaWlZd1A4N1NOTWJ6UHFHdnVYSE80c1BsQ1lDWTZOd2x6YUdtb0lwcUtsMFBjSGt0OWNPN0w2WlF2RlYzZlUwWldKWW82em5mQkVkT3JDYWdlWkpKcWZvcGIwT0tXRkEwdEZTcFpzZTZrY1AxLXliMVljdmpNSUNNZXJPTGNjYVdTWFFyalVuX3FEVDZjM0hodGpYX1E?oc=5"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-    },
-    {
-     "source": "Ticker News",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHFCSlhWNkVLbFVBbkVQYnVZRVdxNVNRVHh2dFQ3bGxsa0JrdnZ0WXRRektIUHN2NW01QjhuV0JEZ3hFYUdpRDJHeEYwNHRSTks0Wm9MWUFwamhkdGZsUVMxWkt0YWtvekNVdGpaUk9hMjVtNEJsMU9uVUJzSGFIT0FtVzI?oc=5"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
-    }
-   ]
-  },
-  {
-   "id": "5f9eac6d621a",
-   "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-17T00:00:00Z",
-   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in… CISA remediation due 2026-12-20.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0726
-  },
-  {
-   "id": "b31336a0b80f",
-   "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-17T00:00:00Z",
-   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose… CISA remediation due 2026-12-20.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.2396
-  },
-  {
-   "id": "549ea2e5d4c9",
-   "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-17T00:00:00Z",
-   "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened… CISA remediation due 2026-12-20.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0287
-  },
-  {
-   "id": "fe64bcefc279",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T22:32:21Z",
-   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-   "score": 7,
-   "tags": [
-    "Data breach",
-    "Vulnerability",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "Vulnerability",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "0254b078945f",
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-16T22:23:17Z",
-   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "a2dd2a37f24a",
-   "title": "Police Data Breach Exposes Third-Party Risks in Salesforce Product",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkJ0RlFpOE5DNENXemdjUHdoQkZpV0FubU1xb1RULTlYcy1XVkttc2wtNHpkX29LY0pDV0xPb2tFYzRNTlNqa0tlS2xsa2ZjaUhCY2lLX0Fjc2YxZXg0VnFObC1NZ0lLTDRZOVN5V2tjTkFSSUgwSFdERlg1UVQ1Umt1dkVsMEFSWEZj?oc=5",
-   "source": "Mirage News",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-16T22:20:00Z",
-   "summary": "",
-   "score": 12,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud",
-    "Australia"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "3d530e92fc9d",
-   "title": "A hacker claims to have stolen data from 1.2 million McMaster University students",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWkl1a3o0cTZYbFBseWpraGNHX3hYaC0tUGFwZEp6bktuc3h3TDRMOWFLSzcybEZMOUNkYjFLOFB6bWlvSHdtdDNFMm15SDY1STJjeVZnVnBKQld2UWJMc2R3RkgtWTR5SGdBWXNucm9ucU1sVGxkSkRaVDU4NmE1LS1R?oc=5",
-   "source": "Toronto Life",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-16T21:58:50Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "f9bff885c7b7",
-   "title": "Cybersecurity Concerns Take Colorado Real Estate Contract Platform Offline",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRy03NkJ6VUFyZEQ2NVY2bkhFUTlGODhGaVBPZGQzbFBoWm1uUUVhUU93d1Q3NlU0N1BTZkVBcTdLU2xuTGZVSENCYXZibEw0cnZJVmlrNTB5VS1HSWZfcVpKTmh4WVZscUhkV29hMlpON0tqWXhuMzdtS2Y1bHducGNkVmNqY2lHVXo1b2FqUWFLU1BONmZfQk1zOV83bzVzeDJkbW5FOA?oc=5",
-   "source": "Hoodline",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-16T21:47:59Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ],
-   "also": [
-    {
-     "source": "CBS News",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVjFENHItVVFqQ005a0xxN3hXSkZSQ2MyYjFFOHI5Z0dxX0RVeVpMNFZKU0JGcGJEUGdWQ19ZdkQ5M090Y3RtN1dmYkZuN3F3OENRM0c2dFpHaWRaUFRXa2x1VHJPUFZsYVE5SDk4U21QNFlrVE10UjVzYk9haHQ1a2tmSTZJUl9OTmxUUW9uZUVRdEhNUWMySExobTFxb1hYMkphbWN0R3YyZWlmNWRFVzlqcmJMWHI0LUNvTzNDN1dTanIxeGZfQ2swUHdTQQ?oc=5"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
-    }
-   ]
-  },
-  {
-   "id": "0e570f4b2e8a",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T21:37:40Z",
-   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-   "score": 5,
-   "tags": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "why": [
-    "Data breach",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "15568c30b142",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T20:46:03Z",
-   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "548c8e1007f2",
-   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-16T20:38:20Z",
-   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
-    }
-   ]
-  },
-  {
-   "id": "69f115acb15e",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-16T19:26:51Z",
-   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS,…",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0063
-  },
-  {
-   "id": "d48dfdfb3e97",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T18:15:05Z",
-   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
-    }
-   ]
-  },
-  {
-   "id": "2043123c9f6d",
-   "title": "Greenfield police warn of rental scam targeting Elm Avenue townhomes",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGJkUDdfd2VLMkxkbGRfUm4weGVoMC1tSnlIWXRmaGE4QmhBcVRjUzRacnVkWkZWT1psajFrNnBtWXlmVUJnbFRiNWZYbi1HUHgzbmJ2RzVadHdPQzFwT1lEel9rcDZBVDlfTFNXZUxpaVF0V1Z4YVJSYTlFV2lITWlDWVVDNWE2WVZJMlkyTFk2VENGVFBoTW9ZYkM2TDRDcDJ2Xw?oc=5",
-   "source": "Salinas Valley Tribune",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-16T18:00:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
    ]
   }
  ]
