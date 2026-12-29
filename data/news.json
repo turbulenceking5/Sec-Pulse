@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T22:31:04Z",
+ "generated": "2026-12-29T02:01:16Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -15,9 +15,9 @@
   },
   {
    "name": "ACSC (via Google News)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1,
+   "error": null
   },
   {
    "name": "ASD / ACSC in the news",
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 8,
+   "count": 6,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 37,
+   "count": 36,
    "error": null
   }
  ],
@@ -112,11 +112,51 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-28T22:31:04Z",
+   "published": "2026-12-29T02:01:16Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "d98d15f21a0a",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-28T22:51:08Z",
+   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Briefs Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnAyR2Q5OVloTDlrcXdVcFJjTDYzdEZ2eEZ5NjZQdzZCVkgtaHNYc2dlcGdMYkoyM1JtcV85eGVST0J4aWxJT0xHZTJtOG9TcTAzbHBJMGtYTW8wWEMyS2lKUkFEVUU1N0RiaTl2S2R1QWJTNW10TThQZENNYWNyc0R2M3JuSHUzM2FnUzhmazBBZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "4bce7fe3df1e",
+   "title": "Minnesota tax agency breach may have exposed Social Security numbers",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQkVDZk5mblNqM0FYclFOd2laOVpfSUVPclRjRTEtajFJVU5TOER4ZXQzTDdNQ0dMQUxmZ1dJV1R5cHZpUUFGRXdGT0NySWt6a3BvTzFveHgyWGRqZDlDeE5MS1lKUzFSN2ZLa2MzWmFDek12S094aGdGT0RmcEFKd3lR?oc=5",
+   "source": "Star Tribune",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-28T22:32:27Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "4d67993bdc1e",
@@ -263,6 +303,23 @@
    "why": []
   },
   {
+   "id": "31a7ee4e7b5a",
+   "title": "Asia-Pacific faces high cyber alert amid AI-assisted attacks and breaches",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmhLUDVpU2J0THlrUVVlbXFiRE5GMHVVUUs0cXJ4NUx5ek0wcEVlUUlvWmFQNDkwcExxVEFfUC1VTllnQkcwdXFaWmYxSnFUUm9HRjBTOC04eDZ5ZURwQ2h5WjJOOHlwUElQY0xORllVMkVQWHZaaHlIaHlQTUZ0eWN6b1o1Q3NveG9vVUJsakpEd0ZhRnFYYWdYVUpjQUxTeVpVWU5QWFBsb1Z1Mll5c2tlRUg2QnVycWVKd0wwWdIBxAFBVV95cUxNU2NJUWVDejNxODVFbURHanFub1JvTWE4WFpCLWR1dU0yRzl5aXM4RlpLcE9GWEpvUkg5Q2o1Z0lUMnJwaHlJUElxMzFHc0UwUEtvRmxvZlZjQUZOTGZQNm5wMjMxZ3J6T3N6RmhlVEdYQ2V5ZG92LWJwSkxyZ19LNmxGMVJWSXQtWVhZOE82UERPeEkwV2tZWVpLSjl4SDZ1NzhFdEwzQ0FlVmFwSXN5WnFsY2pGdUN3RmpPdFhlVkdidFZk?oc=5",
+   "source": "TechGig",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-28T15:48:56Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "ef7a1a5b4d10",
    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
    "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
@@ -299,6 +356,23 @@
    ]
   },
   {
+   "id": "eaa4753627f1",
+   "title": "Bollywood Real Estate Investments 2026: From John Abraham’s ₹84 Crore Bungalow To Shah Rukh Khan’s ₹37",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcloyYXpITThyWFhlVXRWMUlqd0hSYVdsb0pzdUZCOTlKWkkybFJ2VGNpc2hkUkthVTlJWE1veWttT3hTdnNpTjY1a1dvdnFBSTBzejRpZ2MzdFhtUWZ6c25kMy01NWd5TGdoZ2w1SVBxMXk4VmtRLTE2TEs2b1Bhb19GcWVQcHpWV1BmMEZNcjFNM2g0LXkzcFEzVm1fdnJzdERjTUw2d3BTYTR6ZTVJUDN2SUNtclk1TU03SVVXTU81VnZuUm5JR05HWnd0b0RCTGlFRW9JMEVTNFZCelJIUkpIRkdfUzZYUC1wRzJ4YmhqSnZkcHFJ0gH8AUFVX3lxTE1KeUxzRGJIVXc1dEJBbG5OQ1hpeEtFcHNISHZlZDdfODdQZTFmeDNYQVJMUFo5ZWVkYWM3ZGNtcVBYbmZfTHhSbS14UVJIaTdFV3JxOEVNM1BKMVRPbzJCZThwa3BJQzcyMWhhMGs1Q2hLaHhlSEFPc2hfRGVjd01KQ1NuUVRVYnZoQWdBcW5mTmpZLXppSHhGNUZsOFdJaXlEOUExTmRzSjI3SHFTWXpEa1NZVlRqOWN6SjlBS05mX3ZqdndBQUFYdkowSFNjMXlkN1M3Y2IzSW04NWc2S0VQQm55el9pVnRYSlpQcXQ2Y3pIbGNnbURDUVRjaA?oc=5",
+   "source": "Free Press Journal",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-28T15:30:00Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
    "id": "90f9ffd6b604",
    "title": "Anthropic removes Claude app system scanner after privacy backlash",
    "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
@@ -327,6 +401,19 @@
    "why": [
     "Microsoft 365"
    ]
+  },
+  {
+   "id": "21c9f39503be",
+   "title": "A Tour of Hacktivism in the United States",
+   "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-28T14:30:00Z",
+   "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+   "score": 0,
+   "tags": [],
+   "why": []
   },
   {
    "id": "97aaab849b25",
@@ -937,23 +1024,6 @@
    "published": "2026-12-27T02:36:05Z",
    "summary": "",
    "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "1f6a0ea43be2",
-   "title": "Japan My Number Data Breach Affects 300,000",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnAyR2Q5OVloTDlrcXdVcFJjTDYzdEZ2eEZ5NjZQdzZCVkgtaHNYc2dlcGdMYkoyM1JtcV85eGVST0J4aWxJT0xHZTJtOG9TcTAzbHBJMGtYTW8wWEMyS2lKUkFEVUU1N0RiaTl2S2R1QWJTNW10TThQZENNYWNyc0R2M3JuSHUzM2FnUzhmazBBZw?oc=5",
-   "source": "Briefs Finance",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-26T23:08:00Z",
-   "summary": "",
-   "score": 7,
    "tags": [
     "Data breach"
    ],
@@ -7236,58 +7306,6 @@
    "why": [
     "Identity"
    ]
-  },
-  {
-   "id": "99032686521e",
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-16T13:00:23Z",
-   "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "d0b6930b6246",
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-16T12:54:08Z",
-   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "0c4016648d80",
-   "title": "Rebuild the planet",
-   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-16T11:46:04Z",
-   "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too.…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "022f09b65baf",
-   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-   "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-16T11:31:30Z",
-   "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
