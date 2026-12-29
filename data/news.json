@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T02:01:16Z",
+ "generated": "2026-12-29T07:12:07Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,19 +16,19 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": null
   },
   {
@@ -112,8 +112,139 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-29T02:01:16Z",
+   "published": "2026-12-29T07:12:07Z",
    "summary": "",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "e81137fbc70d",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T04:18:04Z",
+   "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted…",
+   "score": 5,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "c9f91b395dcc",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T04:07:44Z",
+   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public…",
+   "score": 7,
+   "tags": [
+    "Data breach",
+    "Edge devices"
+   ],
+   "why": [
+    "Data breach",
+    "Edge devices"
+   ]
+  },
+  {
+   "id": "94b0dd7a8d64",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T03:48:40Z",
+   "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through…",
+   "score": 12,
+   "tags": [
+    "Data breach",
+    "Identity",
+    "Edge devices",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "Identity",
+    "Edge devices",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "fe77d07c53a1",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T03:36:54Z",
+   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two…",
+   "score": 2,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "fc5254121ab1",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T03:18:00Z",
+   "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too,…",
+   "score": 8,
+   "tags": [
+    "Microsoft 365",
+    "Data breach",
+    "Edge devices"
+   ],
+   "why": [
+    "Microsoft 365",
+    "Data breach",
+    "Edge devices"
+   ]
+  },
+  {
+   "id": "b6e534469736",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T03:17:05Z",
+   "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users'…",
+   "score": 7,
+   "tags": [
+    "Data breach",
+    "Identity"
+   ],
+   "why": [
+    "Data breach",
+    "Identity"
+   ]
+  },
+  {
+   "id": "02f577df0603",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-29T03:01:25Z",
+   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says…",
    "score": 0,
    "tags": [],
    "why": []
@@ -156,6 +287,20 @@
    ],
    "why": [
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Briefs Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObkNFeU1zSTNTanN2eUQtZU5Wa18xWVF6SGE1a3ZhMHA3aXpVM2VzTFFMRDQ1SDlGVm51REpodjNKNFQ1YTZsRHR1UFZzZExhTmtwVVQzcjVVRkt3dHNRNWdFWUVFa0x0cFFzcDYtNVhFN2YwZ1RsUG5pNVRuclduTDltREVTT01lOTYzOGc1cEY5dw?oc=5"
+    },
+    {
+     "source": "www.mltzm.com",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1KeXdGRXEyQ2VyYXA3bmZLSzBWQ0FWY3RHSHQ5Ri1MYnVlcFJVOGtKSkZwSzhtX0VrSlhKMkctTHZwbWZJ?oc=5"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    }
    ]
   },
   {
@@ -482,6 +627,23 @@
    ]
   },
   {
+   "id": "238a6a965159",
+   "title": "Transport, including aviation and maritime assets | cyber.gov.au",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1loN1BMNk4xVVgxX3VPa3o5dU9OeFNjaW9May1jOURWY1dYQmJhWkNNS2dEUmR6Wm9wZDdLYjZhM0I1bi12UVd3MFNHVnhqQWJwSEtsVjkwejdpZS1LWTBkUW5rUDFLX0lOQUM1SDlYbE1YS2dKZnBGYTlHTEN0aHV6VUlxLTljblJtdg?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-28T10:39:07Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Australia"
+   ],
+   "why": [
+    "Australia"
+   ]
+  },
+  {
    "id": "d95980e376c1",
    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
    "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
@@ -492,6 +654,21 @@
    "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
    "score": 0,
    "tags": [],
+   "why": []
+  },
+  {
+   "id": "42eb803b0784",
+   "title": "Consumer Data Right information security incident",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGxVM0JnY0g0MVBILXNKMDFHdFFvano3QS1iTUNpeGtlODNpN2dzTUYxRXJBbWlGTkJOdzdHTGdpdU5uS0ZiMTJWRHVmaGdOR2t1aHJ6c0wxYkxFNl9fUGdsTXNtZWpGeFJzTVZfOWl3R2lJWk5xTU5sMVZnQ2tOMm5HRmo?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-28T08:58:44Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
    "why": []
   },
   {
@@ -7160,151 +7337,6 @@
    ],
    "why": [
     "Real estate"
-   ]
-  },
-  {
-   "id": "6d181fbae688",
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-16T16:56:17Z",
-   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not…",
-   "score": 7,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "e4df2e47d58d",
-   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-16T15:48:55Z",
-   "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-   "score": 3,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
-   ]
-  },
-  {
-   "id": "e5dc704f4f3c",
-   "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-   "link": "https://isc.sans.edu/diary/rss/33632",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-16T15:38:20Z",
-   "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "e6870311d610",
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-16T15:16:11Z",
-   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "d258602b7fee",
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T15:00:10Z",
-   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-   "score": 5,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "f8741f938242",
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-16T14:46:24Z",
-   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "778c950778a0",
-   "title": "City lottery players hit by personal data breach",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rVTg5SXIwSkhITUttelN3OU1qNXZyajZSM3M0U2xGNVZQb2VUN1NDa3dQZ0NaVW92YjAyeHJNTkxJUG8tMlNNczRsNWdNamFqZ1J0dnJtZGYwYTVFak1Fc2pWNmJaa212TEtseVo2ZXpSeHMteWFOMGRXR0xyd2s?oc=5",
-   "source": "Yahoo News Australia",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-16T14:02:33Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "49379f800c97",
-   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-   "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-16T13:05:45Z",
-   "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "795c2344da19",
-   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-16T13:01:09Z",
-   "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-   "score": 2,
-   "tags": [
-    "Identity"
-   ],
-   "why": [
-    "Identity"
    ]
   }
  ]
