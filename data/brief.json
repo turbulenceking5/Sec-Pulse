@@ -1,15 +1,30 @@
 {
- "date": "2026-12-28",
- "generated": "2026-12-27T22:33:22+00:00",
- "title": "Sec-Pulse brief - Mon 28 Dec",
+ "date": "2026-12-29",
+ "generated": "2026-12-29T02:01:28+00:00",
+ "title": "Sec-Pulse brief - Tue 29 Dec",
  "items": [
   {
-   "id": "54721473277f",
-   "title": "Electrolux Australia Online Stores Hit by Hackers, Credit Card Data of About 18,000 Customers Potentially Leaked",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12elp5QzAwSUthclBDSFYzRGM1aHVfQkNJZ2xCbmc5MFI4U0pGNVRtV0Z0U2F6c3hZTFphRWc0NWJhbVA2aVgwSFhNSFdXTzVRaWdLNk5hSmFWcXBJNjdZeXB4ZnZqMWRpQWpTTmp1eEpZLU93R1E?oc=5",
-   "source": "BigGo Finance",
+   "id": "7eaa7eb58abd",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-28T17:00:39Z",
+   "score": 14,
+   "tags": [
+    "BEC / payment fraud",
+    "Actively exploited",
+    "Data breach"
+   ],
+   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started…"
+  },
+  {
+   "id": "840b26afe4cb",
+   "title": "Australia's Home Affairs Breach Shows Why APAC Public and Private Sectors Must Treat Every Public-Facing System as Critical",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMWVsQkZOUHRIeklFWkdSQU94RmVhM2lueDhkY3B1cnZfWWZlNlRTNVdEclI3Z2JSSENTZXBFWEZhTXRJLS1PTWZoZTU3bzRIdHBWLTV4QXJVdVZfQzBHSzdjM2lGRER3RnFVSEZRVktwelNYVzNWUWpUaFduNTBlT3I1RDJMREE3cXVldzBVcF9lb19zXzZnUWFNZ3JldzZYR2UyTnczZlhfWG5RTkpQTEdxV0xWTjR2YnFSTHgzdEdXUDVCUHZMNlZHQmRBMnBncWo1bTJHMFlLZzlBX1hGaFRYcG1nUUpxZ1dUS2NsMA?oc=5",
+   "source": "SecurityBrief Australia",
    "region": "AU",
-   "published": "2026-12-27T15:05:00Z",
+   "published": "2026-12-28T01:11:00Z",
    "score": 13,
    "tags": [
     "Australia",
@@ -18,12 +33,12 @@
    "summary": ""
   },
   {
-   "id": "a4a73c60f5ca",
-   "title": "Twimmo: 1.2 million real estate records claimed",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQamIxMWE1ZzRTZ0JBYXdqdjdLUXM4MHVoSW5SQmxMNlNWWlZ4VzhrejNRNDlrbHJ3dmdNVWFyUWVkc1RRN3FfM0NHeFlUU2RHR1RoWkFEWndJVHNPR2hkeEtSZndCNDgycHBjY25FY2p1bFFhdjc4dTJwM0gyWU95WDdiaTdZbEFSLTNGczE4NUN5YmpxWHl3UFRKREVrY2Zpd3VCZEFXNEljOHZTQnc?oc=5",
-   "source": "French Breaches",
+   "id": "127ab55bdd32",
+   "title": "Consumer Commission Dismisses Man’s ₹3.87 Lakh Buy-Back Claim Against Real Estate Firm Over Failure To",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVlZuUlpEeTBkRXVETm96UWV6OTEwQnFYeUdMTFpKby1zamZ2VUU0YlBKQ3J6dy1oVUZqUHZGeGRUOTJPdEtpOHF0TlZ2aDE5VEdhUDNOMUwxWFZSZVRmUHg4V0hCdnJqOUxJYTFBeGFrWWpSNzg2NjZqRnFoVkx6SWxOWnRVTnZTcFhZNG9aNW5xVV9HWnBBZmhDWlBTcXZDMGRmdE1DYTJLYXgwLVVhSHBqcHl1ZEtsWnNzNXZRZWlvakprSHNBQ3M0R2htTFplR19HTFo0eG5weVdaYjVSVFZCTGN6azdTaWdVbWtwLXZGZ9IB9wFBVV95cUxNb1pfNjVQY3M3Q09iWTZaUTRFSmFyOXZNbGlqZUZnYnJHMUpkYmNPVks0UWFLVGJUbklabHpCeGV3ekZEMnItWnpESkhpNS1QdEluMEJQcmJjekJpdy0wdi1kdUJxWFZHOWg1amN1Y2c0NjlaLWw4UFhCejQ2eDJKZkJJWnpCbER3OGJBcDJSbndpcDRkMm5nUGxxZUd4d05zdl9FN3ZTUkQzTm1BYWhfY2U3bkFBMVdyQU5JWEdzTzlpdVdoLVZPZkFJWkhDZzBvYjU3Q1ozLXltR2hxWDczN05qRF9MNjI0TzBoNlZQSXpPR2JmWXdv?oc=5",
+   "source": "Free Press Journal",
    "region": "Global",
-   "published": "2026-12-27T17:39:00Z",
+   "published": "2026-12-28T16:42:17Z",
    "score": 10,
    "tags": [
     "Real estate"
@@ -31,52 +46,39 @@
    "summary": ""
   },
   {
-   "id": "a1aede6d6665",
-   "title": "Russian Missiles, Drones Breach NATO Airspace [Global Morning Briefing]",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYkhxOGVad2dkZ0VfVjdjcnhvOEMyMkpkaUtVUWJNZTdaaDdhRFc4eUdGY2NFbmppTk1PNDUzdXNpeGlHQWdOcGN5UGVsVFBHSE1IM1hId1pvS0dtOEpXeXQzb1NWRXJfM19jRTdkbThLbjNWcnJlb2FXcGhuSFpmZHdaUmJiZG4xdEx3bzNaaGVmdEtjYU1sb0RteXFjblMy?oc=5",
-   "source": "Seoul Economic Daily",
+   "id": "eaa4753627f1",
+   "title": "Bollywood Real Estate Investments 2026: From John Abraham’s ₹84 Crore Bungalow To Shah Rukh Khan’s ₹37",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcloyYXpITThyWFhlVXRWMUlqd0hSYVdsb0pzdUZCOTlKWkkybFJ2VGNpc2hkUkthVTlJWE1veWttT3hTdnNpTjY1a1dvdnFBSTBzejRpZ2MzdFhtUWZ6c25kMy01NWd5TGdoZ2w1SVBxMXk4VmtRLTE2TEs2b1Bhb19GcWVQcHpWV1BmMEZNcjFNM2g0LXkzcFEzVm1fdnJzdERjTUw2d3BTYTR6ZTVJUDN2SUNtclk1TU03SVVXTU81VnZuUm5JR05HWnd0b0RCTGlFRW9JMEVTNFZCelJIUkpIRkdfUzZYUC1wRzJ4YmhqSnZkcHFJ0gH8AUFVX3lxTE1KeUxzRGJIVXc1dEJBbG5OQ1hpeEtFcHNISHZlZDdfODdQZTFmeDNYQVJMUFo5ZWVkYWM3ZGNtcVBYbmZfTHhSbS14UVJIaTdFV3JxOEVNM1BKMVRPbzJCZThwa3BJQzcyMWhhMGs1Q2hLaHhlSEFPc2hfRGVjd01KQ1NuUVRVYnZoQWdBcW5mTmpZLXppSHhGNUZsOFdJaXlEOUExTmRzSjI3SHFTWXpEa1NZVlRqOWN6SjlBS05mX3ZqdndBQUFYdkowSFNjMXlkN1M3Y2IzSW04NWc2S0VQQm55el9pVnRYSlpQcXQ2Y3pIbGNnbURDUVRjaA?oc=5",
+   "source": "Free Press Journal",
    "region": "Global",
-   "published": "2026-12-27T20:45:17Z",
-   "score": 7,
+   "published": "2026-12-28T15:30:00Z",
+   "score": 10,
    "tags": [
-    "Data breach"
+    "Real estate"
    ],
    "summary": ""
   },
   {
-   "id": "06d5eb1365a2",
-   "title": "French Company Accuses You of Breaching an NDA: Contest the Breach, Cut the Penalty and Limit the Damages",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWdoLUp2eWtjNTNPWmRDMHJ4dERLNHktdngtNGJkUXl4d1d1bXAtWm81aW13TzRxZHVDSlotbGd4Y1d4YnIxOTBqeno3T21Vd085UkZ1VjVsVF91dXNjMlN1UzhNTkVGa3h5d0hJSDVaVldFQ04yRTI0OW1mb1JfS2NwRm5NdzlndTFYNDItZDZzX3N2aW1jMEFsdnA0RDFWLVZRM3pyelI4Nk44RTBpMHRob1lBV3BKbU9ieg?oc=5",
-   "source": "Reda KOHEN",
+   "id": "b206140faaa4",
+   "title": "Lojii (Neoteem) hacked: warning over fake bank details and rent payments",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjduZmxCZGdOb0syZXpTWU5KcjNxZkpVYnhWZmtrNUNkclc4elJUb0VsQ2FneEd3MW1YejVJLVBPOUpzOEl4ZjNlbHk4SWVHZ2FCa2NsSHY5cXV5MkNybjkzRGlNUzBPNzZ1Zmw1b2YtS0hGQUZfcEN6UG1mamhrcEpyZEZEeDFuVlQtT3lvNWlaSVZJN3FzUUZYakVVWktzRlVOeVJlQzVrOFdqdDllY2NB?oc=5",
+   "source": "French Breaches",
    "region": "Global",
-   "published": "2026-12-27T10:35:00Z",
-   "score": 7,
+   "published": "2026-12-28T16:26:00Z",
+   "score": 9,
    "tags": [
-    "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "a9c8406d28e8",
-   "title": "Russian Missiles and Drones Breach NATO Airspace, Rattling Europe",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbGc2dTQ5Q2lZdzJIQkFJblA0SHhrd2htMDVOekFIVVZCUVE3ZHU0SVNuLVJTVEJsRm5aa1J0V3NjakZMdGd1dWQ2Tm9BUHQ1X011YjhMNGV3NjlaUmIwVjdhcDk2bnNOQ3VSNnVQMjRVcHlVc09IaGliSDRCY096ZWJ4UVlSN083UjUwVWM4MTR2Z25WVFBZZy1mcWJfQQ?oc=5",
-   "source": "Seoul Economic Daily",
-   "region": "Global",
-   "published": "2026-12-27T08:29:41Z",
-   "score": 7,
-   "tags": [
-    "Data breach"
+    "BEC / payment fraud"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 19,
+  "recent": 37,
   "au": 1,
-  "kev": 0
+  "kev": 3
  },
  "lesson": {
-  "id": "2.7",
-  "title": "Tooling: reading a vulnerability scan report"
+  "id": "3.1",
+  "title": "The incident response lifecycle"
  }
 }
