@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:39:33Z",
+ "generated": "2026-12-30T23:52:31Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null
   },
   {
@@ -45,9 +45,9 @@
   },
   {
    "name": "iTnews Security",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 1,
+   "error": null
   },
   {
    "name": "CISA KEV",
@@ -112,11 +112,30 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-30T23:39:33Z",
+   "published": "2026-12-30T23:52:31Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "b7d4aa27d603",
+   "title": "Equifax Australia Breach: What It Means if Your Credit File Was Accessed",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMHQ3eHExbDdkQ1YtSkFaeXdrRTdEZEZEX2pTaEw1NmF1WDVoOGNkWnJYMzNZTm1xdk96NmxyN1lkR3lqN2pnQWVObFRidWZrWXRFeG1QdDVUaWxfeDd3S29DUVlUODZKYlkybld6cWNac0t3T095ajd2SmJxQnoySDhLOXBzeUJOX0lYM0VwMk5ka0lQeV80Q1VxbFhWUmhUTk1OMUJ6OXlTODVCWW1OeWN5dXo?oc=5",
+   "source": "Around Prague",
+   "feed": "AU breach news",
+   "region": "AU",
+   "published": "2026-12-30T23:29:38Z",
+   "summary": "",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
   },
   {
    "id": "22494c23da08",
@@ -7282,26 +7301,6 @@
     "Vulnerability"
    ],
    "epss": 0.0245
-  },
-  {
-   "id": "4b399dbff893",
-   "title": "CVE-2026-146859: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-18T00:00:00Z",
-   "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the… CISA remediation due 2026-12-21.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0556
   }
  ]
 }
