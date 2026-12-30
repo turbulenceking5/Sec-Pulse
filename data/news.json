@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T23:50:05Z",
+ "generated": "2026-12-30T06:34:33Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -34,13 +34,13 @@
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 6,
+   "count": 9,
    "error": null
   },
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -112,11 +112,113 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-29T23:50:05Z",
+   "published": "2026-12-30T06:34:33Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "0def7276f830",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-30T05:18:45Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws…",
+   "score": 9,
+   "tags": [
+    "Actively exploited",
+    "Data breach"
+   ],
+   "why": [
+    "Actively exploited",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "53e83c76f3dc",
+   "title": "KKR Real Estate Finance Trust Inc (KREF) Share Price Today, Live Chart and News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DRkZQaW1KWTJYM3VOTXR5Zzd4MUIwNkVIUVNUSkVPVTktSHUwT044dlRDYmZybnhmbzJyNWJ5c3NsR00ycDBfeC1udmg0blNsUU9GUVNyVHU?oc=5",
+   "source": "TechGraph",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-30T04:52:30Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
+   ]
+  },
+  {
+   "id": "6e18c74c92a4",
+   "title": "Neowiz Pmang suffers hacking breach; user ID, CI, and DI data leaked",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56dTA3OTZVZkd4WWo1YnhmNGhTbF9Hc1QzNVAwaWpBRVU0Z05ZcnM0OFhkM2lNN3RPSHNENkk1Y0JQcnVYSlozMTcyUXc0TEhwSDNaNnVIbE1QMnFsMFlNVU93?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-30T03:20:03Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "00f96adf4335",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-30T02:38:42Z",
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the…",
+   "score": 7,
+   "tags": [
+    "Data breach",
+    "Identity"
+   ],
+   "why": [
+    "Data breach",
+    "Identity"
+   ]
+  },
+  {
+   "id": "878a53f7d9e3",
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-30T02:00:00Z",
+   "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "c928709a7fd4",
+   "title": "French Provider Failed to Deliver the Result and Says It Only Owed Best Efforts: Contest the Defence, Prove the Breach and Recover Your Money",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLURRMmlOOWVQVC1HWGJicnozUXBORzhOQmVrQ05Qd1BScmRnOWRSR0dqbTEyUThYYVlFckprZWRfR2dqa0pGRWI0MjZYSVhta2JGOWk4X0M0U2U5YXByU1oyNnpqOGx4Um9YeDhFYjRRa0VYTkZYT3hwbjY3QU9jeGRTM2RnNlA1cU5wMmo4bDRkakdWS3dadVhBUktDU0R3TVF5cmdaZkhBSkh5V21oa2Jid2RMSkI0bjZhWnFBQ3hSWmdCSWFNS2syMTVwRVJSYkd5WjlTVUY2bHV2cV9DSTJIV3A?oc=5",
+   "source": "Reda KOHEN",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-30T01:38:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "46ddb5d571c3",
@@ -315,7 +417,7 @@
    "id": "7e56ca990be0",
    "title": "FIP Syndic: data leak at its IT provider",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkFvQVZsZ2pEVUZUdFBYRGNZNnVnQXZ4VWdKYlRlTnMwQWJXT3BpeU1ZUS1RQjlFYlFWQ2pKQmRiZzdnZnY2NDVreXd6WHNuN0lHY052bHQ3WWwtN2R5eXd0WExnYmFncmkzZmFxVnFqZE03N1E5dkV1S2YyQ3B6LWx2cjhJQ3o5aENYdHNRWGk2ZXFLTjRtZEZ6cF9CZ09CaUFMb1JoaHh3aEdtcUpiNUdrUHRTZnVaalo3eg?oc=5",
-   "source": "French Breaches",
+   "source": "FrenchBreaches",
    "feed": "Real estate cyber news",
    "region": "Global",
    "published": "2026-12-29T15:01:00Z",
@@ -371,7 +473,7 @@
    "id": "2723fc99c5e3",
    "title": "Real Estate: Icade Promotion alerts its customers after its provider Kaliti was hacked",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdF9aYlduWE1Fb3RleTRWTmtHZHF5UG52cU50dnVWaFNKLUpoemZVY1UtZHZRbmlnVlJNMDRUSTdzTldtblFqbjRDejM1cGI2QkdVbjVWUkVsaHB4X0ZNWkhhTzRUR0VNMFV6a1VFTVdfYjZGM3JvbGo3Q1dQYmZPaEptXzBtMXFTMmJGREZITnJrbldpcklTcXRCTjg1bDRIb3ZZNDh5bWtHQQ?oc=5",
-   "source": "French Breaches",
+   "source": "FrenchBreaches",
    "feed": "Real estate cyber news",
    "region": "Global",
    "published": "2026-12-29T13:40:00Z",
@@ -650,6 +752,23 @@
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
     }
+   ]
+  },
+  {
+   "id": "8fa11e4ab81b",
+   "title": "Are Pakistani Universities Safe From ShinyHunters Ransomware?",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RZ25FQTM5VTA0elg3SmRnNHozY1o4NEpva3p5WHBmZ1BObkRNV0FiNTRubnl5VWcwUVBIczVsQS0wQ0V2RjJkc0J0MGdCbzFBTWdxTmVUNjVtQ0JTbUdoS0N4SFJaZ1ZZdWRPTGFEdGl3WE0?oc=5",
+   "source": "TechJuice",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-29T06:54:14Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Ransomware"
+   ],
+   "why": [
+    "Ransomware"
    ]
   },
   {
@@ -7180,140 +7299,6 @@
    "why": [
     "Data breach"
    ]
-  },
-  {
-   "id": "f0b359787748",
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-17T12:57:41Z",
-   "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "09daa46bdf04",
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-17T12:40:00Z",
-   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "4181c01c2849",
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-17T12:34:51Z",
-   "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-   "score": 5,
-   "tags": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "why": [
-    "Data breach",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-    }
-   ]
-  },
-  {
-   "id": "d38ef773975d",
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-17T12:21:42Z",
-   "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "74f4283e2733",
-   "title": "Get cyber ready before Christmas | cyber.gov.au",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONVlJM3V0TURIeExrdjMtV3lvVEFZNHNiUkdWWnVVYzIwWEEtX1JIekR1RXgzUUVYNnE4ejdjWDYxUnJXaDdYZDJKUGl6OTg0THVvd09vX3Z1SUxJeHpoZDF0VDB2V0kwbVUyd2NoNA?oc=5",
-   "source": "Cyber.gov.au",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-17T12:00:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Australia"
-   ],
-   "why": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "018756289380",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-17T11:53:15Z",
-   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.8079,
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
-    }
-   ]
-  },
-  {
-   "id": "f2212cad88c0",
-   "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33596",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-17T11:41:08Z",
-   "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-   "score": 1,
-   "tags": [],
-   "why": []
   }
  ]
 }
