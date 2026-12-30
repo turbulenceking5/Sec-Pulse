@@ -1,23 +1,63 @@
 {
- "date": "2026-12-30",
- "generated": "2026-12-29T23:50:13+00:00",
- "title": "Sec-Pulse brief - Wed 30 Dec",
+ "date": "2026-12-31",
+ "generated": "2026-12-30T23:52:38+00:00",
+ "title": "Sec-Pulse brief - Thu 31 Dec",
  "items": [
   {
-   "id": "524da6f3b0aa",
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "source": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-29T08:14:58Z",
-   "score": 12,
+   "id": "145c5485a5d1",
+   "title": "ReconX Finds Ransomware Group Rhysida Selling Passport And Australian Council Data From Melbourne’s Merit Technology Breach – SMBtech",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUFJtOVlpRkVLd28zdkpVU0Z4S29PcnBXWkZpVzQxMDRfcHJqRS01UmFXUUtPY0ZJNXJGZnR6R2Y4NU1PMHBzQUJvRWI3TzJxby1vUk9JNHUtZ1E4cktQbDQxZzR0R3hWeG15M0ljakhpVUQ2MWVldG1zQnB0VTlxaFBFQjdYdHhSM0xvVUpta1FEdlE1ckVtZWUwMG1aXy1NdnRLMlhIVDBibXFYN3U4TndtRjhnWEFzNGZ5NTNVWUVCckhOZnRKWVowNEZkczh0SVV3?oc=5",
+   "source": "SMBtech",
+   "region": "AU",
+   "published": "2026-12-30T09:30:24Z",
+   "score": 17,
    "tags": [
-    "Data breach",
-    "Identity",
-    "Edge devices",
-    "SaaS / cloud"
+    "Australia",
+    "Ransomware",
+    "Data breach"
    ],
-   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]"
+   "summary": ""
+  },
+  {
+   "id": "b7d4aa27d603",
+   "title": "Equifax Australia Breach: What It Means if Your Credit File Was Accessed",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMHQ3eHExbDdkQ1YtSkFaeXdrRTdEZEZEX2pTaEw1NmF1WDVoOGNkWnJYMzNZTm1xdk96NmxyN1lkR3lqN2pnQWVObFRidWZrWXRFeG1QdDVUaWxfeDd3S29DUVlUODZKYlkybld6cWNac0t3T095ajd2SmJxQnoySDhLOXBzeUJOX0lYM0VwMk5ka0lQeV80Q1VxbFhWUmhUTk1OMUJ6OXlTODVCWW1OeWN5dXo?oc=5",
+   "source": "Around Prague",
+   "region": "AU",
+   "published": "2026-12-30T23:29:38Z",
+   "score": 13,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "fdd00fb9a627",
+   "title": "Queensland Health Data Accessed In Latest Breach",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OdVRlNHI2R1BqLTBtVzhXRkRwX05yYXppUFliOG9UYXY3bVV6QlpOcS1GZ1BRQUZndkN5MmpBYjRaT0U5RnV0a24wVHNORmpNSVJTSnlBSnUyRVlEcVdRS1FQb0pYaDNNc3Z1dktkR3hEY2lBX093eg?oc=5",
+   "source": "Silicon UK",
+   "region": "AU",
+   "published": "2026-12-30T08:00:27Z",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "53e83c76f3dc",
+   "title": "KKR Real Estate Finance Trust Inc (KREF) Share Price Today, Live Chart and News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DRkZQaW1KWTJYM3VOTXR5Zzd4MUIwNkVIUVNUSkVPVTktSHUwT044dlRDYmZybnhmbzJyNWJ5c3NsR00ycDBfeC1udmg0blNsUU9GUVNyVHU?oc=5",
+   "source": "TechGraph",
+   "region": "Global",
+   "published": "2026-12-30T04:52:30Z",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "summary": ""
   },
   {
    "id": "f5ccb0b9996f",
@@ -31,56 +71,15 @@
     "Real estate"
    ],
    "summary": ""
-  },
-  {
-   "id": "d93ab8ba10c8",
-   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-29T20:36:45Z",
-   "score": 10,
-   "tags": [
-    "Actively exploited",
-    "Data breach",
-    "Vulnerability"
-   ],
-   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
-  },
-  {
-   "id": "2723fc99c5e3",
-   "title": "Real Estate: Icade Promotion alerts its customers after its provider Kaliti was hacked",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdF9aYlduWE1Fb3RleTRWTmtHZHF5UG52cU50dnVWaFNKLUpoemZVY1UtZHZRbmlnVlJNMDRUSTdzTldtblFqbjRDejM1cGI2QkdVbjVWUkVsaHB4X0ZNWkhhTzRUR0VNMFV6a1VFTVdfYjZGM3JvbGo3Q1dQYmZPaEptXzBtMXFTMmJGREZITnJrbldpcklTcXRCTjg1bDRIb3ZZNDh5bWtHQQ?oc=5",
-   "source": "French Breaches",
-   "region": "Global",
-   "published": "2026-12-29T13:40:00Z",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "79b5997b2ed2",
-   "title": "Cyber Stocks Spike After Alphabet Discloses Gemini Testing-environment Breach",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1hhMXgyX2dwRGhGRzctaFVpTTBQeVNCdS1nSlNpbGpzdFBYa01ITF9aY0xQTVB2YjhvbjBjS2RTX3RDb01vRmloMllkVlk2bEZOMnRsRnhCQTFhNE9rS2dWTUtfaTluZUZqcEtyUm9FaEtmejJVZ1Z2Z2h6R1lwel9mUkdxbTI2b3RudmpuLXYzZw?oc=5",
-   "source": "Briefs Finance",
-   "region": "Global",
-   "published": "2026-12-29T22:37:00Z",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "summary": ""
   }
  ],
  "stats": {
-  "recent": 44,
-  "au": 0,
-  "kev": 4
+  "recent": 46,
+  "au": 3,
+  "kev": 8
  },
  "lesson": {
-  "id": "3.2",
-  "title": "Detection, analysis and evidence handling"
+  "id": "3.3",
+  "title": "Containment, eradication and recovery"
  }
 }
