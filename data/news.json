@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:52:31Z",
+ "generated": "2026-12-31T06:27:18Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,13 +22,13 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "OAIC / Privacy news",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "Krebs on Security",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -112,11 +112,62 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-30T23:52:31Z",
+   "published": "2026-12-31T06:27:18Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "f4e48ab6d466",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-31T01:18:44Z",
+   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment…",
+   "score": 2,
+   "tags": [
+    "Identity"
+   ],
+   "why": [
+    "Identity"
+   ]
+  },
+  {
+   "id": "bb24f9e261ef",
+   "title": "Hackers targeted Anthropic around the time of the Google breach",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT055UGZjR1RyUDNSQXZ3aFZXa0liN3UtbFM3UkxNVkhoOVpKQ0g3SnhLS0RhUE9qZjVrNFFPeXE3LTIzVXNSNGVmN185MWxobC1QOHRCNFB1WVpndHNaX0xZZDdiZlBQdFlpcVMtcnBZaXVFYnBmVUwtUi1DTFlSNE5NT3FBZGVzOFJvQjg3dUlZSXQ2QnhoOXJlVHJtM1oxVnk0TkxocHFhX1U2LVZDMVo1OTlLc0xJc2c?oc=5",
+   "source": "Around Prague",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T01:05:27Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "4c4067ff493c",
+   "title": "Google breach ‘a wake-up call’ for Aussies; Microsoft AI chief warns of ‘loss of control’ event in 2027",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWjEzNmJBWlVBVk9vZ01nSXotUzVfYWtPTWlFT3NrSmx0ZV9RNDdOUk1qbHRjRXJTVXhYaXlWTXhaYlQ5ZnJqRlVpc1JKbk92S3BTa0ItUHJuWEZvRHV0NkJlekZJUGwxTW0yM1JxVEhKWFFUdTJ3Z0hORlg5OEFQMG13TEhsTnBfZGxTZXE3bnFTSzFYam5uZkxsYnI1MHIwS1NOZmlFT1otcENNM1BVTk5fZnc5cTJtM19pV3RjQXZRVVBNWFgyWThTanJwcTY2bm1HdlZIeHZRVUpTS2ptQ2RNejVQdW5aZ2VOaXJDcnRNY0x0?oc=5",
+   "source": "The Courier Mail",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T00:48:17Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "b7d4aa27d603",
@@ -168,6 +219,23 @@
    ]
   },
   {
+   "id": "009006ef03bd",
+   "title": "Consumers urged to check credit scores after Equifax breach",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVFDY0s4NENkVGNjM2xWTDFjeFh1V0w0VDBVWW5qX245ZWQ1QmxTM29LOFNpWHlBLWRSTjBLdHEtT3NvcU52UGdxNVlEM1lVZDVySjRwT2JnMkNJZTFxNndVSDFJWmZlUVR1WF9yM2NqVXlHX0Y0RURmaGh0SEM4c2p0cGpOZWU0V1lMNDd3REw4aWF4OFRNbmlNRQ?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-30T22:12:35Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
    "id": "5a0d4f048784",
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
@@ -201,6 +269,12 @@
    "why": [
     "Edge devices",
     "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    }
    ]
   },
   {
@@ -1190,6 +1264,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
     }
    ]
   },
@@ -7221,86 +7299,6 @@
     "Vulnerability"
    ],
    "epss": 0.0138
-  },
-  {
-   "id": "cd6ee4f63cb4",
-   "title": "CVE-2026-152070: Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-18T00:00:00Z",
-   "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation. CISA remediation due 2027-01-01.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0092
-  },
-  {
-   "id": "79661c01de94",
-   "title": "CVE-2026-152079: Acronis Acronis Backup — Acronis Backup OS Command Injection Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-18T00:00:00Z",
-   "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. CISA remediation due 2027-01-01.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0317
-  },
-  {
-   "id": "a228ddf7f386",
-   "title": "CVE-2026-146888: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-18T00:00:00Z",
-   "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. CISA remediation due 2026-12-21.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0384
-  },
-  {
-   "id": "4c6312377439",
-   "title": "CVE-2026-146868: Mitel MiCollab and MiVoice — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-18T00:00:00Z",
-   "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially… CISA remediation due 2026-12-21.",
-   "score": 4,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0245
   }
  ]
 }
