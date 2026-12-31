@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:14:32Z",
+ "generated": "2026-12-31T23:38:49Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,13 +28,13 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
@@ -82,7 +82,7 @@
   {
    "name": "Microsoft Security Blog",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "name": "FIRST EPSS",
    "ok": true,
-   "count": 35,
+   "count": 34,
    "error": null
   }
  ],
@@ -112,11 +112,28 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-31T17:14:32Z",
+   "published": "2026-12-31T23:38:49Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "d8e15388f739",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "source": "Microsoft Security Blog",
+   "feed": "Microsoft Security Blog",
+   "region": "Global",
+   "published": "2026-12-31T20:00:00Z",
+   "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+   "score": 4,
+   "tags": [
+    "Microsoft 365"
+   ],
+   "why": [
+    "Microsoft 365"
+   ]
   },
   {
    "id": "8270ffa0d3ea",
@@ -261,23 +278,6 @@
    "why": []
   },
   {
-   "id": "09e8304026aa",
-   "title": "Peter Alexander reveals customer information taken during cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3l1S3drY2VUZC1LNnhKalFrLXNUYXlYNjNRcWZmUlFKZlg1bXZlYjM3dDg5LXZONXY0TUFMUkJFNWd2RDVVMGFxWkZrV2xiMEpVb1BwZ1ZBanhLVXlUa0JEVDNUMHpDMU52a3lHNUFCRlFpZ0R3bHVqWnBkcF9hM01ycXlXV1dzRzZQOVRadll3dUk3UE5QanNycGtsSkwxbXg5blY2VVplY3NBamFfLXNrU05JaWFiY3Y1cdIBwgFBVV95cUxPN3lmY2w3dGtoTC1UWXRGR3I0R0prTnNNam9MRHVOMFo5M2pGaDNzNkR5UFJKQzA0X3Fham16TlJyR3ZJUjhEaWlhbElWRnExbUNieWx6NHdwbFRqWVYwOG55dzVrLVY1R2g0MXlXcTB6NjdjQzB6TWlNN09wSlQ3N1pjaTFOMUgzc3BxcklOMGxrWXJjVFFCQ1VlUTdzOG1kellHUzY4alN2SWV6aUFGRWlxcEFZZGNSUEp0VlhoOWZxUQ?oc=5",
-   "source": "7NEWS",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-31T12:05:00Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
    "id": "c925fe82a2ab",
    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
    "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
@@ -289,6 +289,37 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "21aa5c9be0f5",
+   "title": "Google Says Hacker Stole Gemini 4 Code in Christmas-Period Breach — New Turk Post",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSl8xV3BGZnE4MTJ6RHc3YTFSV2xDSGJuMENnUG5yZk05YWNwUDJNTjl3cjVnejFZZ1VGRzNKbU5Fak9LNkFTOHlsNzZZc0UzTFNfVVBMSV85Umt0MU9jWWtua1NkS2RNeHRSSmRPVDNTcjgzdkZ6Qk01Z3dhUEFtaHdLbjNEWnNjLXlFNFVUZlgtN19IU0ZabUZlNVBTVnBNR3BkZ1NqaDJySFcwTS1xUA?oc=5",
+   "source": "نيو ترك بوست",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-31T11:41:12Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+    }
+   ]
   },
   {
    "id": "b76ed3709a18",
@@ -351,6 +382,40 @@
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "2c88de238072",
+   "title": "Cyber breach hits major retail chain",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQM0JkQlYyb0U5OVpFaVFGaE9fMFpGb0hnb0Y5d0xMeGgzTlg0OFdIbDV1a0hUVUZ1WVY2bzgxcWItLXk2Q3owYVNWZXAzOE5uOXhWdE1aNFptbHRyekJjTkl1M3czUWFzTnMtcDZCc0RzWjh2cGpQejU5MWx6LTVCX3kxdFMyMHpZNWtETXJBUUJyVzlfcU9peWg5RDlvRjZtMGdNU3ZqUzA3c1ZTYWh5TXdiTC03WFlzbVlERzc3TFRiUTNiV0NaakJsamloZ3Z2WnRDS2ZQVEltRjFYS0tmeFVGeHU0SGdXTkI0UnhJUWJGbV8wdHFOSXkyeE9FVzJHZXpGTFh4dVIzcXROelFuTWRMQU5sZ2paZXRJ0gGgAkFVX3lxTFBOOTFMbjFIcWo4VGJpM3piNktLa05ISEFwY0x1SFNfUldfTjZyS0Z6em4zYTJ0bXR5QmhXOWpNZjVCSFJCa2ZtalZ5Y0Fva1ZsZWIwUDhoV25XdDFia2JBX2VPazRSay1UZjdRYmxpbDl6cllCaV84dHM3dG4tLXFGcDhXVHZkZkVtbkp2T2pxNlVIRkNEcVV6M2h6X2p1V3I5Y0NFVUZaYnpDZlB2bEkzd2Rua2ZlYko0OF9lZFlNSTRuVzZHbDE3ZGxZd0QtSUtzbEgyNDRsTmdfTjFua3V5R3FPR09jQnBFUGNDSnlHUXF3by1uX0F2a2lqNzZsTGdQSDZzeGM5MFVpX3A1STV1dHBPRXRVcUVPcVM2VGZ6NQ?oc=5",
+   "source": "News.com.au",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T09:53:23Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "09e8304026aa",
+   "title": "Peter Alexander reveals customer information taken during cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3l1S3drY2VUZC1LNnhKalFrLXNUYXlYNjNRcWZmUlFKZlg1bXZlYjM3dDg5LXZONXY0TUFMUkJFNWd2RDVVMGFxWkZrV2xiMEpVb1BwZ1ZBanhLVXlUa0JEVDNUMHpDMU52a3lHNUFCRlFpZ0R3bHVqWnBkcF9hM01ycXlXV1dzRzZQOVRadll3dUk3UE5QanNycGtsSkwxbXg5blY2VVplY3NBamFfLXNrU05JaWFiY3Y1cdIBwgFBVV95cUxPN3lmY2w3dGtoTC1UWXRGR3I0R0prTnNNam9MRHVOMFo5M2pGaDNzNkR5UFJKQzA0X3Fham16TlJyR3ZJUjhEaWlhbElWRnExbUNieWx6NHdwbFRqWVYwOG55dzVrLVY1R2g0MXlXcTB6NjdjQzB6TWlNN09wSlQ3N1pjaTFOMUgzc3BxcklOMGxrWXJjVFFCQ1VlUTdzOG1kellHUzY4alN2SWV6aUFGRWlxcEFZZGNSUEp0VlhoOWZxUQ?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T09:08:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "e18599940cbb",
@@ -454,23 +519,6 @@
    ]
   },
   {
-   "id": "d0bd21dc159c",
-   "title": "CommSec customers have passport details stolen in third-party hack",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTY2Q0dWYjYtZGdnSndmWk1uNExXQ2dJUG1SQkF6RW9HM1p5UkxDYXhRSjI2S3h1bkRFOXpTN3laX1FvdF9HR0JaeGVSb2l6MlNTTURvYlJvLUpxQ1Y3V2x2UmZGbzhZUU80U0ZyMnpIejkwRjJ5bURVeVM1OVN6eXJ6YllpbWtrTmxjcTlFcUlCdjBCVFlzaHNaN1JEbU5BWUE4?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-31T08:08:22Z",
-   "summary": "",
-   "score": 5,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
-   ]
-  },
-  {
    "id": "83a814ec3cf8",
    "title": "Australia Sees 70 Percent Jump In Cyber-Breaches",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FLS1fck1Ob2Z3WUFJYzJSOUVzUFU1NkNKSlJZMnlCXzZBbHJndzFXVFBYSHZjdVBrcjJDTEY4c2Z4enZOZHNyRkpVWFdVRzIwa1BBamhoR3RjTFNYZHN6WWg3OW80YlRXdUN1WDlPNVNrOWpz?oc=5",
@@ -490,6 +538,23 @@
    ]
   },
   {
+   "id": "d0bd21dc159c",
+   "title": "CommSec customers have passport details stolen in third-party hack",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTY2Q0dWYjYtZGdnSndmWk1uNExXQ2dJUG1SQkF6RW9HM1p5UkxDYXhRSjI2S3h1bkRFOXpTN3laX1FvdF9HR0JaeGVSb2l6MlNTTURvYlJvLUpxQ1Y3V2x2UmZGbzhZUU80U0ZyMnpIejkwRjJ5bURVeVM1OVN6eXJ6YllpbWtrTmxjcTlFcUlCdjBCVFlzaHNaN1JEbU5BWUE4?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T06:59:53Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "SaaS / cloud"
+   ],
+   "why": [
+    "SaaS / cloud"
+   ]
+  },
+  {
    "id": "1c38df60ffc8",
    "title": "Ministry of Justice to overhaul immigration website following data breach",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHNWRnQWozeVIxNlJ6bklxWmF4ZFVkVFZHX3VrN0o2azM4bFRORDRESDJCOWdMdktxVVVfUTNUNklpdUdLMUVUbjZoZHZJendURkZPOXl6aGVELUN4UHVYbk1R?oc=5",
@@ -499,6 +564,23 @@
    "published": "2026-12-31T05:35:04Z",
    "summary": "",
    "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "a7e918a21242",
+   "title": "Client data leak: hackers hit about 30 financial companies",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNekRoa2dCb2NwSXdBd3JRcjRqUEwyZzVsM01wZmdxZmkyTHdhZWs5VlJtVS13RXByVUpybnY5Tkx6WWlhNGpRRnFxNk5JVnJnRjFhR3B5ci03WERST19kS2poWVNfeFZoQVhMa09pY05aMDNUaWE1Q2Z1OVVoN0dQbDh6LUg0NDRYV2hWcW02T21XdFRfWHFHV1B4WHU1WXQ3VDFYdkFZcGdDM1dYQ0NzeVVPMmRQM1EwdDlrSlJR?oc=5",
+   "source": "Around Prague",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T05:05:21Z",
+   "summary": "",
+   "score": 6,
    "tags": [
     "Data breach"
    ],
@@ -995,6 +1077,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
     }
    ]
   },
@@ -1435,35 +1521,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "248e80a20b90",
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-29T16:11:48Z",
-   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing…",
-   "score": 5,
-   "tags": [
-    "Data breach",
-    "Identity"
-   ],
-   "why": [
-    "Data breach",
-    "Identity"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
-    }
    ]
   },
   {
@@ -7221,55 +7278,6 @@
    "why": [
     "SaaS / cloud"
    ]
-  },
-  {
-   "id": "f05550628616",
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-18T12:53:57Z",
-   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "SaaS / cloud"
-   ],
-   "why": [
-    "Data breach",
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "9616900b4a35",
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-18T12:20:42Z",
-   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
-   "score": 3,
-   "tags": [
-    "Edge devices"
-   ],
-   "why": [
-    "Edge devices"
-   ]
-  },
-  {
-   "id": "3ae866dfddc0",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T12:02:23Z",
-   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway…",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
