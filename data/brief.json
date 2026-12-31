@@ -1,19 +1,18 @@
 {
- "date": "2026-12-31",
- "generated": "2026-12-30T23:52:38+00:00",
- "title": "Sec-Pulse brief - Thu 31 Dec",
+ "date": "2027-01-01",
+ "generated": "2026-12-31T23:48:20+00:00",
+ "title": "Sec-Pulse brief - Fri 01 Jan",
  "items": [
   {
-   "id": "145c5485a5d1",
-   "title": "ReconX Finds Ransomware Group Rhysida Selling Passport And Australian Council Data From Melbourne’s Merit Technology Breach – SMBtech",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUFJtOVlpRkVLd28zdkpVU0Z4S29PcnBXWkZpVzQxMDRfcHJqRS01UmFXUUtPY0ZJNXJGZnR6R2Y4NU1PMHBzQUJvRWI3TzJxby1vUk9JNHUtZ1E4cktQbDQxZzR0R3hWeG15M0ljakhpVUQ2MWVldG1zQnB0VTlxaFBFQjdYdHhSM0xvVUpta1FEdlE1ckVtZWUwMG1aXy1NdnRLMlhIVDBibXFYN3U4TndtRjhnWEFzNGZ5NTNVWUVCckhOZnRKWVowNEZkczh0SVV3?oc=5",
-   "source": "SMBtech",
+   "id": "83a814ec3cf8",
+   "title": "Australia Sees 70 Percent Jump In Cyber-Breaches",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FLS1fck1Ob2Z3WUFJYzJSOUVzUFU1NkNKSlJZMnlCXzZBbHJndzFXVFBYSHZjdVBrcjJDTEY4c2Z4enZOZHNyRkpVWFdVRzIwa1BBamhoR3RjTFNYZHN6WWg3OW80YlRXdUN1WDlPNVNrOWpz?oc=5",
+   "source": "Silicon UK",
    "region": "AU",
-   "published": "2026-12-30T09:30:24Z",
-   "score": 17,
+   "published": "2026-12-31T08:00:04Z",
+   "score": 14,
    "tags": [
     "Australia",
-    "Ransomware",
     "Data breach"
    ],
    "summary": ""
@@ -33,39 +32,41 @@
    "summary": ""
   },
   {
-   "id": "fdd00fb9a627",
-   "title": "Queensland Health Data Accessed In Latest Breach",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OdVRlNHI2R1BqLTBtVzhXRkRwX05yYXppUFliOG9UYXY3bVV6QlpOcS1GZ1BRQUZndkN5MmpBYjRaT0U5RnV0a24wVHNORmpNSVJTSnlBSnUyRVlEcVdRS1FQb0pYaDNNc3Z1dktkR3hEY2lBX093eg?oc=5",
-   "source": "Silicon UK",
-   "region": "AU",
-   "published": "2026-12-30T08:00:27Z",
-   "score": 14,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "53e83c76f3dc",
-   "title": "KKR Real Estate Finance Trust Inc (KREF) Share Price Today, Live Chart and News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DRkZQaW1KWTJYM3VOTXR5Zzd4MUIwNkVIUVNUSkVPVTktSHUwT044dlRDYmZybnhmbzJyNWJ5c3NsR00ycDBfeC1udmg0blNsUU9GUVNyVHU?oc=5",
-   "source": "TechGraph",
+   "id": "96396d344e9c",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "source": "The Hacker News",
    "region": "Global",
-   "published": "2026-12-30T04:52:30Z",
+   "published": "2026-12-31T15:17:26Z",
    "score": 10,
    "tags": [
-    "Real estate"
+    "Actively exploited",
+    "Data breach",
+    "Vulnerability"
+   ],
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted…"
+  },
+  {
+   "id": "dc7a4ae1e0da",
+   "title": "Energy Qld investigates third-party data breach",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWlFXSWw0NHlUVUl2Z01CVDlNU3U0TXFFUUdYZlVIRDM3eHV0dWJFMi1oMmVTeDNFUDRzUjVLVjdWNkl3QXNiVUpDbks0SGpVMlZPZWh0cEdva2xkNmZvS0V3YU9Sd1VBdnBoRWU4VlU1YjVzZUVlS3ZlRnhTQmRWTVZQeGtScE5fMm9XaUdYZzNKTkpsSmp4VWVQNTJNYlZQNDA3dE1rMDhBYkhaMnFYdHpna1RrenlPNmhOUVZpTENydFBNWDR6eHdsVGgtZFhfdW5MQjdXY29GYVh2dlFRNnhkOHpaeTAyTDdTQ3BaTnpuWjYyZjB0bXBpQVRqZHVIN0QwbGRuOA?oc=5",
+   "source": "The Weekly Times",
+   "region": "Global",
+   "published": "2026-12-31T14:45:15Z",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud"
    ],
    "summary": ""
   },
   {
-   "id": "f5ccb0b9996f",
-   "title": "Holland & Knight Adds Real Estate Partner John Lerner in Boston",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU1JYZnVQQUpiVVRGdWZDMUpJc0U0Q2x1N0Q1NWNLM1NvQk9QV19hNkJ3X1MyRVpLNm5Qd0dBLTJJeFR6UUZXZEU4ZHY3cy01NHBVVFhHT21kT05nOVlIYkQyOV9qTjJZWmZkR0V4b0ZOdWUyaTUyaEhjMGk0ZkxzWkZLMFpYV0V5VmpTWGYxc0RkTU02Sm9JRmVpY3NudjN4TmxNQ2k0ZHdaSjhHandpMERGc2JUQi1k?oc=5",
-   "source": "Bloomberg Law News",
+   "id": "31cb17c0a7bf",
+   "title": "Bogus dreams, deadly homes: The Vasai-Virar real estate scam",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEFIdmh1cTBxaVlnOTRvRnZMemkyZVhIZlViUWU5Xzk3cF84T2NfLUllY0tjNEpPd2pWQ3QyNmNjVUdYcUZIRG1MMlh5VkN5QjBONDlNRGNjaGI3S0dXMndWVnFJeE1SV2xyN1Y5MDVpcDMxM01PZVFmUG82Mm9haThCWmR3eEJzc0R4a0N6bkV6ZEFOSkRtR2RfNFJzaGlnYm9R?oc=5",
+   "source": "Mumbai Mirror",
    "region": "Global",
-   "published": "2026-12-29T21:57:00Z",
+   "published": "2026-12-30T22:05:21Z",
    "score": 10,
    "tags": [
     "Real estate"
@@ -74,12 +75,12 @@
   }
  ],
  "stats": {
-  "recent": 46,
+  "recent": 38,
   "au": 3,
-  "kev": 8
+  "kev": 1
  },
  "lesson": {
-  "id": "3.3",
-  "title": "Containment, eradication and recovery"
+  "id": "3.4",
+  "title": "AU bonus: BEC and payment redirection playbook"
  }
 }
