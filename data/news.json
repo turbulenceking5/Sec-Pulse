@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:27:18Z",
+ "generated": "2026-12-31T17:14:32Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -16,25 +16,25 @@
   {
    "name": "ACSC (via Google News)",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
@@ -112,27 +112,415 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-31T06:27:18Z",
+   "published": "2026-12-31T17:14:32Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
   },
   {
-   "id": "f4e48ab6d466",
-   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "id": "8270ffa0d3ea",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-31T16:14:11Z",
+   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "278b500f7ddd",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-31T15:49:47Z",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "score": 7,
+   "tags": [
+    "Ransomware",
+    "Data breach"
+   ],
+   "why": [
+    "Ransomware",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "96396d344e9c",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
    "source": "The Hacker News",
    "feed": "The Hacker News",
    "region": "Global",
-   "published": "2026-12-31T01:18:44Z",
-   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment…",
-   "score": 2,
+   "published": "2026-12-31T15:17:26Z",
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted…",
+   "score": 10,
    "tags": [
-    "Identity"
+    "Actively exploited",
+    "Data breach",
+    "Vulnerability"
    ],
    "why": [
-    "Identity"
+    "Actively exploited",
+    "Data breach",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "59d1c9ef5fba",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-31T14:45:30Z",
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "score": 4,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    }
+   ]
+  },
+  {
+   "id": "dc7a4ae1e0da",
+   "title": "Energy Qld investigates third-party data breach",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWlFXSWw0NHlUVUl2Z01CVDlNU3U0TXFFUUdYZlVIRDM3eHV0dWJFMi1oMmVTeDNFUDRzUjVLVjdWNkl3QXNiVUpDbks0SGpVMlZPZWh0cEdva2xkNmZvS0V3YU9Sd1VBdnBoRWU4VlU1YjVzZUVlS3ZlRnhTQmRWTVZQeGtScE5fMm9XaUdYZzNKTkpsSmp4VWVQNTJNYlZQNDA3dE1rMDhBYkhaMnFYdHpna1RrenlPNmhOUVZpTENydFBNWDR6eHdsVGgtZFhfdW5MQjdXY29GYVh2dlFRNnhkOHpaeTAyTDdTQ3BaTnpuWjYyZjB0bXBpQVRqZHVIN0QwbGRuOA?oc=5",
+   "source": "The Weekly Times",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T14:45:15Z",
+   "summary": "",
+   "score": 9,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "d00067abeba3",
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-31T14:30:54Z",
+   "summary": "",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "48e72d623643",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "source": "Dark Reading",
+   "feed": "Dark Reading",
+   "region": "Global",
+   "published": "2026-12-31T14:00:00Z",
+   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "22b9a9a99438",
+   "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+   "link": "https://isc.sans.edu/diary/rss/33664",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2026-12-31T12:39:55Z",
+   "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "09e8304026aa",
+   "title": "Peter Alexander reveals customer information taken during cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3l1S3drY2VUZC1LNnhKalFrLXNUYXlYNjNRcWZmUlFKZlg1bXZlYjM3dDg5LXZONXY0TUFMUkJFNWd2RDVVMGFxWkZrV2xiMEpVb1BwZ1ZBanhLVXlUa0JEVDNUMHpDMU52a3lHNUFCRlFpZ0R3bHVqWnBkcF9hM01ycXlXV1dzRzZQOVRadll3dUk3UE5QanNycGtsSkwxbXg5blY2VVplY3NBamFfLXNrU05JaWFiY3Y1cdIBwgFBVV95cUxPN3lmY2w3dGtoTC1UWXRGR3I0R0prTnNNam9MRHVOMFo5M2pGaDNzNkR5UFJKQzA0X3Fham16TlJyR3ZJUjhEaWlhbElWRnExbUNieWx6NHdwbFRqWVYwOG55dzVrLVY1R2g0MXlXcTB6NjdjQzB6TWlNN09wSlQ3N1pjaTFOMUgzc3BxcklOMGxrWXJjVFFCQ1VlUTdzOG1kellHUzY4alN2SWV6aUFGRWlxcEFZZGNSUEp0VlhoOWZxUQ?oc=5",
+   "source": "7NEWS",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T12:05:00Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "c925fe82a2ab",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-31T11:54:01Z",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "b76ed3709a18",
+   "title": "Moving away from weakened cryptographic algorithms",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmhEOVJJTzJBcUtpQzZSbjVVcEVLVDAzd0hWREtaM1pBVEhmWkpPalJLN0dzeFNvbjRJVUlWdHVLUklYNkduRDBCM1BER1R2bHBEaWd0blpnUFc3OVZnLXlDYVRMcFNiYjM4Z3FUR25yaWZrTWhrMjNkdDJhNFowdnV5TE5zUDQ?oc=5",
+   "source": "Cyber.gov.au",
+   "feed": "ACSC (via Google News)",
+   "region": "AU",
+   "published": "2026-12-31T11:16:14Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "Australia"
+   ],
+   "why": []
+  },
+  {
+   "id": "9de55f857dce",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-31T10:47:21Z",
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on…",
+   "score": 4,
+   "tags": [
+    "Actively exploited"
+   ],
+   "why": [
+    "Actively exploited"
+   ]
+  },
+  {
+   "id": "b6f994b47812",
+   "title": "Régie Janin: data leak after Neoteem hack",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGloOUxxS3JCOGh4a25kR2NvX2xKT29RckFMdExJcVFqdHEybU9nU2dVR1QxdzdYa2pjTDFhd19PQzdPZHBXQ0ZoSzFxYm9nejZ0d0Y5Zm5Tb2lFczZYZVdzbU9kRUdRaDJEMm45dmlBRlNlbTVUUUJaa0VDaEdEbmJ2OEhTQW1zd1lvcnlHeHZYVUtnN1M2WnVMaVl1Tnc?oc=5",
+   "source": "FrenchBreaches",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-31T10:45:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "e539d5c89f97",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-31T10:11:07Z",
+   "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "e18599940cbb",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-31T08:51:31Z",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.…",
+   "score": 3,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "1ac00fd23408",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-31T08:48:35Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX…",
+   "score": 5,
+   "tags": [
+    "Actively exploited"
+   ],
+   "why": [
+    "Actively exploited"
+   ],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+    }
+   ],
+   "epss": 0.0221
+  },
+  {
+   "id": "b0f0f1532c1e",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2026-12-31T08:34:19Z",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "d5d62ae2917e",
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "source": "SecurityWeek",
+   "feed": "SecurityWeek",
+   "region": "Global",
+   "published": "2026-12-31T08:33:19Z",
+   "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "eec837a818cc",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2026-12-31T08:15:23Z",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "score": 1,
+   "tags": [
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "e3a60f09271a",
+   "title": "CommSec customers caught in ID breach",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbktZUnNpV1NGTHdKaE9xLTBpcUoyVnJlaUdPU2JPUllCWlk4dDBJSnpzQk5xZzhyaXRpR1NFZjhleDJMVGozNHBvdnRmaXVXQjhza3QwSmY0ZGkzR3ZCVzRYUXZOU0pJTVhRcXhRckZ3S2l4WTdlRTR2ZHJOWlFZR29ZRnNocDF0dnBjeFFOVjktTWxZRjRWMXVKVVdGMEZnWE1qY1ZPSG03REoxd0xwRl9YTjdUZmxOT2ZxbkVEQmRSeWtmUVhoUVlDb1hWc1NjZ3FmY0VPT2hObzRTWDM1bTBuMWtVMHY5OUZheEFHUy1YS25HS3NmdXJSS2VQMURkSk50Vmo2NDNSa0VfQ1RySTBGZFhNVk3SAZwCQVVfeXFMTlFGaXgzc01aVndRZVJhSVJlUUJUWHBRaFFual9HSmdaTW1YbGs0R0RrOUNGX28wRERMSXRYekpFLVh5RXpyRGx0TTZSXzR4aGlUNXZrallDYzlvaS1YTkFEUWNvZ2xoNzdXNXJYUVZ0aTliUkVVWE5mejFGeHg3RU9NVWdTb2pfR3IzOWgwSjhXLXdLbjJsMWJFUU9GLUVwSUNfRGpHTGxJNEI5LU9YZ2RVdmd6MHVsYjNNd1ZjQ1JRUUJwZWRhT3Y2X3F3WkRXSXBPc0NKUmtzd3R6WVNKdl80V3dWWGsyaW8xb2VWRnpvRS1wRldIeWdKei1BV0R4UzRvd2IwcUR0X0EweElUR29ncndLNWZjSXpCZk0?oc=5",
+   "source": "News.com.au",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T08:08:53Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "d0bd21dc159c",
+   "title": "CommSec customers have passport details stolen in third-party hack",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTY2Q0dWYjYtZGdnSndmWk1uNExXQ2dJUG1SQkF6RW9HM1p5UkxDYXhRSjI2S3h1bkRFOXpTN3laX1FvdF9HR0JaeGVSb2l6MlNTTURvYlJvLUpxQ1Y3V2x2UmZGbzhZUU80U0ZyMnpIejkwRjJ5bURVeVM1OVN6eXJ6YllpbWtrTmxjcTlFcUlCdjBCVFlzaHNaN1JEbU5BWUE4?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2026-12-31T08:08:22Z",
+   "summary": "",
+   "score": 5,
+   "tags": [
+    "SaaS / cloud"
+   ],
+   "why": [
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "83a814ec3cf8",
+   "title": "Australia Sees 70 Percent Jump In Cyber-Breaches",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FLS1fck1Ob2Z3WUFJYzJSOUVzUFU1NkNKSlJZMnlCXzZBbHJndzFXVFBYSHZjdVBrcjJDTEY4c2Z4enZOZHNyRkpVWFdVRzIwa1BBamhoR3RjTFNYZHN6WWg3OW80YlRXdUN1WDlPNVNrOWpz?oc=5",
+   "source": "Silicon UK",
+   "feed": "ASD / ACSC in the news",
+   "region": "AU",
+   "published": "2026-12-31T08:00:04Z",
+   "summary": "",
+   "score": 14,
+   "tags": [
+    "Australia",
+    "Data breach"
+   ],
+   "why": [
+    "Australia",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "1c38df60ffc8",
+   "title": "Ministry of Justice to overhaul immigration website following data breach",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHNWRnQWozeVIxNlJ6bklxWmF4ZFVkVFZHX3VrN0o2azM4bFRORDRESDJCOWdMdktxVVVfUTNUNklpdUdLMUVUbjZoZHZJendURkZPOXl6aGVELUN4UHVYbk1R?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-31T05:35:04Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "bfd3b0b9e41c",
+   "title": "French Partner Sues You for Wrongful Termination After You Ended the Contract for Breach: Defend Your Decision and Limit the Damages",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYThkaXNuUTZBZGpaaE9CanNLb3YxcUFuN3BETnhaWmNROG1nSm1XZHdSSVJwSFg3UUQtcU1scGswV25NMVBSLS1SY3RUR1dyN2Z6eHAxQ0g0WThhZkhZcmdsVTUzcjZzT094d0FMQVFhOW5hYk5QRWNuYS1kRUd0T3VMVlJxb1BhZUZvRDdxdDJhNzlkZkxBaXdwd3c0RVMzMnRuajFtMDJpdG5Yd1lEdUFxVFZ2bE5xcWFHcWFFemNvYVRjY3laMmRWRUJEMVFXOGVQdlVkMHo1ZWFhUmc?oc=5",
+   "source": "Reda KOHEN",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-31T01:52:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
    ]
   },
   {
@@ -168,6 +556,26 @@
    "why": [
     "Data breach"
    ]
+  },
+  {
+   "id": "7c4eb3f8741a",
+   "title": "CVE-2026-160777: Halo Service Solutions HaloPSA — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "source": "CISA KEV",
+   "feed": "CISA KEV",
+   "region": "Global",
+   "published": "2026-12-31T00:00:00Z",
+   "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute… CISA remediation due 2027-01-03.",
+   "score": 4,
+   "tags": [
+    "Actively exploited",
+    "KEV",
+    "Vulnerability"
+   ],
+   "why": [
+    "Vulnerability"
+   ],
+   "epss": 0.0145
   },
   {
    "id": "b7d4aa27d603",
@@ -233,6 +641,23 @@
    ],
    "why": [
     "Data breach"
+   ]
+  },
+  {
+   "id": "31cb17c0a7bf",
+   "title": "Bogus dreams, deadly homes: The Vasai-Virar real estate scam",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEFIdmh1cTBxaVlnOTRvRnZMemkyZVhIZlViUWU5Xzk3cF84T2NfLUllY0tjNEpPd2pWQ3QyNmNjVUdYcUZIRG1MMlh5VkN5QjBONDlNRGNjaGI3S0dXMndWVnFJeE1SV2xyN1Y5MDVpcDMxM01PZVFmUG82Mm9haThCWmR3eEJzc0R4a0N6bkV6ZEFOSkRtR2RfNFJzaGlnYm9R?oc=5",
+   "source": "Mumbai Mirror",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2026-12-30T22:05:21Z",
+   "summary": "",
+   "score": 10,
+   "tags": [
+    "Real estate"
+   ],
+   "why": [
+    "Real estate"
    ]
   },
   {
@@ -357,7 +782,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.0052
+   "epss": 0.0064
   },
   {
    "id": "7ebc8766a5f5",
@@ -768,7 +1193,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.008
+   "epss": 0.014
   },
   {
    "id": "8d9ce7abdb64",
@@ -788,7 +1213,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0126
+   "epss": 0.0221
   },
   {
    "id": "fd6f3d5d7a4b",
@@ -808,7 +1233,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0068
+   "epss": 0.0167
   },
   {
    "id": "24467697970e",
@@ -828,7 +1253,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0081
+   "epss": 0.0135
   },
   {
    "id": "6718629d9a0c",
@@ -848,7 +1273,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0076
+   "epss": 0.0169
   },
   {
    "id": "53e4e63e91f6",
@@ -868,7 +1293,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0054
+   "epss": 0.0098
   },
   {
    "id": "94cb0aa7d759",
@@ -888,7 +1313,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0061
+   "epss": 0.0102
   },
   {
    "id": "24b75653f9c3",
@@ -908,7 +1333,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0148
+   "epss": 0.0389
   },
   {
    "id": "46ddb5d571c3",
@@ -2200,7 +2625,7 @@
     "Edge devices",
     "Vulnerability"
    ],
-   "epss": 0.027
+   "epss": 0.0739
   },
   {
    "id": "51a3dc889938",
@@ -3308,7 +3733,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0081
+   "epss": 0.0135
   },
   {
    "id": "96e5a290c4bb",
@@ -6093,6 +6518,12 @@
    ],
    "why": [
     "Vulnerability"
+   ],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    }
    ]
   },
   {
@@ -6163,23 +6594,6 @@
    ],
    "why": [
     "Data breach"
-   ]
-  },
-  {
-   "id": "31cb17c0a7bf",
-   "title": "Bogus dreams, deadly homes: The Vasai-Virar real estate scam",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEFIdmh1cTBxaVlnOTRvRnZMemkyZVhIZlViUWU5Xzk3cF84T2NfLUllY0tjNEpPd2pWQ3QyNmNjVUdYcUZIRG1MMlh5VkN5QjBONDlNRGNjaGI3S0dXMndWVnFJeE1SV2xyN1Y5MDVpcDMxM01PZVFmUG82Mm9haThCWmR3eEJzc0R4a0N6bkV6ZEFOSkRtR2RfNFJzaGlnYm9R?oc=5",
-   "source": "Mumbai Mirror",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-19T22:58:24Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
    ]
   },
   {
@@ -6694,23 +7108,6 @@
    ]
   },
   {
-   "id": "76687b0fff96",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T17:44:35Z",
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below -…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
    "id": "715f3b40e6ac",
    "title": "Accelerating the transition to stronger cryptography",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
@@ -6873,432 +7270,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "b76c2906c8ae",
-   "title": "Cyber preparedness checklists for organisations | cyber.gov.au",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84ZlB5LUsyTHBHOFNnbVRLRC05RGJkN2NzXzZuR0g1Z2phT3JmRVJDa0huQlpqQ01RcENyZk9aLVppR2xLVXVTb1JvbmtCeC1McVdRWF9aYWhHeEpmMlJnZXVNVHJ1aHNQRThObFozc0VvcVNFNUVfcFZHMlE?oc=5",
-   "source": "Cyber.gov.au",
-   "feed": "ACSC (via Google News)",
-   "region": "AU",
-   "published": "2026-12-18T12:00:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Australia"
-   ],
-   "why": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "911a17005082",
-   "title": "Life sentences sought for 5 defendants in Vietnam’s $192mn Nhat Nam real estate fraud case",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObmtSdHhibVE2VjZxLTNkN2dLaVR1ak5mMVZLZTdqYk1hdERLYk1ZeV9NR04xbmp2ZTR3alVWOWRlSVRsTVM4VFpaX291WkxTSGdUSHBaQ0UxMVlNSUV3NHV4QjBjeWp3RnpXZWF2MjNqT1RQUGpQcllJSVNReXRiM3JpUzRUN1V5VURVcmttU2NaSzdTX0czdU1VV05ibUREMkdPQWFQSktTcFltWGFvSk1POGNQVjRHZnJKdGE2QVN1M19XWFFaQ0FvMU1JeVNh?oc=5",
-   "source": "Tuoi Tre News | The News Gateway to Vietnam",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-18T11:54:00Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "cf851e5815aa",
-   "title": "Buyers Brokers Only Warns Greater Boston Homebuyers About Increasingly Sophisticated Real Estate Scams",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTkxJb2s3NG1qYnBlNDlKU2F1TW00Nnh2ZGpOcUNGWGkyNFg5MURQS2dzTWUzUU5SVENGcGNtQUFoazNGRzZmal9mZDU0RDVJN1ViUTJuUko0WWxDUXI4SjJweXZja1lqSXdua1N5TnprSEEzWUIyc3hUZl85b0VpcjVRNmdrMDBud1g5UHpmRllrMS1pUjN4TjZZeUtvbHJLRUNCV1o1VGQwaFcyc0daOWlEWFJrZ1VrUWx1UHZEQW15UWVQcHdJX25KM3FZSC03T1lfNzZ1VnJWMWJTTV9GTzR2MzFXM21fckdFY0gzODgwbjFEMlhpZA?oc=5",
-   "source": "MetroWest Daily News",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-18T11:42:06Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ],
-   "also": [
-    {
-     "source": "The Des Moines Register",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUlB3c21xZTlVMVRUOVdMR21ZWUhxZmo2c2ZBeEYtUV9GckpDZG5JMjkwanlHRWlzMEljY29uVHlJYmNKM2htZmtBWEFZRTVZUC1fSEc4ZXFNRHVNdENWOGd3LU1uTXhoWHhQcUQ3cGRvR0F2aTktWjJtY3V4NjdwNy1iUGp2UE9ZZjR1X0d0b0VSd0dCcDZSYUdxWXJncUNzVnFEVWVraFpyZzV0dXlaMXNMNjZzal9YNXotWFhUWGlmeERwVDZ3SmQxSjhQeFdkMzYwZEdVSC1tak1qSXFWSnhOUVdsaGE3MTRmeWxBY2ExOGs1Y2o4?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "52eb28b41ea4",
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-18T11:41:57Z",
-   "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "12db1dfe5357",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T11:37:38Z",
-   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "8a086d7abc34",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T11:25:19Z",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production…",
-   "score": 2,
-   "tags": [
-    "Edge devices"
-   ],
-   "why": [
-    "Edge devices"
-   ]
-  },
-  {
-   "id": "6536eaddc32d",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-18T11:24:48Z",
-   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Vulnerability"
-   ],
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
-    }
-   ]
-  },
-  {
-   "id": "e1dc9bae8138",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T11:13:35Z",
-   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "c738d75e21f6",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-18T11:04:15Z",
-   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.2396
-  },
-  {
-   "id": "f23de44869f1",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-18T10:20:40Z",
-   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "e441cb5f1972",
-   "title": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORU80c2pQWVdiSmIxZzNENEc4LVJWZ05USFBGWTZkWDBGdXEwdnN4SlBCQXp0aldILTh2RExDLUxUbDdzcXFLN0F1VXA0QjVmUTVsRFBQXy1tVk5YNk01OS1sWHBJR1FkdjhBQlVGUVpfS0F4czdWcjhlR3NUZVNZNzAybG5SLXBNMExwYlVORkVnOHEySWNuR04yQTR5VWIwX1NvaGkta0o5d2FXSHZnOXhRSnU3QlBBMERtMk5nLWlWaF9xX0VQYkxhVUhmd2h0NVlFWlVrOHp2eU5pS1V5eE0xdWlyQUE?oc=5",
-   "source": "Industrial Cyber",
-   "feed": "ASD / ACSC in the news",
-   "region": "AU",
-   "published": "2026-12-18T09:54:21Z",
-   "summary": "",
-   "score": 8,
-   "tags": [
-    "SaaS / cloud",
-    "Australia"
-   ],
-   "why": [
-    "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "3a41d3cb0e15",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-18T09:16:32Z",
-   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-   "score": 4,
-   "tags": [
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Edge devices",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "151d3aff03d2",
-   "title": "Yotpo breach exposes shoppers at David Jones, Bonds and Kathmandu",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzY0SHNVUzczbllMdHpIQXFvLVVwZnNnT3VrZU5zQ3dxZXlwTXVZWlE0bll4WXNFZWRaVnN6bk9GSVNQSmdiMDdxcFd2TVRVWDFYWm9Wd19OcWV6VTlma3JpWTQ4bnJMR3JOTXdGbkpvRV9Ec0U2WXJhcjEyY3JISWI5ZlFlV2wtMWk5bVZ4REpOamZkcVhXRXlZNVVTNnpvQ1E?oc=5",
-   "source": "Daily Voice Of Asia",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-18T08:21:42Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "2621a255233d",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T06:00:54Z",
-   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "28c32503dca3",
-   "title": "Justice Department charges 5 in ‘massive breach’ of security clearance system",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ckZtb0hUTUdabkNvRzJFZGMtQlpjdndRWm5YNkJBdGtNLXNrdWN1TnJXb0NJT3JtbTJaMzk2NEpaU2hQRFc4NTdpaGUzRnNRU0hpSS1rdGtFLWtaZ1J5REFHNy1fSmZJenlNcTNYQWhtTjZ0?oc=5",
-   "source": "Sun Sentinel",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-18T05:37:02Z",
-   "summary": "",
-   "score": 7,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "The Grand Junction Daily Sentinel",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUjRRT2tjTUMtYzVqTUtmN0ZOeWllblNkU2JBb1NlN2xwLWZkSTlNN2Fmck5JRGtUcHFrMm5JTF9YQ25iUldWQmRLRmxPVDdlODJzMy1RSmhySkdHOEZRNnJleVdna3EzcDFkdkphMlNYQ3NFYUUwUFBBZzREZEdQMmM4amVzbUlWVENNeF9oMmt5MXBOVzhYQkZXY2RvdlltYnYzbUNNV0kzcFMzSjN5RkptNmZuY21tdVdJbFI0clpuZThpWF9pZDdkNmtoWG1lXzMxQ0ZoN085N1N5Sl92YW1qTWZLbmdKZXlYUnl4ZWo3UdIB9wFBVV95cUxPMm1Fek9VbVU5THBwaVJtczI1MWNCUFNTdllWY0tiamUtdzA0alVZOTU1NkdDdFU5a25MTWN6UDZscFc4Y1RwUjhKQ0tTakxhS0NfLUJEVzYwRllPT1NlSzJsVnc2RENILTRESTJzM3RvVnhMeTVsSzROa0w2MXdtZ0hOWE5iTWkwSXVRSWxsZjRqaWZxel9TMXBDcUx0MDhiQjZVUWtYSTV0ZFB5bzJkNkVyQWowbVdSU1pZYVlPelJnX0JzX1BscWtkTWVPZG10S05McWZhOVZmN3NQdng4amtaMXNMdkpNRmgyRHJXZXh4VFpScFM4?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "e20f692d93d6",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T05:21:43Z",
-   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable…",
-   "score": 1,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ],
-   "epss": 0.0333
-  },
-  {
-   "id": "7ad7d1ad5b67",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T05:21:26Z",
-   "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass…",
-   "score": 9,
-   "tags": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "epss": 0.027,
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
-    }
-   ]
-  },
-  {
-   "id": "559a1aa04ff3",
-   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T05:18:19Z",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to…",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "d0dcecf35e02",
-   "title": "New Zealand customer data may be exposed in Woolworths hack after all",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUxqY05OVGpGNGxzMnQ0eVU5TFY5ZnZsX0RwaW9DbVZRSTFVa0tSSjdSMmhKMFlNVnFKZDlxaVpFeDk1eDBqczN4REZkYUpUdXBhaF9Lejk3SmV5R0xkMjdQSm9qaXRTeXVNY0pUa1BZN2xDNDFLZjdyNkJHOFFsUmlybnJTV2kyblkxM3dyZkQ2TXpSTWYtd29EeFh6YTBncFM4VmNnbURCcm5leHRid0hvaw?oc=5",
-   "source": "RNZ",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-18T03:21:57Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "acf205766f61",
-   "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-   "link": "https://isc.sans.edu/diary/rss/33640",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-18T03:05:10Z",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "ea25e3b07456",
-   "title": "Couple loses $28,000 in rental scheme, despite working with licensed real estate agent",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeXlNLTg2OVlDT3hFOUltd0w0TWZKUXVGMmRlOUg1MVlnSnJPUDZNbkFnbGtKWUF0ZkcyREUwSThja0dYUWU0V21JVGc3N1pQZlJjMXFOWDI2VUhuSl9MZXo2OGNvRXhyU05aY01pb0VjM3Z0ckZxbzMzaktraWRraGZjeVE1OEwzQTViOFZjODFfRzU4RG9Da1Bibk94QldQUUFPMFI5dHFDY3lKVmFCUWwtdWtOMHJweG1JVlV4eS1SRkQ1MVVObU9fVzVuVG10TGNhN2Y1a9IB3AFBVV95cUxOUG9LV05IRXhSam5jbFQ0d1BORENCSERrZ2F6NVVTYVQ3YTlOMXBLYi00cFJnM1dKbzl0RXhiTWJ0LXI5aS0xdW5BQzZfa09yckRMWjU1a295TzNKNG5YcGMtRVppMi1kMUpZcllNZ05Xb2U1YVRBSnpVUmlpS21pVklGSy13ZnpKTko5dkliV29zMUJwR2JFRDdWMlV0NGJaVEFxS2R1TGVkU1NVVkRPbVZ0RzBCSHMwa29WVDcyUTYxNllPZTFBTU9xcklfMmtLVWUzN0EwRWsyWU9n?oc=5",
-   "source": "WFLA",
-   "feed": "Real estate cyber news",
-   "region": "Global",
-   "published": "2026-12-18T01:10:37Z",
-   "summary": "",
-   "score": 10,
-   "tags": [
-    "Real estate"
-   ],
-   "why": [
-    "Real estate"
-   ]
-  },
-  {
-   "id": "231abe09ebeb",
-   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-   "link": "https://isc.sans.edu/diary/rss/33636",
-   "source": "SANS ISC",
-   "feed": "SANS ISC",
-   "region": "Global",
-   "published": "2026-12-18T01:04:20Z",
-   "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are…",
-   "score": 2,
-   "tags": [
-    "Vulnerability"
-   ],
-   "why": [
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "a2c40dd824dc",
-   "title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-   "source": "CISA KEV",
-   "feed": "CISA KEV",
-   "region": "Global",
-   "published": "2026-12-18T00:00:00Z",
-   "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded… CISA remediation due 2026-12-21.",
-   "score": 7,
-   "tags": [
-    "Actively exploited",
-    "KEV",
-    "Identity",
-    "Vulnerability"
-   ],
-   "why": [
-    "Identity",
-    "Vulnerability"
-   ],
-   "epss": 0.0138
   }
  ]
 }
