@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:28:06Z",
+ "generated": "2027-01-01T23:41:48Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,19 +22,19 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 7,
+   "count": 4,
    "error": null
   },
   {
    "name": "Real estate cyber news",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
@@ -82,7 +82,7 @@
   {
    "name": "Microsoft Security Blog",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": null
   },
   {
@@ -112,11 +112,28 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2027-01-01T17:28:06Z",
+   "published": "2027-01-01T23:41:48Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "5a03922d9063",
+   "title": "Datadog Shares Close Lower Amid Reports Regarding System Security Breach",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55SlFHTTZJZkdRQkEzQ2tWSWNaYzdzWlhKWW13WFhrMF9tdTUxUW9odVZYRVF4dXpVUVVFNHItWGdZNWpGa0FQaHpnaVFtcTUyeDBQd3hHZ2U2SHJZWGpNT2tn?oc=5",
+   "source": "재경일보",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2027-01-01T18:05:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
   },
   {
    "id": "5c98f2f2f9dd",
@@ -251,6 +268,12 @@
    ],
    "why": [
     "Data breach"
+   ],
+   "also": [
+    {
+     "source": "News24",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjdQQ25jVG1leDA4LWp1c2FuMFBrb1BzUmJNUXBhWHd3akRkM24wN1FpRjNCVlZNOE5iRXlZX0FEUkxWS09pRmNWOVJTNDhXODhlcEZBSkpGc3NPdjZGV3REanc1X0xfZ0o5d2h6R3h4SXl4endMaVZNbjh4WXk4TkNVWkhZMGk4aG5mVzYzQndPcVhuaFlkVkxKZ3BVT2R2OGc2QU1SSXJNSEJ3cEFRLTRudENiaUpUeXJ3WEZZcFprLUJXYTU0QVRNMVc4blNfUElZSVpBMWcwVF9s0gHiAUFVX3lxTE1CMzItTHJYZVhzcW1Va2VQTXhCbURjbERQVk5lRWxxTWFDZ1JrNHh6dFFlT2Y4TVVVY0oyZFQ2UWpFbWI0T1p2T0p2SkZ6ZW9BMW5HN1NjQnRvOW01T1l1bG5GY0ZpUkdGZEFWQXU3Mld6WXdaS1VoMF92T1BJOUJGSi1GWWwxVTE2WlhyS1Yxb2hPdlI3R19ZSldEcDg2US1DempkSGFRYUY4T2UzS0g3MFFtUjdiZEsyWE5jemR4c2RxSWJ0ZmVCQURpeW9ycjJ6YWtyNEZwb0pyVXlVY013b0E?oc=5"
+    }
    ]
   },
   {
@@ -7285,25 +7308,6 @@
    "why": [
     "Data breach",
     "SaaS / cloud"
-   ]
-  },
-  {
-   "id": "7174ad189a40",
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-18T21:36:22Z",
-   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-   "score": 0,
-   "tags": [],
-   "why": [],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
-    }
    ]
   }
  ]
