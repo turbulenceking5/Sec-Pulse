@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:41:48Z",
+ "generated": "2027-01-01T23:56:15Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -22,7 +22,7 @@
   {
    "name": "ASD / ACSC in the news",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -112,7 +112,7 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2027-01-01T23:41:48Z",
+   "published": "2027-01-01T23:56:15Z",
    "summary": "",
    "score": 0,
    "tags": [],
