@@ -1,86 +1,87 @@
 {
- "date": "2027-01-01",
- "generated": "2026-12-31T23:48:20+00:00",
- "title": "Sec-Pulse brief - Fri 01 Jan",
+ "date": "2027-01-02",
+ "generated": "2027-01-01T23:56:24+00:00",
+ "title": "Sec-Pulse brief - Sat 02 Jan",
  "items": [
   {
-   "id": "83a814ec3cf8",
-   "title": "Australia Sees 70 Percent Jump In Cyber-Breaches",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FLS1fck1Ob2Z3WUFJYzJSOUVzUFU1NkNKSlJZMnlCXzZBbHJndzFXVFBYSHZjdVBrcjJDTEY4c2Z4enZOZHNyRkpVWFdVRzIwa1BBamhoR3RjTFNYZHN6WWg3OW80YlRXdUN1WDlPNVNrOWpz?oc=5",
-   "source": "Silicon UK",
+   "id": "5c98f2f2f9dd",
+   "title": "Brisbane real estate agent jailed over fake Chinese drivers scam",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMlhlUlpWcFFxeTdzYXllcms5aTJFWmwyRkVpX3hqTmxORXFDYnVMa0d4UzByU2dxTm90ZUlXX3YwbkQ3RnZXNUhZVzctbTdFb2huMDFTQktEUXZyb081dkJMT2VCZEU2RXRLZ2VEVmZwSVpWRnZCTUN3d2pUYll5WUw2X0V1TTVvR2l4SzRMa2VYaVZfSzlDOVBZMGJoT09yLUFxZzZFdHd2MGFvQnJrTFFyYnNVTEpKLTFiN2ZnY1VJYkJuX1A4N0llZ05ocXVxSzNRSTVhT0xjVjNISGtIVUNiSnlkVW1KeU9hME03cDJIaVpoSUc3SnVxTTVKaGlubi1wZGFwbXVWTmVMME9CWXEyak5XNHVoMzJOWXRIcDdKVmNwMVRZ?oc=5",
+   "source": "The Courier Mail",
    "region": "AU",
-   "published": "2026-12-31T08:00:04Z",
-   "score": 14,
+   "published": "2027-01-01T14:04:45Z",
+   "score": 17,
    "tags": [
-    "Australia",
-    "Data breach"
+    "Real estate",
+    "Australia"
    ],
    "summary": ""
   },
   {
-   "id": "b7d4aa27d603",
-   "title": "Equifax Australia Breach: What It Means if Your Credit File Was Accessed",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMHQ3eHExbDdkQ1YtSkFaeXdrRTdEZEZEX2pTaEw1NmF1WDVoOGNkWnJYMzNZTm1xdk96NmxyN1lkR3lqN2pnQWVObFRidWZrWXRFeG1QdDVUaWxfeDd3S29DUVlUODZKYlkybld6cWNac0t3T095ajd2SmJxQnoySDhLOXBzeUJOX0lYM0VwMk5ka0lQeV80Q1VxbFhWUmhUTk1OMUJ6OXlTODVCWW1OeWN5dXo?oc=5",
-   "source": "Around Prague",
-   "region": "AU",
-   "published": "2026-12-30T23:29:38Z",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "summary": ""
-  },
-  {
-   "id": "96396d344e9c",
-   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "id": "e11e4fb4ad53",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
    "source": "The Hacker News",
    "region": "Global",
-   "published": "2026-12-31T15:17:26Z",
-   "score": 10,
+   "published": "2027-01-01T07:02:29Z",
+   "score": 17,
    "tags": [
-    "Actively exploited",
+    "Real estate",
+    "Microsoft 365",
     "Data breach",
+    "Identity",
     "Vulnerability"
    ],
-   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted…"
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and…"
   },
   {
-   "id": "dc7a4ae1e0da",
-   "title": "Energy Qld investigates third-party data breach",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWlFXSWw0NHlUVUl2Z01CVDlNU3U0TXFFUUdYZlVIRDM3eHV0dWJFMi1oMmVTeDNFUDRzUjVLVjdWNkl3QXNiVUpDbks0SGpVMlZPZWh0cEdva2xkNmZvS0V3YU9Sd1VBdnBoRWU4VlU1YjVzZUVlS3ZlRnhTQmRWTVZQeGtScE5fMm9XaUdYZzNKTkpsSmp4VWVQNTJNYlZQNDA3dE1rMDhBYkhaMnFYdHpna1RrenlPNmhOUVZpTENydFBNWDR6eHdsVGgtZFhfdW5MQjdXY29GYVh2dlFRNnhkOHpaeTAyTDdTQ3BaTnpuWjYyZjB0bXBpQVRqZHVIN0QwbGRuOA?oc=5",
-   "source": "The Weekly Times",
+   "id": "5a03922d9063",
+   "title": "Datadog Shares Close Lower Amid Reports Regarding System Security Breach",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55SlFHTTZJZkdRQkEzQ2tWSWNaYzdzWlhKWW13WFhrMF9tdTUxUW9odVZYRVF4dXpVUVVFNHItWGdZNWpGa0FQaHpnaVFtcTUyeDBQd3hHZ2U2SHJZWGpNT2tn?oc=5",
+   "source": "재경일보",
    "region": "Global",
-   "published": "2026-12-31T14:45:15Z",
-   "score": 9,
+   "published": "2027-01-01T18:05:00Z",
+   "score": 7,
    "tags": [
-    "Data breach",
-    "SaaS / cloud"
+    "Data breach"
    ],
    "summary": ""
   },
   {
-   "id": "31cb17c0a7bf",
-   "title": "Bogus dreams, deadly homes: The Vasai-Virar real estate scam",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEFIdmh1cTBxaVlnOTRvRnZMemkyZVhIZlViUWU5Xzk3cF84T2NfLUllY0tjNEpPd2pWQ3QyNmNjVUdYcUZIRG1MMlh5VkN5QjBONDlNRGNjaGI3S0dXMndWVnFJeE1SV2xyN1Y5MDVpcDMxM01PZVFmUG82Mm9haThCWmR3eEJzc0R4a0N6bkV6ZEFOSkRtR2RfNFJzaGlnYm9R?oc=5",
-   "source": "Mumbai Mirror",
+   "id": "888326b900ea",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
    "region": "Global",
-   "published": "2026-12-30T22:05:21Z",
-   "score": 10,
+   "published": "2027-01-01T02:03:26Z",
+   "score": 8,
    "tags": [
-    "Real estate"
+    "Ransomware",
+    "Data breach"
+   ],
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.…"
+  },
+  {
+   "id": "299cfe747b7b",
+   "title": "A runaway bull, a rescued owl, and a QR code scam",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KQkYzUEljS05Qa0lSWUR0RU8wU1NRVEFJRWxmd0hDSERXUjR4cFlyRjlyVEZqWlB6T183dzhnRVlnRUpkd1ZzUlEtSUk1TnVxcUpFWHNFQnAwUW1YTFVCUTVPa29zZm4xd2kwcFdJSmN5UVJReTF0Mg?oc=5",
+   "source": "The Boston Globe",
+   "region": "Global",
+   "published": "2027-01-01T06:00:00Z",
+   "score": 7,
+   "tags": [
+    "Phishing"
    ],
    "summary": ""
   }
  ],
  "stats": {
-  "recent": 38,
-  "au": 3,
-  "kev": 1
+  "recent": 17,
+  "au": 1,
+  "kev": 0
  },
  "lesson": {
-  "id": "3.4",
-  "title": "AU bonus: BEC and payment redirection playbook"
+  "id": "3.5",
+  "title": "Preparation and post-incident activity"
  }
 }
