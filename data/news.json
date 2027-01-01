@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-31T23:48:13Z",
+ "generated": "2027-01-01T06:58:48Z",
  "sources": [
   {
    "name": "ACSC Alerts",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": null
   },
   {
@@ -112,11 +112,107 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2026-12-31T23:48:13Z",
+   "published": "2027-01-01T06:58:48Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "8b38d9f6c310",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2027-01-01T05:47:13Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited…",
+   "score": 6,
+   "tags": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "why": [
+    "Actively exploited",
+    "Vulnerability"
+   ],
+   "epss": 0.0145
+  },
+  {
+   "id": "1b0dfb830fb8",
+   "title": "Major Aussie pharmacy confirms data breach",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSVU4RXItMmo0Z2VSZ042dlByRmlyNWRGRFUtX3pOQ3VnM1BqX0VvYlFRbFFSZWFTVnpSeWtEQkJaVWFBbEk5eno1ekpjNkE3OFNHWEVVRXBoVlNSSUFELTZmVnJpVHZqa3FfekNaaGhMY3hGSmxYM1BXS3FBWDFnZDZqNnhIT2FBWi0tZGFwbFNDWWNnTndPUFUzLU8wbUszU0kySk5PUlV2eG5lZHVDQWlBS1NCdlkwTHU5NzQtMDFCcG1yYW1HLVZmVy1TNzVxdEFrbjFMYk5qN3F1WlhFNEdVaUFpdl9oUVMwWTBDYWlwdklrZ1JQLWZZWWNkSjk2cnBrQ3JTdTJ2VG9xY1ZZedIBlgJBVV95cUxPVVBfeXNLZVQ3dGtDZm1JR3k0TlpJNm9pVkl4WElmdHVSWkI2SkM5emw4S0V6WTdVQTlJN21Zd2M1eWY2eFNEa2U5QW5IeXZFTmRpZXRuNWhSS09Ud2ZpVUxqTUk1VWIwS1B5WUdnV01RNldYVzdyc2E2dWZQTFZxaW80RU4tTHpOTkFCajM3dnFLd3JtWC1lTkhvUy1HaXJEZUxweFI4bjFwZnJaNnlFc1BvNGNyNjBzb3dYWjRQSk5CWHVoOVdHR1Yyb05OX1BUUTZVSk1ZZndQUmY4TWNheVBGdHBlUmpNR0E4eF91VlBMTlRjZ29JOHd3TlJNNUJQY080UE9US0FWcHczUHo5WXNpN3NKZw?oc=5",
+   "source": "News.com.au",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2027-01-01T05:22:38Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "888326b900ea",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2027-01-01T02:03:26Z",
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.…",
+   "score": 8,
+   "tags": [
+    "Ransomware",
+    "Data breach"
+   ],
+   "why": [
+    "Ransomware",
+    "Data breach"
+   ]
+  },
+  {
+   "id": "399c3a85f98e",
+   "title": "Chemist Warehouse confirms data breach after taking website offline",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFAxaW1GVDVDemdMVHBJOUwtRlRUVHVtRl9hTm1ZSTEtMU1SMWgxNzY1Mnlac0RBRVpIQmI0aVFwdmgxQW95LUQxZUxaTWRwTkxCbVd4ZU93OGFzblZFcE1wYzJKcjJoMnNadlAyelZMa0tzc2I4REttRVVyQm9yaGNueDdPLWYyUTdTQ2NKWkdJN3dBVUJuTW01dGFNZ2ducDRPV1RvR0tCVF9TTjdoSjBBa1RRY1g5SGg2QWNEMkZRUQ?oc=5",
+   "source": "Nine.com.au",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2027-01-01T01:51:40Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "8f09d58740b8",
+   "title": "Peter Alexander suffers cyber attack with customer data breached",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjdQQ25jVG1leDA4LWp1c2FuMFBrb1BzUmJNUXBhWHd3akRkM24wN1FpRjNCVlZNOE5iRXlZX0FEUkxWS09pRmNWOVJTNDhXODhlcEZBSkpGc3NPdjZGV3REanc1X0xfZ0o5d2h6R3h4SXl4endMaVZNbjh4WXk4TkNVWkhZMGk4aG5mVzYzQndPcVhuaFlkVkxKZ3BVT2R2OGc2QU1SSXJNSEJ3cEFRLTRudENiaUpUeXJ3WEZZcFprLUJXYTU0QVRNMVc4blNfUElZSVpBMWcwVF9s0gHiAUFVX3lxTE1CMzItTHJYZVhzcW1Va2VQTXhCbURjbERQVk5lRWxxTWFDZ1JrNHh6dFFlT2Y4TVVVY0oyZFQ2UWpFbWI0T1p2T0p2SkZ6ZW9BMW5HN1NjQnRvOW01T1l1bG5GY0ZpUkdGZEFWQXU3Mld6WXdaS1VoMF92T1BJOUJGSi1GWWwxVTE2WlhyS1Yxb2hPdlI3R19ZSldEcDg2US1DempkSGFRYUY4T2UzS0g3MFFtUjdiZEsyWE5jemR4c2RxSWJ0ZmVCQURpeW9ycjJ6YWtyNEZwb0pyVXlVY013b0E?oc=5",
+   "source": "News24",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2027-01-01T01:00:19Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "7NEWS",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3l1S3drY2VUZC1LNnhKalFrLXNUYXlYNjNRcWZmUlFKZlg1bXZlYjM3dDg5LXZONXY0TUFMUkJFNWd2RDVVMGFxWkZrV2xiMEpVb1BwZ1ZBanhLVXlUa0JEVDNUMHpDMU52a3lHNUFCRlFpZ0R3bHVqWnBkcF9hM01ycXlXV1dzRzZQOVRadll3dUk3UE5QanNycGtsSkwxbXg5blY2VVplY3NBamFfLXNrU05JaWFiY3Y1cdIBwgFBVV95cUxPN3lmY2w3dGtoTC1UWXRGR3I0R0prTnNNam9MRHVOMFo5M2pGaDNzNkR5UFJKQzA0X3Fham16TlJyR3ZJUjhEaWlhbElWRnExbUNieWx6NHdwbFRqWVYwOG55dzVrLVY1R2g0MXlXcTB6NjdjQzB6TWlNN09wSlQ3N1pjaTFOMUgzc3BxcklOMGxrWXJjVFFCQ1VlUTdzOG1kellHUzY4alN2SWV6aUFGRWlxcEFZZGNSUEp0VlhoOWZxUQ?oc=5"
+    }
+   ]
   },
   {
    "id": "d8e15388f739",
@@ -391,23 +487,6 @@
    "feed": "AU breach news",
    "region": "Global",
    "published": "2026-12-31T09:53:23Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "09e8304026aa",
-   "title": "Peter Alexander reveals customer information taken during cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3l1S3drY2VUZC1LNnhKalFrLXNUYXlYNjNRcWZmUlFKZlg1bXZlYjM3dDg5LXZONXY0TUFMUkJFNWd2RDVVMGFxWkZrV2xiMEpVb1BwZ1ZBanhLVXlUa0JEVDNUMHpDMU52a3lHNUFCRlFpZ0R3bHVqWnBkcF9hM01ycXlXV1dzRzZQOVRadll3dUk3UE5QanNycGtsSkwxbXg5blY2VVplY3NBamFfLXNrU05JaWFiY3Y1cdIBwgFBVV95cUxPN3lmY2w3dGtoTC1UWXRGR3I0R0prTnNNam9MRHVOMFo5M2pGaDNzNkR5UFJKQzA0X3Fham16TlJyR3ZJUjhEaWlhbElWRnExbUNieWx6NHdwbFRqWVYwOG55dzVrLVY1R2g0MXlXcTB6NjdjQzB6TWlNN09wSlQ3N1pjaTFOMUgzc3BxcklOMGxrWXJjVFFCQ1VlUTdzOG1kellHUzY4alN2SWV6aUFGRWlxcEFZZGNSUEp0VlhoOWZxUQ?oc=5",
-   "source": "7NEWS",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-31T09:08:00Z",
    "summary": "",
    "score": 6,
    "tags": [
@@ -7202,82 +7281,6 @@
    "score": 0,
    "tags": [],
    "why": []
-  },
-  {
-   "id": "6538180a1b23",
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-18T15:00:00Z",
-   "summary": "If your team can't report time to ownership, you need to build that metric.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "890f0950b343",
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-18T14:36:17Z",
-   "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
-   "score": 4,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "4c319c4a75e3",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "source": "SecurityWeek",
-   "feed": "SecurityWeek",
-   "region": "Global",
-   "published": "2026-12-18T14:31:09Z",
-   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
-   "score": 6,
-   "tags": [
-    "Data breach",
-    "Identity"
-   ],
-   "why": [
-    "Data breach",
-    "Identity"
-   ],
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-    }
-   ]
-  },
-  {
-   "id": "24098f0ad556",
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-18T14:00:00Z",
-   "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-   "score": 2,
-   "tags": [
-    "SaaS / cloud"
-   ],
-   "why": [
-    "SaaS / cloud"
-   ]
   }
  ]
 }
