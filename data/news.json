@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:58:48Z",
+ "generated": "2027-01-01T17:28:06Z",
  "sources": [
   {
    "name": "ACSC Alerts",
@@ -28,7 +28,7 @@
   {
    "name": "AU breach news",
    "ok": true,
-   "count": 4,
+   "count": 7,
    "error": null
   },
   {
@@ -112,11 +112,220 @@
    "source": "Dark Reading",
    "feed": "Dark Reading",
    "region": "Global",
-   "published": "2027-01-01T06:58:48Z",
+   "published": "2027-01-01T17:28:06Z",
    "summary": "",
    "score": 0,
    "tags": [],
    "why": []
+  },
+  {
+   "id": "5c98f2f2f9dd",
+   "title": "Brisbane real estate agent jailed over fake Chinese drivers scam",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMlhlUlpWcFFxeTdzYXllcms5aTJFWmwyRkVpX3hqTmxORXFDYnVMa0d4UzByU2dxTm90ZUlXX3YwbkQ3RnZXNUhZVzctbTdFb2huMDFTQktEUXZyb081dkJMT2VCZEU2RXRLZ2VEVmZwSVpWRnZCTUN3d2pUYll5WUw2X0V1TTVvR2l4SzRMa2VYaVZfSzlDOVBZMGJoT09yLUFxZzZFdHd2MGFvQnJrTFFyYnNVTEpKLTFiN2ZnY1VJYkJuX1A4N0llZ05ocXVxSzNRSTVhT0xjVjNISGtIVUNiSnlkVW1KeU9hME03cDJIaVpoSUc3SnVxTTVKaGlubi1wZGFwbXVWTmVMME9CWXEyak5XNHVoMzJOWXRIcDdKVmNwMVRZ?oc=5",
+   "source": "The Courier Mail",
+   "feed": "Real estate cyber news",
+   "region": "AU",
+   "published": "2027-01-01T14:04:45Z",
+   "summary": "",
+   "score": 17,
+   "tags": [
+    "Real estate",
+    "Australia"
+   ],
+   "why": [
+    "Real estate",
+    "Australia"
+   ]
+  },
+  {
+   "id": "639d5646de2a",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "source": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "region": "Global",
+   "published": "2027-01-01T13:31:39Z",
+   "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "399c3a85f98e",
+   "title": "Chemist Warehouse confirms data breach after taking website offline",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFAxaW1GVDVDemdMVHBJOUwtRlRUVHVtRl9hTm1ZSTEtMU1SMWgxNzY1Mnlac0RBRVpIQmI0aVFwdmgxQW95LUQxZUxaTWRwTkxCbVd4ZU93OGFzblZFcE1wYzJKcjJoMnNadlAyelZMa0tzc2I4REttRVVyQm9yaGNueDdPLWYyUTdTQ2NKWkdJN3dBVUJuTW01dGFNZ2ducDRPV1RvR0tCVF9TTjdoSjBBa1RRY1g5SGg2QWNEMkZRUQ?oc=5",
+   "source": "Nine.com.au",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2027-01-01T13:26:48Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ],
+   "also": [
+    {
+     "source": "Daily Mail",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGQtVUdhdlVlbUNQUkIyX0E2cXluc1NTX2Q4NVd2Y2hRLVRvZTF2RHhJRnBFLTJ3Zlo0bExhTVVldnpaR05sLUptY2hrRmE3SzhQNFBzVHZnNGMyZVo5T2t2RnZJeWFfVmRUT01Ud1VCYXR6cXVCaUhQNE1jb3U4Z1M1S0NOUl9PaHZyVldNRlZtU0ZuVVZvbkNRZmVtU3dLQk5XTmo4MV9SX3BCcWF2UEJ5Nm5lTlFWdXpv?oc=5"
+    },
+    {
+     "source": "The Courier Mail",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWjEzNmJBWlVBVk9vZ01nSXotUzVfYWtPTWlFT3NrSmx0ZV9RNDdOUk1qbHRjRXJTVXhYaXlWTXhaYlQ5ZnJqRlVpc1JKbk92S3BTa0ItUHJuWEZvRHV0NkJlekZJUGwxTW0yM1JxVEhKWFFUdTJ3Z0hORlg5OEFQMG13TEhsTnBfZGxTZXE3bnFTSzFYam5uZkxsYnI1MHIwS1NOZmlFT1otcENNM1BVTk5fZnc5cTJtM19pV3RjQXZRVVBNWFgyWThTanJwcTY2bm1HdlZIeHZRVUpTS2ptQ2RNejVQdW5aZ2VOaXJDcnRNY0x0?oc=5"
+    },
+    {
+     "source": "News24",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjdQQ25jVG1leDA4LWp1c2FuMFBrb1BzUmJNUXBhWHd3akRkM24wN1FpRjNCVlZNOE5iRXlZX0FEUkxWS09pRmNWOVJTNDhXODhlcEZBSkpGc3NPdjZGV3REanc1X0xfZ0o5d2h6R3h4SXl4endMaVZNbjh4WXk4TkNVWkhZMGk4aG5mVzYzQndPcVhuaFlkVkxKZ3BVT2R2OGc2QU1SSXJNSEJ3cEFRLTRudENiaUpUeXJ3WEZZcFprLUJXYTU0QVRNMVc4blNfUElZSVpBMWcwVF9s0gHiAUFVX3lxTE1CMzItTHJYZVhzcW1Va2VQTXhCbURjbERQVk5lRWxxTWFDZ1JrNHh6dFFlT2Y4TVVVY0oyZFQ2UWpFbWI0T1p2T0p2SkZ6ZW9BMW5HN1NjQnRvOW01T1l1bG5GY0ZpUkdGZEFWQXU3Mld6WXdaS1VoMF92T1BJOUJGSi1GWWwxVTE2WlhyS1Yxb2hPdlI3R19ZSldEcDg2US1DempkSGFRYUY4T2UzS0g3MFFtUjdiZEsyWE5jemR4c2RxSWJ0ZmVCQURpeW9ycjJ6YWtyNEZwb0pyVXlVY013b0E?oc=5"
+    },
+    {
+     "source": "7NEWS",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3l1S3drY2VUZC1LNnhKalFrLXNUYXlYNjNRcWZmUlFKZlg1bXZlYjM3dDg5LXZONXY0TUFMUkJFNWd2RDVVMGFxWkZrV2xiMEpVb1BwZ1ZBanhLVXlUa0JEVDNUMHpDMU52a3lHNUFCRlFpZ0R3bHVqWnBkcF9hM01ycXlXV1dzRzZQOVRadll3dUk3UE5QanNycGtsSkwxbXg5blY2VVplY3NBamFfLXNrU05JaWFiY3Y1cdIBwgFBVV95cUxPN3lmY2w3dGtoTC1UWXRGR3I0R0prTnNNam9MRHVOMFo5M2pGaDNzNkR5UFJKQzA0X3Fham16TlJyR3ZJUjhEaWlhbElWRnExbUNieWx6NHdwbFRqWVYwOG55dzVrLVY1R2g0MXlXcTB6NjdjQzB6TWlNN09wSlQ3N1pjaTFOMUgzc3BxcklOMGxrWXJjVFFCQ1VlUTdzOG1kellHUzY4alN2SWV6aUFGRWlxcEFZZGNSUEp0VlhoOWZxUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "24307db3be0a",
+   "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+   "link": "https://isc.sans.edu/diary/rss/33666",
+   "source": "SANS ISC",
+   "feed": "SANS ISC",
+   "region": "Global",
+   "published": "2027-01-01T13:20:57Z",
+   "summary": "Introduction",
+   "score": 1,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "7eb745acd846",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2027-01-01T11:30:00Z",
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no…",
+   "score": 5,
+   "tags": [
+    "Microsoft 365",
+    "Vulnerability"
+   ],
+   "why": [
+    "Microsoft 365",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "90eb99858eda",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2027-01-01T11:20:28Z",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into…",
+   "score": 4,
+   "tags": [
+    "Identity",
+    "Vulnerability"
+   ],
+   "why": [
+    "Identity",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "7c0b719f8fe6",
+   "title": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQajkwYm9sQVRJd1dkWlZ4MUpoUFRQNFR6WDhQZ2F6R1VYUHN0cmdXSnpDQWJjSHBSNkNmQzhKNXZlREZ1NkZvNzByd3JWdVZEQmZCWVk3OEdDdm5lWmVHLXRfMk5HWkdlOHdURHcyY00yMG56MzAzU2JRWDhLcjFHR0xTYzBvc1lBcVRHUnlTTjRmZ2RuMWZoalN5eUFGa0E?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feed": "AU breach news",
+   "region": "Global",
+   "published": "2027-01-01T11:13:09Z",
+   "summary": "",
+   "score": 6,
+   "tags": [
+    "Data breach"
+   ],
+   "why": [
+    "Data breach"
+   ]
+  },
+  {
+   "id": "0897eed15c39",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2027-01-01T10:32:44Z",
+   "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and…",
+   "score": 0,
+   "tags": [],
+   "why": []
+  },
+  {
+   "id": "e11e4fb4ad53",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2027-01-01T07:02:29Z",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and…",
+   "score": 17,
+   "tags": [
+    "Real estate",
+    "Microsoft 365",
+    "Data breach",
+    "Identity",
+    "Vulnerability"
+   ],
+   "why": [
+    "Real estate",
+    "Microsoft 365",
+    "Data breach",
+    "Identity",
+    "Vulnerability"
+   ]
+  },
+  {
+   "id": "2d88ff376e3e",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source": "The Hacker News",
+   "feed": "The Hacker News",
+   "region": "Global",
+   "published": "2027-01-01T06:54:38Z",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to…",
+   "score": 6,
+   "tags": [
+    "Data breach",
+    "SaaS / cloud"
+   ],
+   "why": [
+    "Data breach",
+    "SaaS / cloud"
+   ]
+  },
+  {
+   "id": "299cfe747b7b",
+   "title": "A runaway bull, a rescued owl, and a QR code scam",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KQkYzUEljS05Qa0lSWUR0RU8wU1NRVEFJRWxmd0hDSERXUjR4cFlyRjlyVEZqWlB6T183dzhnRVlnRUpkd1ZzUlEtSUk1TnVxcUpFWHNFQnAwUW1YTFVCUTVPa29zZm4xd2kwcFdJSmN5UVJReTF0Mg?oc=5",
+   "source": "The Boston Globe",
+   "feed": "Real estate cyber news",
+   "region": "Global",
+   "published": "2027-01-01T06:00:00Z",
+   "summary": "",
+   "score": 7,
+   "tags": [
+    "Phishing"
+   ],
+   "why": [
+    "Phishing"
+   ]
   },
   {
    "id": "8b38d9f6c310",
@@ -136,7 +345,7 @@
     "Actively exploited",
     "Vulnerability"
    ],
-   "epss": 0.0145
+   "epss": 0.0855
   },
   {
    "id": "1b0dfb830fb8",
@@ -172,46 +381,6 @@
    "why": [
     "Ransomware",
     "Data breach"
-   ]
-  },
-  {
-   "id": "399c3a85f98e",
-   "title": "Chemist Warehouse confirms data breach after taking website offline",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFAxaW1GVDVDemdMVHBJOUwtRlRUVHVtRl9hTm1ZSTEtMU1SMWgxNzY1Mnlac0RBRVpIQmI0aVFwdmgxQW95LUQxZUxaTWRwTkxCbVd4ZU93OGFzblZFcE1wYzJKcjJoMnNadlAyelZMa0tzc2I4REttRVVyQm9yaGNueDdPLWYyUTdTQ2NKWkdJN3dBVUJuTW01dGFNZ2ducDRPV1RvR0tCVF9TTjdoSjBBa1RRY1g5SGg2QWNEMkZRUQ?oc=5",
-   "source": "Nine.com.au",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2027-01-01T01:51:40Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
-   "id": "8f09d58740b8",
-   "title": "Peter Alexander suffers cyber attack with customer data breached",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjdQQ25jVG1leDA4LWp1c2FuMFBrb1BzUmJNUXBhWHd3akRkM24wN1FpRjNCVlZNOE5iRXlZX0FEUkxWS09pRmNWOVJTNDhXODhlcEZBSkpGc3NPdjZGV3REanc1X0xfZ0o5d2h6R3h4SXl4endMaVZNbjh4WXk4TkNVWkhZMGk4aG5mVzYzQndPcVhuaFlkVkxKZ3BVT2R2OGc2QU1SSXJNSEJ3cEFRLTRudENiaUpUeXJ3WEZZcFprLUJXYTU0QVRNMVc4blNfUElZSVpBMWcwVF9s0gHiAUFVX3lxTE1CMzItTHJYZVhzcW1Va2VQTXhCbURjbERQVk5lRWxxTWFDZ1JrNHh6dFFlT2Y4TVVVY0oyZFQ2UWpFbWI0T1p2T0p2SkZ6ZW9BMW5HN1NjQnRvOW01T1l1bG5GY0ZpUkdGZEFWQXU3Mld6WXdaS1VoMF92T1BJOUJGSi1GWWwxVTE2WlhyS1Yxb2hPdlI3R19ZSldEcDg2US1DempkSGFRYUY4T2UzS0g3MFFtUjdiZEsyWE5jemR4c2RxSWJ0ZmVCQURpeW9ycjJ6YWtyNEZwb0pyVXlVY013b0E?oc=5",
-   "source": "News24",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2027-01-01T01:00:19Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ],
-   "also": [
-    {
-     "source": "7NEWS",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3l1S3drY2VUZC1LNnhKalFrLXNUYXlYNjNRcWZmUlFKZlg1bXZlYjM3dDg5LXZONXY0TUFMUkJFNWd2RDVVMGFxWkZrV2xiMEpVb1BwZ1ZBanhLVXlUa0JEVDNUMHpDMU52a3lHNUFCRlFpZ0R3bHVqWnBkcF9hM01ycXlXV1dzRzZQOVRadll3dUk3UE5QanNycGtsSkwxbXg5blY2VVplY3NBamFfLXNrU05JaWFiY3Y1cdIBwgFBVV95cUxPN3lmY2w3dGtoTC1UWXRGR3I0R0prTnNNam9MRHVOMFo5M2pGaDNzNkR5UFJKQzA0X3Fham16TlJyR3ZJUjhEaWlhbElWRnExbUNieWx6NHdwbFRqWVYwOG55dzVrLVY1R2g0MXlXcTB6NjdjQzB6TWlNN09wSlQ3N1pjaTFOMUgzc3BxcklOMGxrWXJjVFFCQ1VlUTdzOG1kellHUzY4alN2SWV6aUFGRWlxcEFZZGNSUEp0VlhoOWZxUQ?oc=5"
-    }
    ]
   },
   {
@@ -535,7 +704,7 @@
      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
     }
    ],
-   "epss": 0.0221
+   "epss": 0.0453
   },
   {
    "id": "b0f0f1532c1e",
@@ -702,23 +871,6 @@
    ]
   },
   {
-   "id": "4c4067ff493c",
-   "title": "Google breach ‘a wake-up call’ for Aussies; Microsoft AI chief warns of ‘loss of control’ event in 2027",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWjEzNmJBWlVBVk9vZ01nSXotUzVfYWtPTWlFT3NrSmx0ZV9RNDdOUk1qbHRjRXJTVXhYaXlWTXhaYlQ5ZnJqRlVpc1JKbk92S3BTa0ItUHJuWEZvRHV0NkJlekZJUGwxTW0yM1JxVEhKWFFUdTJ3Z0hORlg5OEFQMG13TEhsTnBfZGxTZXE3bnFTSzFYam5uZkxsYnI1MHIwS1NOZmlFT1otcENNM1BVTk5fZnc5cTJtM19pV3RjQXZRVVBNWFgyWThTanJwcTY2bm1HdlZIeHZRVUpTS2ptQ2RNejVQdW5aZ2VOaXJDcnRNY0x0?oc=5",
-   "source": "The Courier Mail",
-   "feed": "AU breach news",
-   "region": "Global",
-   "published": "2026-12-31T00:48:17Z",
-   "summary": "",
-   "score": 6,
-   "tags": [
-    "Data breach"
-   ],
-   "why": [
-    "Data breach"
-   ]
-  },
-  {
    "id": "7c4eb3f8741a",
    "title": "CVE-2026-160777: Halo Service Solutions HaloPSA — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
@@ -736,7 +888,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0145
+   "epss": 0.0855
   },
   {
    "id": "b7d4aa27d603",
@@ -1378,7 +1530,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0221
+   "epss": 0.0453
   },
   {
    "id": "fd6f3d5d7a4b",
@@ -1398,7 +1550,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0167
+   "epss": 0.0317
   },
   {
    "id": "24467697970e",
@@ -2781,7 +2933,7 @@
    "why": [
     "Vulnerability"
    ],
-   "epss": 0.0936
+   "epss": 0.109
   },
   {
    "id": "b00665d20cca",
@@ -7153,134 +7305,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
     }
    ]
-  },
-  {
-   "id": "d01a38becf65",
-   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-18T20:11:56Z",
-   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
-   "score": 0,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "80944e86e423",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-18T19:54:51Z",
-   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "score": 3,
-   "tags": [
-    "Identity",
-    "Vulnerability"
-   ],
-   "why": [
-    "Identity",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "a73306e7993e",
-   "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2F4TkZvQm1wVnRyZm5yOEVESy1DdXZTRG9OVnpaTkJDamtaTFhLd09RR2k5LXhfTk5Uamw2NnNrMFNCaWRNbHJCU25UQzlQd1JVM0UyLUstUUtkVkVsNy10Z0xwVlNqaVF0Z042UUVzc3FFWU9aX2NialhNOFhrUzJMZXF2bS1iZEpneGRHLUdaMFVQM3pmZG9MWjJndw?oc=5",
-   "source": "RNZ",
-   "feed": "AU breach news",
-   "region": "AU",
-   "published": "2026-12-18T19:11:00Z",
-   "summary": "",
-   "score": 13,
-   "tags": [
-    "Australia",
-    "Data breach"
-   ],
-   "why": [
-    "Australia",
-    "Data breach"
-   ]
-  },
-  {
-   "id": "60eaf6ccf8c8",
-   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-   "source": "Dark Reading",
-   "feed": "Dark Reading",
-   "region": "Global",
-   "published": "2026-12-18T18:38:26Z",
-   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-   "score": 8,
-   "tags": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ],
-   "why": [
-    "Actively exploited",
-    "Edge devices",
-    "Vulnerability"
-   ]
-  },
-  {
-   "id": "3f7cfb7c7d37",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "feed": "The Hacker News",
-   "region": "Global",
-   "published": "2026-12-18T17:45:31Z",
-   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually…",
-   "score": 3,
-   "tags": [
-    "Phishing"
-   ],
-   "why": [
-    "Phishing"
-   ]
-  },
-  {
-   "id": "715f3b40e6ac",
-   "title": "Accelerating the transition to stronger cryptography",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "source": "Microsoft Security Blog",
-   "feed": "Microsoft Security Blog",
-   "region": "Global",
-   "published": "2026-12-18T17:00:00Z",
-   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "479426669976",
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "source": "Microsoft Security Blog",
-   "feed": "Microsoft Security Blog",
-   "region": "Global",
-   "published": "2026-12-18T17:00:00Z",
-   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
-   "score": 1,
-   "tags": [],
-   "why": []
-  },
-  {
-   "id": "21ab7510fabb",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "source": "BleepingComputer",
-   "feed": "BleepingComputer",
-   "region": "Global",
-   "published": "2026-12-18T15:00:10Z",
-   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-   "score": 0,
-   "tags": [],
-   "why": []
   }
  ]
 }
